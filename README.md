@@ -40,3 +40,9 @@ La migration crée ou met à niveau `data/atelier.sqlite3`. L'interface compilé
 La création d'un dossier ne charge pas le corrigé. Pour l'import, adapter `lot.dossier_id` à l'identifiant créé et conserver la date de situation du dossier. Le [contrat API](docs/API-A2.md) décrit les commandes et le rejeu.
 
 Le [mode d'emploi](docs/UTILISER-A3.md) décrit les six écrans ; le [mode d'emploi des exports](docs/EXPORTS-A4.md) explique la relecture et les téléchargements. Pour préparer le kit A5 : **« Continuer l'atelier »**, voir [le point de reprise](docs/REPRISE.md).
+
+## Site de ressources GitHub Pages
+
+Le site public est disponible sur https://elhisse-clprepas.github.io/atelier-comptable-augmente/ . Il présente le parcours et les supports à télécharger. L’application Python/SQLite s’exécute en local ; GitHub Pages héberge uniquement les ressources statiques.
+
+Le workflow .github/workflows/pages.yml publie le dossier site et les archives pédagogiques lors des changements concernés sur main. Les supports formateur et le kit complet contiennent le corrigé et sont accessibles publiquement, comme dans ce dépôt.
