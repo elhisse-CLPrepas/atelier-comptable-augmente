@@ -1,0 +1,17 @@
+{
+  "source": "S section 09 ; P section 07. Corrigé réservé aux tests et au formateur.",
+  "totaux": {"ht_minor": 580000, "tax_minor": 116000, "ttc_minor": 696000, "paiement_minor": 344000, "reste_minor": 352000, "banque_minor": 384000, "non_affecte_minor": 40000},
+  "ventilation": {"en_retard": 100000, "echeance_du_jour": 0, "a_echoir": 72000, "echeance_inconnue": 180000},
+  "decisions": [
+    {"piece_id":"P01","revision":1,"inclusion":"incluse","motif":"Transcription et montants contrôlés","acteur":"relecteur-test"},
+    {"piece_id":"P02","revision":1,"inclusion":"incluse","motif":"Original contrôlé","acteur":"relecteur-test"},
+    {"piece_id":"P03","revision":1,"inclusion":"exclue","doublon_de":"P02","motif":"Copie confirmée de P02","acteur":"relecteur-test"},
+    {"piece_id":"P04","revision":1,"inclusion":"suspendue","motif":"Écart de 10 MAD à clarifier","acteur":"relecteur-test"},
+    {"piece_id":"P05","revision":1,"inclusion":"incluse","motif":"Montants contrôlés ; échéance à obtenir","acteur":"relecteur-test"},
+    {"piece_id":"P06","revision":1,"inclusion":"incluse","motif":"Transcription et montants contrôlés","acteur":"relecteur-test"}
+  ],
+  "affectations": [
+    {"mouvement_id":"B01","paiement_revision":1,"piece_id":"P01","facture_revision":1,"montant_minor":144000,"justification":"Référence F-101 et bénéficiaire concordants","acteur":"relecteur-test"},
+    {"mouvement_id":"B02","paiement_revision":1,"piece_id":"P02","facture_revision":1,"montant_minor":200000,"justification":"Référence F-102 et bénéficiaire concordants","acteur":"relecteur-test"}
+  ]
+}

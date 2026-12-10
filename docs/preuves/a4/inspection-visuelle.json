@@ -1,0 +1,14 @@
+{
+  "statut": "reussi",
+  "perimetre": "Identite avant A5 : interface et deux pages Word",
+  "export_sha256": "ce2b0218af70e57dceeed092d660e00560091c79cd22fcccadae62a62014aea9",
+  "controles": [
+    "Logo et portrait lisibles, proportions conservees",
+    "Synthese et fiche sur une page chacune",
+    "68 tests Python et 3 parcours Edge reussis"
+  ],
+  "originaux_preserves": {
+    "logo-LN-IA.png": true,
+    "prof-el-hisse.png": true
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "rules_version": "1.0",
+  "date_situation": "2026-12-09",
+  "etat": "decisions_renseignees_non_valide",
+  "controles": [
+    {
+      "piece_id": "P01",
+      "ttc_calcule_minor": 144000,
+      "ecart_minor": 0,
+      "doublon_possible_de": null,
+      "anomalies": []
+    },
+    {
+      "piece_id": "P02",
+      "ttc_calcule_minor": 300000,
+      "ecart_minor": 0,
+      "doublon_possible_de": null,
+      "anomalies": []
+    },
+    {
+      "piece_id": "P03",
+      "ttc_calcule_minor": 300000,
+      "ecart_minor": 0,
+      "doublon_possible_de": "P02",
+      "anomalies": [
+        "doublon_possible"
+      ]
+    },
+    {
+      "piece_id": "P04",
+      "ttc_calcule_minor": 96000,
+      "ecart_minor": 1000,
+      "doublon_possible_de": null,
+      "anomalies": [
+        "ecart_ttc"
+      ]
+    },
+    {
+      "piece_id": "P05",
+      "ttc_calcule_minor": 180000,
+      "ecart_minor": 0,
+      "doublon_possible_de": null,
+      "anomalies": [
+        "echeance_non_fournie"
+      ]
+    },
+    {
+      "piece_id": "P06",
+      "ttc_calcule_minor": 72000,
+      "ecart_minor": 0,
+      "doublon_possible_de": null,
+      "anomalies": []
+    }
+  ],
+  "suivi": [
+    {
+      "piece_id": "P01",
+      "ht_minor": 120000,
+      "tax_minor": 24000,
+      "ttc_minor": 144000,
+      "paiement_minor": 144000,
+      "reste_minor": 0,
+      "situation": "reglee",
+      "jours_retard": 0
+    },
+    {
+      "piece_id": "P02",
+      "ht_minor": 250000,
+      "tax_minor": 50000,
+      "ttc_minor": 300000,
+      "paiement_minor": 200000,
+      "reste_minor": 100000,
+      "situation": "en_retard",
+      "jours_retard": 4
+    },
+    {
+      "piece_id": "P05",
+      "ht_minor": 150000,
+      "tax_minor": 30000,
+      "ttc_minor": 180000,
+      "paiement_minor": 0,
+      "reste_minor": 180000,
+      "situation": "echeance_inconnue",
+      "jours_retard": 0
+    },
+    {
+      "piece_id": "P06",
+      "ht_minor": 60000,
+      "tax_minor": 12000,
+      "ttc_minor": 72000,
+      "paiement_minor": 0,
+      "reste_minor": 72000,
+      "situation": "a_echoir",
+      "jours_retard": 0
+    }
+  ],
+  "ventilation": {
+    "en_retard": 100000,
+    "echeance_du_jour": 0,
+    "a_echoir": 72000,
+    "echeance_inconnue": 180000
+  },
+  "totaux": {
+    "ht_minor": 580000,
+    "tax_minor": 116000,
+    "ttc_minor": 696000,
+    "paiement_minor": 344000,
+    "reste_minor": 352000,
+    "banque_minor": 384000,
+    "non_affecte_minor": 40000
+  },
+  "inventaire": {
+    "factures": 6,
+    "paiements": 3
+  }
+}

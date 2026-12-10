@@ -1,0 +1,14 @@
+
+> atelier-comptable-ln-ia@0.1.0-a3 test:e2e
+> playwright test
+
+
+Running 3 tests using 1 worker
+
+  ok 1 e2e\parcours.spec.mjs:13:1 › Cas complet, fermeture du navigateur et reprise persistante (31.0s)
+  ok 2 e2e\parcours.spec.mjs:91:1 › Erreur réseau, rejeu identique, conflit, correction et clavier (5.9s)
+  ok 3 e2e\parcours.spec.mjs:122:1 › Réponse import perdue puis rejeu exact sans duplication (2.7s)
+
+  3 passed (42.2s)
+(node:7144) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)

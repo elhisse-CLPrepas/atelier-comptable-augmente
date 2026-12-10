@@ -1,0 +1,103 @@
+{
+  "ancien_export_identique": true,
+  "code_sha256": {
+    "alembic.ini": "50c0f6ae52d8819f9e708141b9a010ee4ae34a159d3b1a6279c89d4dc3f3a6ca",
+    "backend/app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "backend/app/domain/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "backend/app/domain/money.py": "27a59f2b6c572b352e8466cb66b70932ac660bc3c6d80ffb226615102c6da06e",
+    "backend/app/domain/rules.py": "0f9040927fb9e1192d806869bbd65a60e701bd08360c556e6baf6fe46cf698e3",
+    "backend/app/export_files.py": "597d5c7c7d202aa8d6e8ec3d1f79885872f03b6f8716566c02804bf05f83dff1",
+    "backend/app/export_service.py": "f6c1b2d99771d081c8e32de93714b34ec17e699a213a2474cb6d2d350642ecb7",
+    "backend/app/main.py": "43407bad2acd61cd1cb9dcbcf3cb6b64308b033ba562568f372ed249f7e04467",
+    "backend/app/schemas/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "backend/app/schemas/case.py": "72b90e89e74eb6e7b57e49d79d12bcb2fb924ba4267261c9cf4bef78d2c12746",
+    "backend/app/schemas/commands.py": "98636422c5f3599136418307c4c8e3bde8773168e7b913821eb92d1815fcdc00",
+    "backend/app/schemas/exports.py": "ae54a3e55441508671bf715994bb6ec205087084c7ce3622b53481788f795af8",
+    "backend/app/service.py": "4d0535034575bf81d36b469d8fe95f9ed2d010c9f26975dc4f6e4ac60e7d5ed8",
+    "backend/app/storage.py": "ed44191c4e0324db5fe5552e6642ab6e6e4fd806cd91bf4e7b7cff1c2bd25f28",
+    "migrations/env.py": "11f1f9c5a2c9667f910e11ff0fc72db73f5af1033baad4de5b0038fb7661b2ee",
+    "migrations/versions/0001_initial.py": "b4f9b3b6c1e1cf1d61d98c01aa77fae7502fa44a6d06e1e959294788a267714b",
+    "migrations/versions/0002_exports.py": "d8dc6cae9f3fd6cd1c15f1fb6e4f5ddfadfe34f6c2dc311883e9fda722651c39",
+    "pyproject.toml": "0d38f6cf50f73a9cf3bcd9278e61d141d72b92fcf70c22bf1a39497c08b6b3d4",
+    "uv.lock": "911c827db41669ab0b63f968d5a2489271946b46cb30c8780aa01101294dc365"
+  },
+  "date": "2026-12-10T09:01:52.584335+00:00",
+  "etat_avant_et_apres": {
+    "dossiers": [
+      {
+        "affectations": 2,
+        "decisions": 6,
+        "elements_sources": 9,
+        "exports": [
+          {
+            "courant": false,
+            "date": "2026-12-10T09:01:10.112957+00:00",
+            "id": "cf405def-cb1e-4a40-9381-efcdd1bd5fc6",
+            "revision": 16,
+            "sha256": "00e96552e4cc911524c6a58a65aba77ad14a57d6e33f67f2951b56e0027bccbc"
+          }
+        ],
+        "id": "77eecda3-cd72-4b01-8853-3bc520111f8b",
+        "lots_sources": 1,
+        "revision": 17,
+        "totaux": {
+          "banque_minor": 384000,
+          "ht_minor": 580000,
+          "non_affecte_minor": 40000,
+          "paiement_minor": 344000,
+          "reste_minor": 352000,
+          "tax_minor": 116000,
+          "ttc_minor": 696000
+        }
+      }
+    ],
+    "schema": "0002",
+    "tables": {
+      "affectations": {
+        "nombre": 2,
+        "sha256": "c79d49f84e833c7a2a9b776dadcfe7c5ad6188d770007a137254f9ebb5353523"
+      },
+      "alembic_version": {
+        "nombre": 1,
+        "sha256": "d8678c27853732b437df54e3e783844ad0cbaf4d4775cb8b044aeb42cadbdd7a"
+      },
+      "commandes": {
+        "nombre": 4,
+        "sha256": "d29b3ec2b3e99a5ba10015a37c182e9209f0d3afd3ca1810f28b3737b6e12039"
+      },
+      "decisions": {
+        "nombre": 6,
+        "sha256": "036a4d12b99026ee9ad8dbadfc30c60070394fe3410a5714e6b5a78db0bf0be0"
+      },
+      "dossiers": {
+        "nombre": 1,
+        "sha256": "33b2f735867fe0fa2e812a28c22a02b0bac0a3ed388b6c630c5ffc9add628542"
+      },
+      "enregistrements": {
+        "nombre": 15,
+        "sha256": "c0ae13dce93c728e8acc62cb80d9558b96ca391c06f77db6cabdff728f637963"
+      },
+      "evenements_audit": {
+        "nombre": 18,
+        "sha256": "b90c5e94ac234b6cc00abdf6c3331cf58814b3aae3633a91f567316866cb3376"
+      },
+      "exports": {
+        "nombre": 1,
+        "sha256": "ccf7b3d0aeae2360002df320c0e81b08826c2e5c912bcef07d5f7424fbfb2571"
+      },
+      "sources": {
+        "nombre": 1,
+        "sha256": "e10408a6fd285582195178af65e5a1e94946a4da6b43644f8284ccb530c63938"
+      },
+      "traces_pedagogiques": {
+        "nombre": 1,
+        "sha256": "aed8f0a360a4280e192b83020894f223f9212daabe5a73f62e47613665cfbc06"
+      }
+    }
+  },
+  "execution": "docs/preuves/a5/execution-6a426d76-159f-4d09-bbf0-2dac905ce016",
+  "livraison_sha256": "0710da4e5401b1b216649b786e88c579e8dd5b3fc17d8cb392d4d9d9935ce8e6",
+  "port_libere": true,
+  "source_intacte": true,
+  "statut": "réussi"
+}

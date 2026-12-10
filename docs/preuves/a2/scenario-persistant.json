@@ -1,0 +1,3013 @@
+{
+  "dossier": {
+    "id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+    "titre": "Scénario corrigé de recette A2",
+    "date_situation": "2026-12-09",
+    "devise": "MAD",
+    "processing_mode": "donnees_structurees",
+    "revision": 16
+  },
+  "dossier_revision": 16,
+  "processing_mode": "donnees_structurees",
+  "donnees": {
+    "schema_version": "1.0",
+    "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+    "devise": "MAD",
+    "date_situation": "2026-12-09",
+    "processing_mode": "donnees_structurees",
+    "factures": [
+      {
+        "piece_id": "P01",
+        "revision": 2,
+        "facture_ref": "F-101",
+        "fournisseur": "ALPHA PAPETERIE",
+        "date_facture": "2026-11-20",
+        "echeance": "2026-12-07",
+        "ht_minor": 120000,
+        "tax_minor": 24000,
+        "ttc_source_minor": 144000,
+        "source_repere": "S, section 03, tableaux A et B, pièce P01",
+        "valeurs_sources": {
+          "ht_lu": "1 200,00",
+          "tva_lue": "240,00",
+          "ttc_lu": "1 440,00",
+          "date_facture": "20/11/2026",
+          "echeance": "07/12/2026"
+        },
+        "lecture": "relue"
+      },
+      {
+        "piece_id": "P02",
+        "revision": 2,
+        "facture_ref": "F-102",
+        "fournisseur": "BETA SERVICES",
+        "date_facture": "2026-11-25",
+        "echeance": "2026-12-05",
+        "ht_minor": 250000,
+        "tax_minor": 50000,
+        "ttc_source_minor": 300000,
+        "source_repere": "S, section 03, tableaux A et B, pièce P02",
+        "valeurs_sources": {
+          "ht_lu": "2 500,00",
+          "tva_lue": "500,00",
+          "ttc_lu": "3 000,00",
+          "date_facture": "25/11/2026",
+          "echeance": "05/12/2026"
+        },
+        "lecture": "relue"
+      },
+      {
+        "piece_id": "P03",
+        "revision": 2,
+        "facture_ref": "F-102",
+        "fournisseur": "BETA SERVICES",
+        "date_facture": "2026-11-25",
+        "echeance": "2026-12-05",
+        "ht_minor": 250000,
+        "tax_minor": 50000,
+        "ttc_source_minor": 300000,
+        "source_repere": "S, section 03, tableaux A et B, pièce P03",
+        "valeurs_sources": {
+          "ht_lu": "2 500,00",
+          "tva_lue": "500,00",
+          "ttc_lu": "3 000,00",
+          "date_facture": "25/11/2026",
+          "echeance": "05/12/2026"
+        },
+        "lecture": "relue"
+      },
+      {
+        "piece_id": "P04",
+        "revision": 2,
+        "facture_ref": "F-103",
+        "fournisseur": "GAMMA ATELIER",
+        "date_facture": "2026-12-01",
+        "echeance": "2026-12-20",
+        "ht_minor": 80000,
+        "tax_minor": 16000,
+        "ttc_source_minor": 97000,
+        "source_repere": "S, section 03, tableaux A et B, pièce P04",
+        "valeurs_sources": {
+          "ht_lu": "800,00",
+          "tva_lue": "160,00",
+          "ttc_lu": "970,00",
+          "date_facture": "01/12/2026",
+          "echeance": "20/12/2026"
+        },
+        "lecture": "relue"
+      },
+      {
+        "piece_id": "P05",
+        "revision": 2,
+        "facture_ref": "F-104",
+        "fournisseur": "DELTA FOURNITURES",
+        "date_facture": "2026-12-02",
+        "echeance": null,
+        "ht_minor": 150000,
+        "tax_minor": 30000,
+        "ttc_source_minor": 180000,
+        "source_repere": "S, section 03, tableaux A et B, pièce P05",
+        "valeurs_sources": {
+          "ht_lu": "1 500,00",
+          "tva_lue": "300,00",
+          "ttc_lu": "1 800,00",
+          "date_facture": "02/12/2026",
+          "echeance": "Non fournie"
+        },
+        "lecture": "relue"
+      },
+      {
+        "piece_id": "P06",
+        "revision": 2,
+        "facture_ref": "F-105",
+        "fournisseur": "EPSILON ENTRETIEN",
+        "date_facture": "2026-12-05",
+        "echeance": "2026-12-15",
+        "ht_minor": 60000,
+        "tax_minor": 12000,
+        "ttc_source_minor": 72000,
+        "source_repere": "S, section 03, tableaux A et B, pièce P06",
+        "valeurs_sources": {
+          "ht_lu": "600,00",
+          "tva_lue": "120,00",
+          "ttc_lu": "720,00",
+          "date_facture": "05/12/2026",
+          "echeance": "15/12/2026"
+        },
+        "lecture": "relue"
+      }
+    ],
+    "paiements": [
+      {
+        "mouvement_id": "B01",
+        "revision": 1,
+        "date": "2026-12-04",
+        "montant_minor": 144000,
+        "reference": "Règlement F-101",
+        "beneficiaire": "ALPHA PAPETERIE",
+        "source_repere": "S, section 04, tableau C, mouvement B01",
+        "montant_source": "1 440,00"
+      },
+      {
+        "mouvement_id": "B02",
+        "revision": 1,
+        "date": "2026-12-08",
+        "montant_minor": 200000,
+        "reference": "Acompte F-102",
+        "beneficiaire": "BETA SERVICES",
+        "source_repere": "S, section 04, tableau C, mouvement B02",
+        "montant_source": "2 000,00"
+      },
+      {
+        "mouvement_id": "B03",
+        "revision": 1,
+        "date": "2026-12-08",
+        "montant_minor": 40000,
+        "reference": "VIR-XXX",
+        "beneficiaire": "Non identifié",
+        "source_repere": "S, section 04, tableau C, mouvement B03",
+        "montant_source": "400,00"
+      }
+    ]
+  },
+  "resultats": {
+    "rules_version": "1.0",
+    "date_situation": "2026-12-09",
+    "etat": "decisions_renseignees_non_valide",
+    "controles": [
+      {
+        "piece_id": "P01",
+        "ttc_calcule_minor": 144000,
+        "ecart_minor": 0,
+        "doublon_possible_de": null,
+        "anomalies": []
+      },
+      {
+        "piece_id": "P02",
+        "ttc_calcule_minor": 300000,
+        "ecart_minor": 0,
+        "doublon_possible_de": null,
+        "anomalies": []
+      },
+      {
+        "piece_id": "P03",
+        "ttc_calcule_minor": 300000,
+        "ecart_minor": 0,
+        "doublon_possible_de": "P02",
+        "anomalies": [
+          "doublon_possible"
+        ]
+      },
+      {
+        "piece_id": "P04",
+        "ttc_calcule_minor": 96000,
+        "ecart_minor": 1000,
+        "doublon_possible_de": null,
+        "anomalies": [
+          "ecart_ttc"
+        ]
+      },
+      {
+        "piece_id": "P05",
+        "ttc_calcule_minor": 180000,
+        "ecart_minor": 0,
+        "doublon_possible_de": null,
+        "anomalies": [
+          "echeance_non_fournie"
+        ]
+      },
+      {
+        "piece_id": "P06",
+        "ttc_calcule_minor": 72000,
+        "ecart_minor": 0,
+        "doublon_possible_de": null,
+        "anomalies": []
+      }
+    ],
+    "suivi": [
+      {
+        "piece_id": "P01",
+        "ht_minor": 120000,
+        "tax_minor": 24000,
+        "ttc_minor": 144000,
+        "paiement_minor": 144000,
+        "reste_minor": 0,
+        "situation": "reglee",
+        "jours_retard": 0
+      },
+      {
+        "piece_id": "P02",
+        "ht_minor": 250000,
+        "tax_minor": 50000,
+        "ttc_minor": 300000,
+        "paiement_minor": 200000,
+        "reste_minor": 100000,
+        "situation": "en_retard",
+        "jours_retard": 4
+      },
+      {
+        "piece_id": "P05",
+        "ht_minor": 150000,
+        "tax_minor": 30000,
+        "ttc_minor": 180000,
+        "paiement_minor": 0,
+        "reste_minor": 180000,
+        "situation": "echeance_inconnue",
+        "jours_retard": 0
+      },
+      {
+        "piece_id": "P06",
+        "ht_minor": 60000,
+        "tax_minor": 12000,
+        "ttc_minor": 72000,
+        "paiement_minor": 0,
+        "reste_minor": 72000,
+        "situation": "a_echoir",
+        "jours_retard": 0
+      }
+    ],
+    "ventilation": {
+      "en_retard": 100000,
+      "echeance_du_jour": 0,
+      "a_echoir": 72000,
+      "echeance_inconnue": 180000
+    },
+    "totaux": {
+      "ht_minor": 580000,
+      "tax_minor": 116000,
+      "ttc_minor": 696000,
+      "paiement_minor": 344000,
+      "reste_minor": 352000,
+      "banque_minor": 384000,
+      "non_affecte_minor": 40000
+    },
+    "inventaire": {
+      "factures": 6,
+      "paiements": 3
+    }
+  },
+  "sources": [
+    {
+      "id": "a5ed7a5d-84dc-4ebf-9489-16bfa59119b5",
+      "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+      "sha256": "6dc93609c9d1bf1bd59c804368d7b1201905a741e388d32f646a584e40030d23",
+      "contenu": {
+        "schema_version": "1.0",
+        "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+        "devise": "MAD",
+        "date_situation": "2026-12-09",
+        "processing_mode": "donnees_structurees",
+        "factures": [
+          {
+            "piece_id": "P01",
+            "revision": 1,
+            "facture_ref": "F-101",
+            "fournisseur": "ALPHA PAPETERIE",
+            "date_facture": "2026-11-20",
+            "echeance": "2026-12-07",
+            "ht_minor": 120000,
+            "tax_minor": 24000,
+            "ttc_source_minor": 144000,
+            "source_repere": "S, section 03, tableaux A et B, pièce P01",
+            "valeurs_sources": {
+              "ht_lu": "1 200,00",
+              "tva_lue": "240,00",
+              "ttc_lu": "1 440,00",
+              "date_facture": "20/11/2026",
+              "echeance": "07/12/2026"
+            },
+            "lecture": "proposee"
+          },
+          {
+            "piece_id": "P02",
+            "revision": 1,
+            "facture_ref": "F-102",
+            "fournisseur": "BETA SERVICES",
+            "date_facture": "2026-11-25",
+            "echeance": "2026-12-05",
+            "ht_minor": 250000,
+            "tax_minor": 50000,
+            "ttc_source_minor": 300000,
+            "source_repere": "S, section 03, tableaux A et B, pièce P02",
+            "valeurs_sources": {
+              "ht_lu": "2 500,00",
+              "tva_lue": "500,00",
+              "ttc_lu": "3 000,00",
+              "date_facture": "25/11/2026",
+              "echeance": "05/12/2026"
+            },
+            "lecture": "proposee"
+          },
+          {
+            "piece_id": "P03",
+            "revision": 1,
+            "facture_ref": "F-102",
+            "fournisseur": "BETA SERVICES",
+            "date_facture": "2026-11-25",
+            "echeance": "2026-12-05",
+            "ht_minor": 250000,
+            "tax_minor": 50000,
+            "ttc_source_minor": 300000,
+            "source_repere": "S, section 03, tableaux A et B, pièce P03",
+            "valeurs_sources": {
+              "ht_lu": "2 500,00",
+              "tva_lue": "500,00",
+              "ttc_lu": "3 000,00",
+              "date_facture": "25/11/2026",
+              "echeance": "05/12/2026"
+            },
+            "lecture": "proposee"
+          },
+          {
+            "piece_id": "P04",
+            "revision": 1,
+            "facture_ref": "F-103",
+            "fournisseur": "GAMMA ATELIER",
+            "date_facture": "2026-12-01",
+            "echeance": "2026-12-20",
+            "ht_minor": 80000,
+            "tax_minor": 16000,
+            "ttc_source_minor": 97000,
+            "source_repere": "S, section 03, tableaux A et B, pièce P04",
+            "valeurs_sources": {
+              "ht_lu": "800,00",
+              "tva_lue": "160,00",
+              "ttc_lu": "970,00",
+              "date_facture": "01/12/2026",
+              "echeance": "20/12/2026"
+            },
+            "lecture": "proposee"
+          },
+          {
+            "piece_id": "P05",
+            "revision": 1,
+            "facture_ref": "F-104",
+            "fournisseur": "DELTA FOURNITURES",
+            "date_facture": "2026-12-02",
+            "echeance": null,
+            "ht_minor": 150000,
+            "tax_minor": 30000,
+            "ttc_source_minor": 180000,
+            "source_repere": "S, section 03, tableaux A et B, pièce P05",
+            "valeurs_sources": {
+              "ht_lu": "1 500,00",
+              "tva_lue": "300,00",
+              "ttc_lu": "1 800,00",
+              "date_facture": "02/12/2026",
+              "echeance": "Non fournie"
+            },
+            "lecture": "proposee"
+          },
+          {
+            "piece_id": "P06",
+            "revision": 1,
+            "facture_ref": "F-105",
+            "fournisseur": "EPSILON ENTRETIEN",
+            "date_facture": "2026-12-05",
+            "echeance": "2026-12-15",
+            "ht_minor": 60000,
+            "tax_minor": 12000,
+            "ttc_source_minor": 72000,
+            "source_repere": "S, section 03, tableaux A et B, pièce P06",
+            "valeurs_sources": {
+              "ht_lu": "600,00",
+              "tva_lue": "120,00",
+              "ttc_lu": "720,00",
+              "date_facture": "05/12/2026",
+              "echeance": "15/12/2026"
+            },
+            "lecture": "proposee"
+          }
+        ],
+        "paiements": [
+          {
+            "mouvement_id": "B01",
+            "revision": 1,
+            "date": "2026-12-04",
+            "montant_minor": 144000,
+            "reference": "Règlement F-101",
+            "beneficiaire": "ALPHA PAPETERIE",
+            "source_repere": "S, section 04, tableau C, mouvement B01",
+            "montant_source": "1 440,00"
+          },
+          {
+            "mouvement_id": "B02",
+            "revision": 1,
+            "date": "2026-12-08",
+            "montant_minor": 200000,
+            "reference": "Acompte F-102",
+            "beneficiaire": "BETA SERVICES",
+            "source_repere": "S, section 04, tableau C, mouvement B02",
+            "montant_source": "2 000,00"
+          },
+          {
+            "mouvement_id": "B03",
+            "revision": 1,
+            "date": "2026-12-08",
+            "montant_minor": 40000,
+            "reference": "VIR-XXX",
+            "beneficiaire": "Non identifié",
+            "source_repere": "S, section 04, tableau C, mouvement B03",
+            "montant_source": "400,00"
+          }
+        ]
+      }
+    }
+  ],
+  "revisions": [
+    {
+      "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+      "rid": "B01",
+      "revision": 1,
+      "type": "paiement",
+      "source_id": "a5ed7a5d-84dc-4ebf-9489-16bfa59119b5",
+      "contenu": {
+        "mouvement_id": "B01",
+        "revision": 1,
+        "date": "2026-12-04",
+        "montant_minor": 144000,
+        "reference": "Règlement F-101",
+        "beneficiaire": "ALPHA PAPETERIE",
+        "source_repere": "S, section 04, tableau C, mouvement B01",
+        "montant_source": "1 440,00"
+      }
+    },
+    {
+      "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+      "rid": "B02",
+      "revision": 1,
+      "type": "paiement",
+      "source_id": "a5ed7a5d-84dc-4ebf-9489-16bfa59119b5",
+      "contenu": {
+        "mouvement_id": "B02",
+        "revision": 1,
+        "date": "2026-12-08",
+        "montant_minor": 200000,
+        "reference": "Acompte F-102",
+        "beneficiaire": "BETA SERVICES",
+        "source_repere": "S, section 04, tableau C, mouvement B02",
+        "montant_source": "2 000,00"
+      }
+    },
+    {
+      "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+      "rid": "B03",
+      "revision": 1,
+      "type": "paiement",
+      "source_id": "a5ed7a5d-84dc-4ebf-9489-16bfa59119b5",
+      "contenu": {
+        "mouvement_id": "B03",
+        "revision": 1,
+        "date": "2026-12-08",
+        "montant_minor": 40000,
+        "reference": "VIR-XXX",
+        "beneficiaire": "Non identifié",
+        "source_repere": "S, section 04, tableau C, mouvement B03",
+        "montant_source": "400,00"
+      }
+    },
+    {
+      "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+      "rid": "P01",
+      "revision": 1,
+      "type": "facture",
+      "source_id": "a5ed7a5d-84dc-4ebf-9489-16bfa59119b5",
+      "contenu": {
+        "piece_id": "P01",
+        "revision": 1,
+        "facture_ref": "F-101",
+        "fournisseur": "ALPHA PAPETERIE",
+        "date_facture": "2026-11-20",
+        "echeance": "2026-12-07",
+        "ht_minor": 120000,
+        "tax_minor": 24000,
+        "ttc_source_minor": 144000,
+        "source_repere": "S, section 03, tableaux A et B, pièce P01",
+        "valeurs_sources": {
+          "ht_lu": "1 200,00",
+          "tva_lue": "240,00",
+          "ttc_lu": "1 440,00",
+          "date_facture": "20/11/2026",
+          "echeance": "07/12/2026"
+        },
+        "lecture": "proposee"
+      }
+    },
+    {
+      "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+      "rid": "P01",
+      "revision": 2,
+      "type": "facture",
+      "source_id": "a5ed7a5d-84dc-4ebf-9489-16bfa59119b5",
+      "contenu": {
+        "piece_id": "P01",
+        "revision": 2,
+        "facture_ref": "F-101",
+        "fournisseur": "ALPHA PAPETERIE",
+        "date_facture": "2026-11-20",
+        "echeance": "2026-12-07",
+        "ht_minor": 120000,
+        "tax_minor": 24000,
+        "ttc_source_minor": 144000,
+        "source_repere": "S, section 03, tableaux A et B, pièce P01",
+        "valeurs_sources": {
+          "ht_lu": "1 200,00",
+          "tva_lue": "240,00",
+          "ttc_lu": "1 440,00",
+          "date_facture": "20/11/2026",
+          "echeance": "07/12/2026"
+        },
+        "lecture": "relue"
+      }
+    },
+    {
+      "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+      "rid": "P02",
+      "revision": 1,
+      "type": "facture",
+      "source_id": "a5ed7a5d-84dc-4ebf-9489-16bfa59119b5",
+      "contenu": {
+        "piece_id": "P02",
+        "revision": 1,
+        "facture_ref": "F-102",
+        "fournisseur": "BETA SERVICES",
+        "date_facture": "2026-11-25",
+        "echeance": "2026-12-05",
+        "ht_minor": 250000,
+        "tax_minor": 50000,
+        "ttc_source_minor": 300000,
+        "source_repere": "S, section 03, tableaux A et B, pièce P02",
+        "valeurs_sources": {
+          "ht_lu": "2 500,00",
+          "tva_lue": "500,00",
+          "ttc_lu": "3 000,00",
+          "date_facture": "25/11/2026",
+          "echeance": "05/12/2026"
+        },
+        "lecture": "proposee"
+      }
+    },
+    {
+      "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+      "rid": "P02",
+      "revision": 2,
+      "type": "facture",
+      "source_id": "a5ed7a5d-84dc-4ebf-9489-16bfa59119b5",
+      "contenu": {
+        "piece_id": "P02",
+        "revision": 2,
+        "facture_ref": "F-102",
+        "fournisseur": "BETA SERVICES",
+        "date_facture": "2026-11-25",
+        "echeance": "2026-12-05",
+        "ht_minor": 250000,
+        "tax_minor": 50000,
+        "ttc_source_minor": 300000,
+        "source_repere": "S, section 03, tableaux A et B, pièce P02",
+        "valeurs_sources": {
+          "ht_lu": "2 500,00",
+          "tva_lue": "500,00",
+          "ttc_lu": "3 000,00",
+          "date_facture": "25/11/2026",
+          "echeance": "05/12/2026"
+        },
+        "lecture": "relue"
+      }
+    },
+    {
+      "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+      "rid": "P03",
+      "revision": 1,
+      "type": "facture",
+      "source_id": "a5ed7a5d-84dc-4ebf-9489-16bfa59119b5",
+      "contenu": {
+        "piece_id": "P03",
+        "revision": 1,
+        "facture_ref": "F-102",
+        "fournisseur": "BETA SERVICES",
+        "date_facture": "2026-11-25",
+        "echeance": "2026-12-05",
+        "ht_minor": 250000,
+        "tax_minor": 50000,
+        "ttc_source_minor": 300000,
+        "source_repere": "S, section 03, tableaux A et B, pièce P03",
+        "valeurs_sources": {
+          "ht_lu": "2 500,00",
+          "tva_lue": "500,00",
+          "ttc_lu": "3 000,00",
+          "date_facture": "25/11/2026",
+          "echeance": "05/12/2026"
+        },
+        "lecture": "proposee"
+      }
+    },
+    {
+      "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+      "rid": "P03",
+      "revision": 2,
+      "type": "facture",
+      "source_id": "a5ed7a5d-84dc-4ebf-9489-16bfa59119b5",
+      "contenu": {
+        "piece_id": "P03",
+        "revision": 2,
+        "facture_ref": "F-102",
+        "fournisseur": "BETA SERVICES",
+        "date_facture": "2026-11-25",
+        "echeance": "2026-12-05",
+        "ht_minor": 250000,
+        "tax_minor": 50000,
+        "ttc_source_minor": 300000,
+        "source_repere": "S, section 03, tableaux A et B, pièce P03",
+        "valeurs_sources": {
+          "ht_lu": "2 500,00",
+          "tva_lue": "500,00",
+          "ttc_lu": "3 000,00",
+          "date_facture": "25/11/2026",
+          "echeance": "05/12/2026"
+        },
+        "lecture": "relue"
+      }
+    },
+    {
+      "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+      "rid": "P04",
+      "revision": 1,
+      "type": "facture",
+      "source_id": "a5ed7a5d-84dc-4ebf-9489-16bfa59119b5",
+      "contenu": {
+        "piece_id": "P04",
+        "revision": 1,
+        "facture_ref": "F-103",
+        "fournisseur": "GAMMA ATELIER",
+        "date_facture": "2026-12-01",
+        "echeance": "2026-12-20",
+        "ht_minor": 80000,
+        "tax_minor": 16000,
+        "ttc_source_minor": 97000,
+        "source_repere": "S, section 03, tableaux A et B, pièce P04",
+        "valeurs_sources": {
+          "ht_lu": "800,00",
+          "tva_lue": "160,00",
+          "ttc_lu": "970,00",
+          "date_facture": "01/12/2026",
+          "echeance": "20/12/2026"
+        },
+        "lecture": "proposee"
+      }
+    },
+    {
+      "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+      "rid": "P04",
+      "revision": 2,
+      "type": "facture",
+      "source_id": "a5ed7a5d-84dc-4ebf-9489-16bfa59119b5",
+      "contenu": {
+        "piece_id": "P04",
+        "revision": 2,
+        "facture_ref": "F-103",
+        "fournisseur": "GAMMA ATELIER",
+        "date_facture": "2026-12-01",
+        "echeance": "2026-12-20",
+        "ht_minor": 80000,
+        "tax_minor": 16000,
+        "ttc_source_minor": 97000,
+        "source_repere": "S, section 03, tableaux A et B, pièce P04",
+        "valeurs_sources": {
+          "ht_lu": "800,00",
+          "tva_lue": "160,00",
+          "ttc_lu": "970,00",
+          "date_facture": "01/12/2026",
+          "echeance": "20/12/2026"
+        },
+        "lecture": "relue"
+      }
+    },
+    {
+      "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+      "rid": "P05",
+      "revision": 1,
+      "type": "facture",
+      "source_id": "a5ed7a5d-84dc-4ebf-9489-16bfa59119b5",
+      "contenu": {
+        "piece_id": "P05",
+        "revision": 1,
+        "facture_ref": "F-104",
+        "fournisseur": "DELTA FOURNITURES",
+        "date_facture": "2026-12-02",
+        "echeance": null,
+        "ht_minor": 150000,
+        "tax_minor": 30000,
+        "ttc_source_minor": 180000,
+        "source_repere": "S, section 03, tableaux A et B, pièce P05",
+        "valeurs_sources": {
+          "ht_lu": "1 500,00",
+          "tva_lue": "300,00",
+          "ttc_lu": "1 800,00",
+          "date_facture": "02/12/2026",
+          "echeance": "Non fournie"
+        },
+        "lecture": "proposee"
+      }
+    },
+    {
+      "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+      "rid": "P05",
+      "revision": 2,
+      "type": "facture",
+      "source_id": "a5ed7a5d-84dc-4ebf-9489-16bfa59119b5",
+      "contenu": {
+        "piece_id": "P05",
+        "revision": 2,
+        "facture_ref": "F-104",
+        "fournisseur": "DELTA FOURNITURES",
+        "date_facture": "2026-12-02",
+        "echeance": null,
+        "ht_minor": 150000,
+        "tax_minor": 30000,
+        "ttc_source_minor": 180000,
+        "source_repere": "S, section 03, tableaux A et B, pièce P05",
+        "valeurs_sources": {
+          "ht_lu": "1 500,00",
+          "tva_lue": "300,00",
+          "ttc_lu": "1 800,00",
+          "date_facture": "02/12/2026",
+          "echeance": "Non fournie"
+        },
+        "lecture": "relue"
+      }
+    },
+    {
+      "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+      "rid": "P06",
+      "revision": 1,
+      "type": "facture",
+      "source_id": "a5ed7a5d-84dc-4ebf-9489-16bfa59119b5",
+      "contenu": {
+        "piece_id": "P06",
+        "revision": 1,
+        "facture_ref": "F-105",
+        "fournisseur": "EPSILON ENTRETIEN",
+        "date_facture": "2026-12-05",
+        "echeance": "2026-12-15",
+        "ht_minor": 60000,
+        "tax_minor": 12000,
+        "ttc_source_minor": 72000,
+        "source_repere": "S, section 03, tableaux A et B, pièce P06",
+        "valeurs_sources": {
+          "ht_lu": "600,00",
+          "tva_lue": "120,00",
+          "ttc_lu": "720,00",
+          "date_facture": "05/12/2026",
+          "echeance": "15/12/2026"
+        },
+        "lecture": "proposee"
+      }
+    },
+    {
+      "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+      "rid": "P06",
+      "revision": 2,
+      "type": "facture",
+      "source_id": "a5ed7a5d-84dc-4ebf-9489-16bfa59119b5",
+      "contenu": {
+        "piece_id": "P06",
+        "revision": 2,
+        "facture_ref": "F-105",
+        "fournisseur": "EPSILON ENTRETIEN",
+        "date_facture": "2026-12-05",
+        "echeance": "2026-12-15",
+        "ht_minor": 60000,
+        "tax_minor": 12000,
+        "ttc_source_minor": 72000,
+        "source_repere": "S, section 03, tableaux A et B, pièce P06",
+        "valeurs_sources": {
+          "ht_lu": "600,00",
+          "tva_lue": "120,00",
+          "ttc_lu": "720,00",
+          "date_facture": "05/12/2026",
+          "echeance": "15/12/2026"
+        },
+        "lecture": "relue"
+      }
+    }
+  ],
+  "decisions": [
+    {
+      "id": "0d4c2da5-4256-47f5-9dbe-f44a87592b5d",
+      "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+      "rid": "P01",
+      "record_revision": 2,
+      "etat": "active",
+      "contenu": {
+        "piece_id": "P01",
+        "revision": 2,
+        "inclusion": "incluse",
+        "doublon_de": null,
+        "motif": "Transcription et montants contrôlés",
+        "acteur": "relecteur-test"
+      },
+      "controles": {
+        "rules_version": "1.0",
+        "resultat": [
+          {
+            "piece_id": "P01",
+            "ttc_calcule_minor": 144000,
+            "ecart_minor": 0,
+            "doublon_possible_de": null,
+            "anomalies": []
+          },
+          {
+            "piece_id": "P02",
+            "ttc_calcule_minor": 300000,
+            "ecart_minor": 0,
+            "doublon_possible_de": null,
+            "anomalies": []
+          },
+          {
+            "piece_id": "P03",
+            "ttc_calcule_minor": 300000,
+            "ecart_minor": 0,
+            "doublon_possible_de": "P02",
+            "anomalies": [
+              "doublon_possible"
+            ]
+          },
+          {
+            "piece_id": "P04",
+            "ttc_calcule_minor": 96000,
+            "ecart_minor": 1000,
+            "doublon_possible_de": null,
+            "anomalies": [
+              "ecart_ttc"
+            ]
+          },
+          {
+            "piece_id": "P05",
+            "ttc_calcule_minor": 180000,
+            "ecart_minor": 0,
+            "doublon_possible_de": null,
+            "anomalies": [
+              "echeance_non_fournie"
+            ]
+          },
+          {
+            "piece_id": "P06",
+            "ttc_calcule_minor": 72000,
+            "ecart_minor": 0,
+            "doublon_possible_de": null,
+            "anomalies": []
+          }
+        ],
+        "references_courantes": {
+          "B01": 1,
+          "B02": 1,
+          "B03": 1,
+          "P01": 2,
+          "P02": 2,
+          "P03": 2,
+          "P04": 2,
+          "P05": 2,
+          "P06": 2
+        }
+      },
+      "date": "2026-12-10T07:05:01.311691+00:00"
+    },
+    {
+      "id": "f269bd35-d94b-451f-bf59-9e6ef8adc7eb",
+      "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+      "rid": "P02",
+      "record_revision": 2,
+      "etat": "active",
+      "contenu": {
+        "piece_id": "P02",
+        "revision": 2,
+        "inclusion": "incluse",
+        "doublon_de": null,
+        "motif": "Original contrôlé",
+        "acteur": "relecteur-test"
+      },
+      "controles": {
+        "rules_version": "1.0",
+        "resultat": [
+          {
+            "piece_id": "P01",
+            "ttc_calcule_minor": 144000,
+            "ecart_minor": 0,
+            "doublon_possible_de": null,
+            "anomalies": []
+          },
+          {
+            "piece_id": "P02",
+            "ttc_calcule_minor": 300000,
+            "ecart_minor": 0,
+            "doublon_possible_de": null,
+            "anomalies": []
+          },
+          {
+            "piece_id": "P03",
+            "ttc_calcule_minor": 300000,
+            "ecart_minor": 0,
+            "doublon_possible_de": "P02",
+            "anomalies": [
+              "doublon_possible"
+            ]
+          },
+          {
+            "piece_id": "P04",
+            "ttc_calcule_minor": 96000,
+            "ecart_minor": 1000,
+            "doublon_possible_de": null,
+            "anomalies": [
+              "ecart_ttc"
+            ]
+          },
+          {
+            "piece_id": "P05",
+            "ttc_calcule_minor": 180000,
+            "ecart_minor": 0,
+            "doublon_possible_de": null,
+            "anomalies": [
+              "echeance_non_fournie"
+            ]
+          },
+          {
+            "piece_id": "P06",
+            "ttc_calcule_minor": 72000,
+            "ecart_minor": 0,
+            "doublon_possible_de": null,
+            "anomalies": []
+          }
+        ],
+        "references_courantes": {
+          "B01": 1,
+          "B02": 1,
+          "B03": 1,
+          "P01": 2,
+          "P02": 2,
+          "P03": 2,
+          "P04": 2,
+          "P05": 2,
+          "P06": 2
+        }
+      },
+      "date": "2026-12-10T07:05:01.355562+00:00"
+    },
+    {
+      "id": "c0a6895f-58fa-4461-ac81-9face7157e94",
+      "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+      "rid": "P03",
+      "record_revision": 2,
+      "etat": "active",
+      "contenu": {
+        "piece_id": "P03",
+        "revision": 2,
+        "inclusion": "exclue",
+        "doublon_de": "P02",
+        "motif": "Copie confirmée de P02",
+        "acteur": "relecteur-test"
+      },
+      "controles": {
+        "rules_version": "1.0",
+        "resultat": [
+          {
+            "piece_id": "P01",
+            "ttc_calcule_minor": 144000,
+            "ecart_minor": 0,
+            "doublon_possible_de": null,
+            "anomalies": []
+          },
+          {
+            "piece_id": "P02",
+            "ttc_calcule_minor": 300000,
+            "ecart_minor": 0,
+            "doublon_possible_de": null,
+            "anomalies": []
+          },
+          {
+            "piece_id": "P03",
+            "ttc_calcule_minor": 300000,
+            "ecart_minor": 0,
+            "doublon_possible_de": "P02",
+            "anomalies": [
+              "doublon_possible"
+            ]
+          },
+          {
+            "piece_id": "P04",
+            "ttc_calcule_minor": 96000,
+            "ecart_minor": 1000,
+            "doublon_possible_de": null,
+            "anomalies": [
+              "ecart_ttc"
+            ]
+          },
+          {
+            "piece_id": "P05",
+            "ttc_calcule_minor": 180000,
+            "ecart_minor": 0,
+            "doublon_possible_de": null,
+            "anomalies": [
+              "echeance_non_fournie"
+            ]
+          },
+          {
+            "piece_id": "P06",
+            "ttc_calcule_minor": 72000,
+            "ecart_minor": 0,
+            "doublon_possible_de": null,
+            "anomalies": []
+          }
+        ],
+        "references_courantes": {
+          "B01": 1,
+          "B02": 1,
+          "B03": 1,
+          "P01": 2,
+          "P02": 2,
+          "P03": 2,
+          "P04": 2,
+          "P05": 2,
+          "P06": 2
+        }
+      },
+      "date": "2026-12-10T07:05:01.393237+00:00"
+    },
+    {
+      "id": "cf6c69fb-7fcc-48a1-bcc0-f5452f1d0c20",
+      "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+      "rid": "P04",
+      "record_revision": 2,
+      "etat": "active",
+      "contenu": {
+        "piece_id": "P04",
+        "revision": 2,
+        "inclusion": "suspendue",
+        "doublon_de": null,
+        "motif": "Écart de 10 MAD à clarifier",
+        "acteur": "relecteur-test"
+      },
+      "controles": {
+        "rules_version": "1.0",
+        "resultat": [
+          {
+            "piece_id": "P01",
+            "ttc_calcule_minor": 144000,
+            "ecart_minor": 0,
+            "doublon_possible_de": null,
+            "anomalies": []
+          },
+          {
+            "piece_id": "P02",
+            "ttc_calcule_minor": 300000,
+            "ecart_minor": 0,
+            "doublon_possible_de": null,
+            "anomalies": []
+          },
+          {
+            "piece_id": "P03",
+            "ttc_calcule_minor": 300000,
+            "ecart_minor": 0,
+            "doublon_possible_de": "P02",
+            "anomalies": [
+              "doublon_possible"
+            ]
+          },
+          {
+            "piece_id": "P04",
+            "ttc_calcule_minor": 96000,
+            "ecart_minor": 1000,
+            "doublon_possible_de": null,
+            "anomalies": [
+              "ecart_ttc"
+            ]
+          },
+          {
+            "piece_id": "P05",
+            "ttc_calcule_minor": 180000,
+            "ecart_minor": 0,
+            "doublon_possible_de": null,
+            "anomalies": [
+              "echeance_non_fournie"
+            ]
+          },
+          {
+            "piece_id": "P06",
+            "ttc_calcule_minor": 72000,
+            "ecart_minor": 0,
+            "doublon_possible_de": null,
+            "anomalies": []
+          }
+        ],
+        "references_courantes": {
+          "B01": 1,
+          "B02": 1,
+          "B03": 1,
+          "P01": 2,
+          "P02": 2,
+          "P03": 2,
+          "P04": 2,
+          "P05": 2,
+          "P06": 2
+        }
+      },
+      "date": "2026-12-10T07:05:01.430339+00:00"
+    },
+    {
+      "id": "8e6f84b2-3463-4437-9a35-b4ba7ca7d895",
+      "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+      "rid": "P05",
+      "record_revision": 2,
+      "etat": "active",
+      "contenu": {
+        "piece_id": "P05",
+        "revision": 2,
+        "inclusion": "incluse",
+        "doublon_de": null,
+        "motif": "Montants contrôlés ; échéance à obtenir",
+        "acteur": "relecteur-test"
+      },
+      "controles": {
+        "rules_version": "1.0",
+        "resultat": [
+          {
+            "piece_id": "P01",
+            "ttc_calcule_minor": 144000,
+            "ecart_minor": 0,
+            "doublon_possible_de": null,
+            "anomalies": []
+          },
+          {
+            "piece_id": "P02",
+            "ttc_calcule_minor": 300000,
+            "ecart_minor": 0,
+            "doublon_possible_de": null,
+            "anomalies": []
+          },
+          {
+            "piece_id": "P03",
+            "ttc_calcule_minor": 300000,
+            "ecart_minor": 0,
+            "doublon_possible_de": "P02",
+            "anomalies": [
+              "doublon_possible"
+            ]
+          },
+          {
+            "piece_id": "P04",
+            "ttc_calcule_minor": 96000,
+            "ecart_minor": 1000,
+            "doublon_possible_de": null,
+            "anomalies": [
+              "ecart_ttc"
+            ]
+          },
+          {
+            "piece_id": "P05",
+            "ttc_calcule_minor": 180000,
+            "ecart_minor": 0,
+            "doublon_possible_de": null,
+            "anomalies": [
+              "echeance_non_fournie"
+            ]
+          },
+          {
+            "piece_id": "P06",
+            "ttc_calcule_minor": 72000,
+            "ecart_minor": 0,
+            "doublon_possible_de": null,
+            "anomalies": []
+          }
+        ],
+        "references_courantes": {
+          "B01": 1,
+          "B02": 1,
+          "B03": 1,
+          "P01": 2,
+          "P02": 2,
+          "P03": 2,
+          "P04": 2,
+          "P05": 2,
+          "P06": 2
+        }
+      },
+      "date": "2026-12-10T07:05:01.468727+00:00"
+    },
+    {
+      "id": "0f8cac42-8976-407b-9a7a-6306b692332e",
+      "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+      "rid": "P06",
+      "record_revision": 2,
+      "etat": "active",
+      "contenu": {
+        "piece_id": "P06",
+        "revision": 2,
+        "inclusion": "incluse",
+        "doublon_de": null,
+        "motif": "Transcription et montants contrôlés",
+        "acteur": "relecteur-test"
+      },
+      "controles": {
+        "rules_version": "1.0",
+        "resultat": [
+          {
+            "piece_id": "P01",
+            "ttc_calcule_minor": 144000,
+            "ecart_minor": 0,
+            "doublon_possible_de": null,
+            "anomalies": []
+          },
+          {
+            "piece_id": "P02",
+            "ttc_calcule_minor": 300000,
+            "ecart_minor": 0,
+            "doublon_possible_de": null,
+            "anomalies": []
+          },
+          {
+            "piece_id": "P03",
+            "ttc_calcule_minor": 300000,
+            "ecart_minor": 0,
+            "doublon_possible_de": "P02",
+            "anomalies": [
+              "doublon_possible"
+            ]
+          },
+          {
+            "piece_id": "P04",
+            "ttc_calcule_minor": 96000,
+            "ecart_minor": 1000,
+            "doublon_possible_de": null,
+            "anomalies": [
+              "ecart_ttc"
+            ]
+          },
+          {
+            "piece_id": "P05",
+            "ttc_calcule_minor": 180000,
+            "ecart_minor": 0,
+            "doublon_possible_de": null,
+            "anomalies": [
+              "echeance_non_fournie"
+            ]
+          },
+          {
+            "piece_id": "P06",
+            "ttc_calcule_minor": 72000,
+            "ecart_minor": 0,
+            "doublon_possible_de": null,
+            "anomalies": []
+          }
+        ],
+        "references_courantes": {
+          "B01": 1,
+          "B02": 1,
+          "B03": 1,
+          "P01": 2,
+          "P02": 2,
+          "P03": 2,
+          "P04": 2,
+          "P05": 2,
+          "P06": 2
+        }
+      },
+      "date": "2026-12-10T07:05:01.514903+00:00"
+    }
+  ],
+  "affectations": [
+    {
+      "id": "87238653-605a-479c-a93b-1a56d193d619",
+      "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+      "piece_id": "P01",
+      "facture_revision": 2,
+      "mouvement_id": "B01",
+      "paiement_revision": 1,
+      "etat": "active",
+      "contenu": {
+        "mouvement_id": "B01",
+        "paiement_revision": 1,
+        "piece_id": "P01",
+        "facture_revision": 2,
+        "montant_minor": 144000,
+        "justification": "Référence F-101 et bénéficiaire concordants",
+        "acteur": "relecteur-test"
+      },
+      "date": "2026-12-10T07:05:01.584134+00:00"
+    },
+    {
+      "id": "6d644dba-dcf3-4292-ab8a-cf476577be24",
+      "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+      "piece_id": "P02",
+      "facture_revision": 2,
+      "mouvement_id": "B02",
+      "paiement_revision": 1,
+      "etat": "active",
+      "contenu": {
+        "mouvement_id": "B02",
+        "paiement_revision": 1,
+        "piece_id": "P02",
+        "facture_revision": 2,
+        "montant_minor": 200000,
+        "justification": "Référence F-102 et bénéficiaire concordants",
+        "acteur": "relecteur-test"
+      },
+      "date": "2026-12-10T07:05:01.663155+00:00"
+    }
+  ],
+  "traces": [
+    {
+      "id": "3547db2a-0243-4d2e-bf54-f5c3168e4b19",
+      "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+      "contenu": {
+        "consigne": "Importer le lot structuré sans décider des inclusions ni des affectations",
+        "contexte": {
+          "source_id": "a5ed7a5d-84dc-4ebf-9489-16bfa59119b5",
+          "processing_mode": "donnees_structurees"
+        },
+        "outil": "import_structure",
+        "reponse_initiale": {
+          "schema_version": "1.0",
+          "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+          "devise": "MAD",
+          "date_situation": "2026-12-09",
+          "processing_mode": "donnees_structurees",
+          "factures": [
+            {
+              "piece_id": "P01",
+              "revision": 1,
+              "facture_ref": "F-101",
+              "fournisseur": "ALPHA PAPETERIE",
+              "date_facture": "2026-11-20",
+              "echeance": "2026-12-07",
+              "ht_minor": 120000,
+              "tax_minor": 24000,
+              "ttc_source_minor": 144000,
+              "source_repere": "S, section 03, tableaux A et B, pièce P01",
+              "valeurs_sources": {
+                "ht_lu": "1 200,00",
+                "tva_lue": "240,00",
+                "ttc_lu": "1 440,00",
+                "date_facture": "20/11/2026",
+                "echeance": "07/12/2026"
+              },
+              "lecture": "proposee"
+            },
+            {
+              "piece_id": "P02",
+              "revision": 1,
+              "facture_ref": "F-102",
+              "fournisseur": "BETA SERVICES",
+              "date_facture": "2026-11-25",
+              "echeance": "2026-12-05",
+              "ht_minor": 250000,
+              "tax_minor": 50000,
+              "ttc_source_minor": 300000,
+              "source_repere": "S, section 03, tableaux A et B, pièce P02",
+              "valeurs_sources": {
+                "ht_lu": "2 500,00",
+                "tva_lue": "500,00",
+                "ttc_lu": "3 000,00",
+                "date_facture": "25/11/2026",
+                "echeance": "05/12/2026"
+              },
+              "lecture": "proposee"
+            },
+            {
+              "piece_id": "P03",
+              "revision": 1,
+              "facture_ref": "F-102",
+              "fournisseur": "BETA SERVICES",
+              "date_facture": "2026-11-25",
+              "echeance": "2026-12-05",
+              "ht_minor": 250000,
+              "tax_minor": 50000,
+              "ttc_source_minor": 300000,
+              "source_repere": "S, section 03, tableaux A et B, pièce P03",
+              "valeurs_sources": {
+                "ht_lu": "2 500,00",
+                "tva_lue": "500,00",
+                "ttc_lu": "3 000,00",
+                "date_facture": "25/11/2026",
+                "echeance": "05/12/2026"
+              },
+              "lecture": "proposee"
+            },
+            {
+              "piece_id": "P04",
+              "revision": 1,
+              "facture_ref": "F-103",
+              "fournisseur": "GAMMA ATELIER",
+              "date_facture": "2026-12-01",
+              "echeance": "2026-12-20",
+              "ht_minor": 80000,
+              "tax_minor": 16000,
+              "ttc_source_minor": 97000,
+              "source_repere": "S, section 03, tableaux A et B, pièce P04",
+              "valeurs_sources": {
+                "ht_lu": "800,00",
+                "tva_lue": "160,00",
+                "ttc_lu": "970,00",
+                "date_facture": "01/12/2026",
+                "echeance": "20/12/2026"
+              },
+              "lecture": "proposee"
+            },
+            {
+              "piece_id": "P05",
+              "revision": 1,
+              "facture_ref": "F-104",
+              "fournisseur": "DELTA FOURNITURES",
+              "date_facture": "2026-12-02",
+              "echeance": null,
+              "ht_minor": 150000,
+              "tax_minor": 30000,
+              "ttc_source_minor": 180000,
+              "source_repere": "S, section 03, tableaux A et B, pièce P05",
+              "valeurs_sources": {
+                "ht_lu": "1 500,00",
+                "tva_lue": "300,00",
+                "ttc_lu": "1 800,00",
+                "date_facture": "02/12/2026",
+                "echeance": "Non fournie"
+              },
+              "lecture": "proposee"
+            },
+            {
+              "piece_id": "P06",
+              "revision": 1,
+              "facture_ref": "F-105",
+              "fournisseur": "EPSILON ENTRETIEN",
+              "date_facture": "2026-12-05",
+              "echeance": "2026-12-15",
+              "ht_minor": 60000,
+              "tax_minor": 12000,
+              "ttc_source_minor": 72000,
+              "source_repere": "S, section 03, tableaux A et B, pièce P06",
+              "valeurs_sources": {
+                "ht_lu": "600,00",
+                "tva_lue": "120,00",
+                "ttc_lu": "720,00",
+                "date_facture": "05/12/2026",
+                "echeance": "15/12/2026"
+              },
+              "lecture": "proposee"
+            }
+          ],
+          "paiements": [
+            {
+              "mouvement_id": "B01",
+              "revision": 1,
+              "date": "2026-12-04",
+              "montant_minor": 144000,
+              "reference": "Règlement F-101",
+              "beneficiaire": "ALPHA PAPETERIE",
+              "source_repere": "S, section 04, tableau C, mouvement B01",
+              "montant_source": "1 440,00"
+            },
+            {
+              "mouvement_id": "B02",
+              "revision": 1,
+              "date": "2026-12-08",
+              "montant_minor": 200000,
+              "reference": "Acompte F-102",
+              "beneficiaire": "BETA SERVICES",
+              "source_repere": "S, section 04, tableau C, mouvement B02",
+              "montant_source": "2 000,00"
+            },
+            {
+              "mouvement_id": "B03",
+              "revision": 1,
+              "date": "2026-12-08",
+              "montant_minor": 40000,
+              "reference": "VIR-XXX",
+              "beneficiaire": "Non identifié",
+              "source_repere": "S, section 04, tableau C, mouvement B03",
+              "montant_source": "400,00"
+            }
+          ]
+        }
+      },
+      "date": "2026-12-10T07:05:01.083163+00:00"
+    }
+  ],
+  "audit": [
+    {
+      "id": "f4c8d09b-7e2d-41d6-acfa-91ff0cd9ca84",
+      "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+      "revision": 1,
+      "action": "creer_dossier",
+      "acteur": "relecteur-test",
+      "motif": "Création de la mission",
+      "date": "2026-12-10T07:05:01.047614+00:00",
+      "avant": null,
+      "apres": {
+        "titre": "Scénario corrigé de recette A2",
+        "date_situation": "2026-12-09",
+        "devise": "MAD",
+        "processing_mode": "donnees_structurees",
+        "acteur": "relecteur-test"
+      }
+    },
+    {
+      "id": "91bd58f4-142a-45f2-a7cc-e2c96959e7a5",
+      "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+      "revision": 2,
+      "action": "importer",
+      "acteur": "relecteur-test",
+      "motif": "Scénario corrigé explicite de recette",
+      "date": "2026-12-10T07:05:01.087269+00:00",
+      "avant": {
+        "mission": {
+          "id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+          "titre": "Scénario corrigé de recette A2",
+          "date_situation": "2026-12-09",
+          "devise": "MAD",
+          "processing_mode": "donnees_structurees",
+          "revision": 1
+        },
+        "references": {},
+        "decisions": [],
+        "affectations": []
+      },
+      "apres": {
+        "etat": {
+          "mission": {
+            "id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+            "titre": "Scénario corrigé de recette A2",
+            "date_situation": "2026-12-09",
+            "devise": "MAD",
+            "processing_mode": "donnees_structurees",
+            "revision": 2
+          },
+          "references": {
+            "B01": 1,
+            "B02": 1,
+            "B03": 1,
+            "P01": 1,
+            "P02": 1,
+            "P03": 1,
+            "P04": 1,
+            "P05": 1,
+            "P06": 1
+          },
+          "decisions": [],
+          "affectations": []
+        },
+        "commande": {
+          "expected_revision": 1,
+          "acteur": "relecteur-test",
+          "motif": "Scénario corrigé explicite de recette",
+          "idempotency_key": "preuve-source",
+          "lot": {
+            "schema_version": "1.0",
+            "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+            "devise": "MAD",
+            "date_situation": "2026-12-09",
+            "processing_mode": "donnees_structurees",
+            "factures": [
+              {
+                "piece_id": "P01",
+                "revision": 1,
+                "facture_ref": "F-101",
+                "fournisseur": "ALPHA PAPETERIE",
+                "date_facture": "2026-11-20",
+                "echeance": "2026-12-07",
+                "ht_minor": 120000,
+                "tax_minor": 24000,
+                "ttc_source_minor": 144000,
+                "source_repere": "S, section 03, tableaux A et B, pièce P01",
+                "valeurs_sources": {
+                  "ht_lu": "1 200,00",
+                  "tva_lue": "240,00",
+                  "ttc_lu": "1 440,00",
+                  "date_facture": "20/11/2026",
+                  "echeance": "07/12/2026"
+                },
+                "lecture": "proposee"
+              },
+              {
+                "piece_id": "P02",
+                "revision": 1,
+                "facture_ref": "F-102",
+                "fournisseur": "BETA SERVICES",
+                "date_facture": "2026-11-25",
+                "echeance": "2026-12-05",
+                "ht_minor": 250000,
+                "tax_minor": 50000,
+                "ttc_source_minor": 300000,
+                "source_repere": "S, section 03, tableaux A et B, pièce P02",
+                "valeurs_sources": {
+                  "ht_lu": "2 500,00",
+                  "tva_lue": "500,00",
+                  "ttc_lu": "3 000,00",
+                  "date_facture": "25/11/2026",
+                  "echeance": "05/12/2026"
+                },
+                "lecture": "proposee"
+              },
+              {
+                "piece_id": "P03",
+                "revision": 1,
+                "facture_ref": "F-102",
+                "fournisseur": "BETA SERVICES",
+                "date_facture": "2026-11-25",
+                "echeance": "2026-12-05",
+                "ht_minor": 250000,
+                "tax_minor": 50000,
+                "ttc_source_minor": 300000,
+                "source_repere": "S, section 03, tableaux A et B, pièce P03",
+                "valeurs_sources": {
+                  "ht_lu": "2 500,00",
+                  "tva_lue": "500,00",
+                  "ttc_lu": "3 000,00",
+                  "date_facture": "25/11/2026",
+                  "echeance": "05/12/2026"
+                },
+                "lecture": "proposee"
+              },
+              {
+                "piece_id": "P04",
+                "revision": 1,
+                "facture_ref": "F-103",
+                "fournisseur": "GAMMA ATELIER",
+                "date_facture": "2026-12-01",
+                "echeance": "2026-12-20",
+                "ht_minor": 80000,
+                "tax_minor": 16000,
+                "ttc_source_minor": 97000,
+                "source_repere": "S, section 03, tableaux A et B, pièce P04",
+                "valeurs_sources": {
+                  "ht_lu": "800,00",
+                  "tva_lue": "160,00",
+                  "ttc_lu": "970,00",
+                  "date_facture": "01/12/2026",
+                  "echeance": "20/12/2026"
+                },
+                "lecture": "proposee"
+              },
+              {
+                "piece_id": "P05",
+                "revision": 1,
+                "facture_ref": "F-104",
+                "fournisseur": "DELTA FOURNITURES",
+                "date_facture": "2026-12-02",
+                "echeance": null,
+                "ht_minor": 150000,
+                "tax_minor": 30000,
+                "ttc_source_minor": 180000,
+                "source_repere": "S, section 03, tableaux A et B, pièce P05",
+                "valeurs_sources": {
+                  "ht_lu": "1 500,00",
+                  "tva_lue": "300,00",
+                  "ttc_lu": "1 800,00",
+                  "date_facture": "02/12/2026",
+                  "echeance": "Non fournie"
+                },
+                "lecture": "proposee"
+              },
+              {
+                "piece_id": "P06",
+                "revision": 1,
+                "facture_ref": "F-105",
+                "fournisseur": "EPSILON ENTRETIEN",
+                "date_facture": "2026-12-05",
+                "echeance": "2026-12-15",
+                "ht_minor": 60000,
+                "tax_minor": 12000,
+                "ttc_source_minor": 72000,
+                "source_repere": "S, section 03, tableaux A et B, pièce P06",
+                "valeurs_sources": {
+                  "ht_lu": "600,00",
+                  "tva_lue": "120,00",
+                  "ttc_lu": "720,00",
+                  "date_facture": "05/12/2026",
+                  "echeance": "15/12/2026"
+                },
+                "lecture": "proposee"
+              }
+            ],
+            "paiements": [
+              {
+                "mouvement_id": "B01",
+                "revision": 1,
+                "date": "2026-12-04",
+                "montant_minor": 144000,
+                "reference": "Règlement F-101",
+                "beneficiaire": "ALPHA PAPETERIE",
+                "source_repere": "S, section 04, tableau C, mouvement B01",
+                "montant_source": "1 440,00"
+              },
+              {
+                "mouvement_id": "B02",
+                "revision": 1,
+                "date": "2026-12-08",
+                "montant_minor": 200000,
+                "reference": "Acompte F-102",
+                "beneficiaire": "BETA SERVICES",
+                "source_repere": "S, section 04, tableau C, mouvement B02",
+                "montant_source": "2 000,00"
+              },
+              {
+                "mouvement_id": "B03",
+                "revision": 1,
+                "date": "2026-12-08",
+                "montant_minor": 40000,
+                "reference": "VIR-XXX",
+                "beneficiaire": "Non identifié",
+                "source_repere": "S, section 04, tableau C, mouvement B03",
+                "montant_source": "400,00"
+              }
+            ]
+          }
+        },
+        "enregistrement_id": null
+      }
+    },
+    {
+      "id": "b08367e4-a762-4f96-a2f8-657341cfcd5a",
+      "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+      "revision": 3,
+      "action": "corriger",
+      "acteur": "relecteur-test",
+      "motif": "Scénario corrigé explicite de recette",
+      "date": "2026-12-10T07:05:01.121727+00:00",
+      "avant": {
+        "mission": {
+          "id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+          "titre": "Scénario corrigé de recette A2",
+          "date_situation": "2026-12-09",
+          "devise": "MAD",
+          "processing_mode": "donnees_structurees",
+          "revision": 2
+        },
+        "references": {
+          "B01": 1,
+          "B02": 1,
+          "B03": 1,
+          "P01": 1,
+          "P02": 1,
+          "P03": 1,
+          "P04": 1,
+          "P05": 1,
+          "P06": 1
+        },
+        "decisions": [],
+        "affectations": []
+      },
+      "apres": {
+        "etat": {
+          "mission": {
+            "id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+            "titre": "Scénario corrigé de recette A2",
+            "date_situation": "2026-12-09",
+            "devise": "MAD",
+            "processing_mode": "donnees_structurees",
+            "revision": 3
+          },
+          "references": {
+            "B01": 1,
+            "B02": 1,
+            "B03": 1,
+            "P01": 2,
+            "P02": 1,
+            "P03": 1,
+            "P04": 1,
+            "P05": 1,
+            "P06": 1
+          },
+          "decisions": [],
+          "affectations": []
+        },
+        "commande": {
+          "expected_revision": 2,
+          "acteur": "relecteur-test",
+          "motif": "Scénario corrigé explicite de recette",
+          "modifications": {
+            "lecture": "relue"
+          }
+        },
+        "enregistrement_id": "P01"
+      }
+    },
+    {
+      "id": "71d71742-5d9e-4214-bc26-fa1e3c4fc106",
+      "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+      "revision": 4,
+      "action": "corriger",
+      "acteur": "relecteur-test",
+      "motif": "Scénario corrigé explicite de recette",
+      "date": "2026-12-10T07:05:01.152771+00:00",
+      "avant": {
+        "mission": {
+          "id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+          "titre": "Scénario corrigé de recette A2",
+          "date_situation": "2026-12-09",
+          "devise": "MAD",
+          "processing_mode": "donnees_structurees",
+          "revision": 3
+        },
+        "references": {
+          "B01": 1,
+          "B02": 1,
+          "B03": 1,
+          "P01": 2,
+          "P02": 1,
+          "P03": 1,
+          "P04": 1,
+          "P05": 1,
+          "P06": 1
+        },
+        "decisions": [],
+        "affectations": []
+      },
+      "apres": {
+        "etat": {
+          "mission": {
+            "id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+            "titre": "Scénario corrigé de recette A2",
+            "date_situation": "2026-12-09",
+            "devise": "MAD",
+            "processing_mode": "donnees_structurees",
+            "revision": 4
+          },
+          "references": {
+            "B01": 1,
+            "B02": 1,
+            "B03": 1,
+            "P01": 2,
+            "P02": 2,
+            "P03": 1,
+            "P04": 1,
+            "P05": 1,
+            "P06": 1
+          },
+          "decisions": [],
+          "affectations": []
+        },
+        "commande": {
+          "expected_revision": 3,
+          "acteur": "relecteur-test",
+          "motif": "Scénario corrigé explicite de recette",
+          "modifications": {
+            "lecture": "relue"
+          }
+        },
+        "enregistrement_id": "P02"
+      }
+    },
+    {
+      "id": "c30795a1-6e40-4e74-9b5b-dace775d925d",
+      "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+      "revision": 5,
+      "action": "corriger",
+      "acteur": "relecteur-test",
+      "motif": "Scénario corrigé explicite de recette",
+      "date": "2026-12-10T07:05:01.185917+00:00",
+      "avant": {
+        "mission": {
+          "id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+          "titre": "Scénario corrigé de recette A2",
+          "date_situation": "2026-12-09",
+          "devise": "MAD",
+          "processing_mode": "donnees_structurees",
+          "revision": 4
+        },
+        "references": {
+          "B01": 1,
+          "B02": 1,
+          "B03": 1,
+          "P01": 2,
+          "P02": 2,
+          "P03": 1,
+          "P04": 1,
+          "P05": 1,
+          "P06": 1
+        },
+        "decisions": [],
+        "affectations": []
+      },
+      "apres": {
+        "etat": {
+          "mission": {
+            "id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+            "titre": "Scénario corrigé de recette A2",
+            "date_situation": "2026-12-09",
+            "devise": "MAD",
+            "processing_mode": "donnees_structurees",
+            "revision": 5
+          },
+          "references": {
+            "B01": 1,
+            "B02": 1,
+            "B03": 1,
+            "P01": 2,
+            "P02": 2,
+            "P03": 2,
+            "P04": 1,
+            "P05": 1,
+            "P06": 1
+          },
+          "decisions": [],
+          "affectations": []
+        },
+        "commande": {
+          "expected_revision": 4,
+          "acteur": "relecteur-test",
+          "motif": "Scénario corrigé explicite de recette",
+          "modifications": {
+            "lecture": "relue"
+          }
+        },
+        "enregistrement_id": "P03"
+      }
+    },
+    {
+      "id": "e86b62ca-15bf-41dc-8be6-6c52626ab309",
+      "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+      "revision": 6,
+      "action": "corriger",
+      "acteur": "relecteur-test",
+      "motif": "Scénario corrigé explicite de recette",
+      "date": "2026-12-10T07:05:01.216714+00:00",
+      "avant": {
+        "mission": {
+          "id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+          "titre": "Scénario corrigé de recette A2",
+          "date_situation": "2026-12-09",
+          "devise": "MAD",
+          "processing_mode": "donnees_structurees",
+          "revision": 5
+        },
+        "references": {
+          "B01": 1,
+          "B02": 1,
+          "B03": 1,
+          "P01": 2,
+          "P02": 2,
+          "P03": 2,
+          "P04": 1,
+          "P05": 1,
+          "P06": 1
+        },
+        "decisions": [],
+        "affectations": []
+      },
+      "apres": {
+        "etat": {
+          "mission": {
+            "id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+            "titre": "Scénario corrigé de recette A2",
+            "date_situation": "2026-12-09",
+            "devise": "MAD",
+            "processing_mode": "donnees_structurees",
+            "revision": 6
+          },
+          "references": {
+            "B01": 1,
+            "B02": 1,
+            "B03": 1,
+            "P01": 2,
+            "P02": 2,
+            "P03": 2,
+            "P04": 2,
+            "P05": 1,
+            "P06": 1
+          },
+          "decisions": [],
+          "affectations": []
+        },
+        "commande": {
+          "expected_revision": 5,
+          "acteur": "relecteur-test",
+          "motif": "Scénario corrigé explicite de recette",
+          "modifications": {
+            "lecture": "relue"
+          }
+        },
+        "enregistrement_id": "P04"
+      }
+    },
+    {
+      "id": "6e718453-35ff-4470-b73e-62a78eccde35",
+      "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+      "revision": 7,
+      "action": "corriger",
+      "acteur": "relecteur-test",
+      "motif": "Scénario corrigé explicite de recette",
+      "date": "2026-12-10T07:05:01.246207+00:00",
+      "avant": {
+        "mission": {
+          "id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+          "titre": "Scénario corrigé de recette A2",
+          "date_situation": "2026-12-09",
+          "devise": "MAD",
+          "processing_mode": "donnees_structurees",
+          "revision": 6
+        },
+        "references": {
+          "B01": 1,
+          "B02": 1,
+          "B03": 1,
+          "P01": 2,
+          "P02": 2,
+          "P03": 2,
+          "P04": 2,
+          "P05": 1,
+          "P06": 1
+        },
+        "decisions": [],
+        "affectations": []
+      },
+      "apres": {
+        "etat": {
+          "mission": {
+            "id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+            "titre": "Scénario corrigé de recette A2",
+            "date_situation": "2026-12-09",
+            "devise": "MAD",
+            "processing_mode": "donnees_structurees",
+            "revision": 7
+          },
+          "references": {
+            "B01": 1,
+            "B02": 1,
+            "B03": 1,
+            "P01": 2,
+            "P02": 2,
+            "P03": 2,
+            "P04": 2,
+            "P05": 2,
+            "P06": 1
+          },
+          "decisions": [],
+          "affectations": []
+        },
+        "commande": {
+          "expected_revision": 6,
+          "acteur": "relecteur-test",
+          "motif": "Scénario corrigé explicite de recette",
+          "modifications": {
+            "lecture": "relue"
+          }
+        },
+        "enregistrement_id": "P05"
+      }
+    },
+    {
+      "id": "cba53eff-45b0-4fea-b471-112be7ce0820",
+      "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+      "revision": 8,
+      "action": "corriger",
+      "acteur": "relecteur-test",
+      "motif": "Scénario corrigé explicite de recette",
+      "date": "2026-12-10T07:05:01.281042+00:00",
+      "avant": {
+        "mission": {
+          "id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+          "titre": "Scénario corrigé de recette A2",
+          "date_situation": "2026-12-09",
+          "devise": "MAD",
+          "processing_mode": "donnees_structurees",
+          "revision": 7
+        },
+        "references": {
+          "B01": 1,
+          "B02": 1,
+          "B03": 1,
+          "P01": 2,
+          "P02": 2,
+          "P03": 2,
+          "P04": 2,
+          "P05": 2,
+          "P06": 1
+        },
+        "decisions": [],
+        "affectations": []
+      },
+      "apres": {
+        "etat": {
+          "mission": {
+            "id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+            "titre": "Scénario corrigé de recette A2",
+            "date_situation": "2026-12-09",
+            "devise": "MAD",
+            "processing_mode": "donnees_structurees",
+            "revision": 8
+          },
+          "references": {
+            "B01": 1,
+            "B02": 1,
+            "B03": 1,
+            "P01": 2,
+            "P02": 2,
+            "P03": 2,
+            "P04": 2,
+            "P05": 2,
+            "P06": 2
+          },
+          "decisions": [],
+          "affectations": []
+        },
+        "commande": {
+          "expected_revision": 7,
+          "acteur": "relecteur-test",
+          "motif": "Scénario corrigé explicite de recette",
+          "modifications": {
+            "lecture": "relue"
+          }
+        },
+        "enregistrement_id": "P06"
+      }
+    },
+    {
+      "id": "8631fae2-83de-478b-bb54-88519ece353b",
+      "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+      "revision": 9,
+      "action": "decider",
+      "acteur": "relecteur-test",
+      "motif": "Scénario corrigé explicite de recette",
+      "date": "2026-12-10T07:05:01.320523+00:00",
+      "avant": {
+        "mission": {
+          "id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+          "titre": "Scénario corrigé de recette A2",
+          "date_situation": "2026-12-09",
+          "devise": "MAD",
+          "processing_mode": "donnees_structurees",
+          "revision": 8
+        },
+        "references": {
+          "B01": 1,
+          "B02": 1,
+          "B03": 1,
+          "P01": 2,
+          "P02": 2,
+          "P03": 2,
+          "P04": 2,
+          "P05": 2,
+          "P06": 2
+        },
+        "decisions": [],
+        "affectations": []
+      },
+      "apres": {
+        "etat": {
+          "mission": {
+            "id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+            "titre": "Scénario corrigé de recette A2",
+            "date_situation": "2026-12-09",
+            "devise": "MAD",
+            "processing_mode": "donnees_structurees",
+            "revision": 9
+          },
+          "references": {
+            "B01": 1,
+            "B02": 1,
+            "B03": 1,
+            "P01": 2,
+            "P02": 2,
+            "P03": 2,
+            "P04": 2,
+            "P05": 2,
+            "P06": 2
+          },
+          "decisions": [
+            {
+              "id": "0d4c2da5-4256-47f5-9dbe-f44a87592b5d",
+              "etat": "active"
+            }
+          ],
+          "affectations": []
+        },
+        "commande": {
+          "expected_revision": 8,
+          "acteur": "relecteur-test",
+          "motif": "Scénario corrigé explicite de recette",
+          "decision": {
+            "piece_id": "P01",
+            "revision": 2,
+            "inclusion": "incluse",
+            "doublon_de": null,
+            "motif": "Transcription et montants contrôlés",
+            "acteur": "relecteur-test"
+          }
+        },
+        "enregistrement_id": null
+      }
+    },
+    {
+      "id": "70d05296-ee00-4d76-bbc8-de79299bd7c6",
+      "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+      "revision": 10,
+      "action": "decider",
+      "acteur": "relecteur-test",
+      "motif": "Scénario corrigé explicite de recette",
+      "date": "2026-12-10T07:05:01.361295+00:00",
+      "avant": {
+        "mission": {
+          "id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+          "titre": "Scénario corrigé de recette A2",
+          "date_situation": "2026-12-09",
+          "devise": "MAD",
+          "processing_mode": "donnees_structurees",
+          "revision": 9
+        },
+        "references": {
+          "B01": 1,
+          "B02": 1,
+          "B03": 1,
+          "P01": 2,
+          "P02": 2,
+          "P03": 2,
+          "P04": 2,
+          "P05": 2,
+          "P06": 2
+        },
+        "decisions": [
+          {
+            "id": "0d4c2da5-4256-47f5-9dbe-f44a87592b5d",
+            "etat": "active"
+          }
+        ],
+        "affectations": []
+      },
+      "apres": {
+        "etat": {
+          "mission": {
+            "id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+            "titre": "Scénario corrigé de recette A2",
+            "date_situation": "2026-12-09",
+            "devise": "MAD",
+            "processing_mode": "donnees_structurees",
+            "revision": 10
+          },
+          "references": {
+            "B01": 1,
+            "B02": 1,
+            "B03": 1,
+            "P01": 2,
+            "P02": 2,
+            "P03": 2,
+            "P04": 2,
+            "P05": 2,
+            "P06": 2
+          },
+          "decisions": [
+            {
+              "id": "0d4c2da5-4256-47f5-9dbe-f44a87592b5d",
+              "etat": "active"
+            },
+            {
+              "id": "f269bd35-d94b-451f-bf59-9e6ef8adc7eb",
+              "etat": "active"
+            }
+          ],
+          "affectations": []
+        },
+        "commande": {
+          "expected_revision": 9,
+          "acteur": "relecteur-test",
+          "motif": "Scénario corrigé explicite de recette",
+          "decision": {
+            "piece_id": "P02",
+            "revision": 2,
+            "inclusion": "incluse",
+            "doublon_de": null,
+            "motif": "Original contrôlé",
+            "acteur": "relecteur-test"
+          }
+        },
+        "enregistrement_id": null
+      }
+    },
+    {
+      "id": "23629171-c352-4903-96b4-b20141a72665",
+      "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+      "revision": 11,
+      "action": "decider",
+      "acteur": "relecteur-test",
+      "motif": "Scénario corrigé explicite de recette",
+      "date": "2026-12-10T07:05:01.398140+00:00",
+      "avant": {
+        "mission": {
+          "id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+          "titre": "Scénario corrigé de recette A2",
+          "date_situation": "2026-12-09",
+          "devise": "MAD",
+          "processing_mode": "donnees_structurees",
+          "revision": 10
+        },
+        "references": {
+          "B01": 1,
+          "B02": 1,
+          "B03": 1,
+          "P01": 2,
+          "P02": 2,
+          "P03": 2,
+          "P04": 2,
+          "P05": 2,
+          "P06": 2
+        },
+        "decisions": [
+          {
+            "id": "0d4c2da5-4256-47f5-9dbe-f44a87592b5d",
+            "etat": "active"
+          },
+          {
+            "id": "f269bd35-d94b-451f-bf59-9e6ef8adc7eb",
+            "etat": "active"
+          }
+        ],
+        "affectations": []
+      },
+      "apres": {
+        "etat": {
+          "mission": {
+            "id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+            "titre": "Scénario corrigé de recette A2",
+            "date_situation": "2026-12-09",
+            "devise": "MAD",
+            "processing_mode": "donnees_structurees",
+            "revision": 11
+          },
+          "references": {
+            "B01": 1,
+            "B02": 1,
+            "B03": 1,
+            "P01": 2,
+            "P02": 2,
+            "P03": 2,
+            "P04": 2,
+            "P05": 2,
+            "P06": 2
+          },
+          "decisions": [
+            {
+              "id": "0d4c2da5-4256-47f5-9dbe-f44a87592b5d",
+              "etat": "active"
+            },
+            {
+              "id": "f269bd35-d94b-451f-bf59-9e6ef8adc7eb",
+              "etat": "active"
+            },
+            {
+              "id": "c0a6895f-58fa-4461-ac81-9face7157e94",
+              "etat": "active"
+            }
+          ],
+          "affectations": []
+        },
+        "commande": {
+          "expected_revision": 10,
+          "acteur": "relecteur-test",
+          "motif": "Scénario corrigé explicite de recette",
+          "decision": {
+            "piece_id": "P03",
+            "revision": 2,
+            "inclusion": "exclue",
+            "doublon_de": "P02",
+            "motif": "Copie confirmée de P02",
+            "acteur": "relecteur-test"
+          }
+        },
+        "enregistrement_id": null
+      }
+    },
+    {
+      "id": "122b4521-68bc-4f4a-b53e-4a2fb749702c",
+      "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+      "revision": 12,
+      "action": "decider",
+      "acteur": "relecteur-test",
+      "motif": "Scénario corrigé explicite de recette",
+      "date": "2026-12-10T07:05:01.435594+00:00",
+      "avant": {
+        "mission": {
+          "id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+          "titre": "Scénario corrigé de recette A2",
+          "date_situation": "2026-12-09",
+          "devise": "MAD",
+          "processing_mode": "donnees_structurees",
+          "revision": 11
+        },
+        "references": {
+          "B01": 1,
+          "B02": 1,
+          "B03": 1,
+          "P01": 2,
+          "P02": 2,
+          "P03": 2,
+          "P04": 2,
+          "P05": 2,
+          "P06": 2
+        },
+        "decisions": [
+          {
+            "id": "0d4c2da5-4256-47f5-9dbe-f44a87592b5d",
+            "etat": "active"
+          },
+          {
+            "id": "f269bd35-d94b-451f-bf59-9e6ef8adc7eb",
+            "etat": "active"
+          },
+          {
+            "id": "c0a6895f-58fa-4461-ac81-9face7157e94",
+            "etat": "active"
+          }
+        ],
+        "affectations": []
+      },
+      "apres": {
+        "etat": {
+          "mission": {
+            "id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+            "titre": "Scénario corrigé de recette A2",
+            "date_situation": "2026-12-09",
+            "devise": "MAD",
+            "processing_mode": "donnees_structurees",
+            "revision": 12
+          },
+          "references": {
+            "B01": 1,
+            "B02": 1,
+            "B03": 1,
+            "P01": 2,
+            "P02": 2,
+            "P03": 2,
+            "P04": 2,
+            "P05": 2,
+            "P06": 2
+          },
+          "decisions": [
+            {
+              "id": "0d4c2da5-4256-47f5-9dbe-f44a87592b5d",
+              "etat": "active"
+            },
+            {
+              "id": "f269bd35-d94b-451f-bf59-9e6ef8adc7eb",
+              "etat": "active"
+            },
+            {
+              "id": "c0a6895f-58fa-4461-ac81-9face7157e94",
+              "etat": "active"
+            },
+            {
+              "id": "cf6c69fb-7fcc-48a1-bcc0-f5452f1d0c20",
+              "etat": "active"
+            }
+          ],
+          "affectations": []
+        },
+        "commande": {
+          "expected_revision": 11,
+          "acteur": "relecteur-test",
+          "motif": "Scénario corrigé explicite de recette",
+          "decision": {
+            "piece_id": "P04",
+            "revision": 2,
+            "inclusion": "suspendue",
+            "doublon_de": null,
+            "motif": "Écart de 10 MAD à clarifier",
+            "acteur": "relecteur-test"
+          }
+        },
+        "enregistrement_id": null
+      }
+    },
+    {
+      "id": "430f879c-7124-426d-aabc-daceb6d8b75a",
+      "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+      "revision": 13,
+      "action": "decider",
+      "acteur": "relecteur-test",
+      "motif": "Scénario corrigé explicite de recette",
+      "date": "2026-12-10T07:05:01.474329+00:00",
+      "avant": {
+        "mission": {
+          "id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+          "titre": "Scénario corrigé de recette A2",
+          "date_situation": "2026-12-09",
+          "devise": "MAD",
+          "processing_mode": "donnees_structurees",
+          "revision": 12
+        },
+        "references": {
+          "B01": 1,
+          "B02": 1,
+          "B03": 1,
+          "P01": 2,
+          "P02": 2,
+          "P03": 2,
+          "P04": 2,
+          "P05": 2,
+          "P06": 2
+        },
+        "decisions": [
+          {
+            "id": "0d4c2da5-4256-47f5-9dbe-f44a87592b5d",
+            "etat": "active"
+          },
+          {
+            "id": "f269bd35-d94b-451f-bf59-9e6ef8adc7eb",
+            "etat": "active"
+          },
+          {
+            "id": "c0a6895f-58fa-4461-ac81-9face7157e94",
+            "etat": "active"
+          },
+          {
+            "id": "cf6c69fb-7fcc-48a1-bcc0-f5452f1d0c20",
+            "etat": "active"
+          }
+        ],
+        "affectations": []
+      },
+      "apres": {
+        "etat": {
+          "mission": {
+            "id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+            "titre": "Scénario corrigé de recette A2",
+            "date_situation": "2026-12-09",
+            "devise": "MAD",
+            "processing_mode": "donnees_structurees",
+            "revision": 13
+          },
+          "references": {
+            "B01": 1,
+            "B02": 1,
+            "B03": 1,
+            "P01": 2,
+            "P02": 2,
+            "P03": 2,
+            "P04": 2,
+            "P05": 2,
+            "P06": 2
+          },
+          "decisions": [
+            {
+              "id": "0d4c2da5-4256-47f5-9dbe-f44a87592b5d",
+              "etat": "active"
+            },
+            {
+              "id": "f269bd35-d94b-451f-bf59-9e6ef8adc7eb",
+              "etat": "active"
+            },
+            {
+              "id": "c0a6895f-58fa-4461-ac81-9face7157e94",
+              "etat": "active"
+            },
+            {
+              "id": "cf6c69fb-7fcc-48a1-bcc0-f5452f1d0c20",
+              "etat": "active"
+            },
+            {
+              "id": "8e6f84b2-3463-4437-9a35-b4ba7ca7d895",
+              "etat": "active"
+            }
+          ],
+          "affectations": []
+        },
+        "commande": {
+          "expected_revision": 12,
+          "acteur": "relecteur-test",
+          "motif": "Scénario corrigé explicite de recette",
+          "decision": {
+            "piece_id": "P05",
+            "revision": 2,
+            "inclusion": "incluse",
+            "doublon_de": null,
+            "motif": "Montants contrôlés ; échéance à obtenir",
+            "acteur": "relecteur-test"
+          }
+        },
+        "enregistrement_id": null
+      }
+    },
+    {
+      "id": "aba8492d-166b-4caf-ab38-409fd72b7499",
+      "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+      "revision": 14,
+      "action": "decider",
+      "acteur": "relecteur-test",
+      "motif": "Scénario corrigé explicite de recette",
+      "date": "2026-12-10T07:05:01.529485+00:00",
+      "avant": {
+        "mission": {
+          "id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+          "titre": "Scénario corrigé de recette A2",
+          "date_situation": "2026-12-09",
+          "devise": "MAD",
+          "processing_mode": "donnees_structurees",
+          "revision": 13
+        },
+        "references": {
+          "B01": 1,
+          "B02": 1,
+          "B03": 1,
+          "P01": 2,
+          "P02": 2,
+          "P03": 2,
+          "P04": 2,
+          "P05": 2,
+          "P06": 2
+        },
+        "decisions": [
+          {
+            "id": "0d4c2da5-4256-47f5-9dbe-f44a87592b5d",
+            "etat": "active"
+          },
+          {
+            "id": "f269bd35-d94b-451f-bf59-9e6ef8adc7eb",
+            "etat": "active"
+          },
+          {
+            "id": "c0a6895f-58fa-4461-ac81-9face7157e94",
+            "etat": "active"
+          },
+          {
+            "id": "cf6c69fb-7fcc-48a1-bcc0-f5452f1d0c20",
+            "etat": "active"
+          },
+          {
+            "id": "8e6f84b2-3463-4437-9a35-b4ba7ca7d895",
+            "etat": "active"
+          }
+        ],
+        "affectations": []
+      },
+      "apres": {
+        "etat": {
+          "mission": {
+            "id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+            "titre": "Scénario corrigé de recette A2",
+            "date_situation": "2026-12-09",
+            "devise": "MAD",
+            "processing_mode": "donnees_structurees",
+            "revision": 14
+          },
+          "references": {
+            "B01": 1,
+            "B02": 1,
+            "B03": 1,
+            "P01": 2,
+            "P02": 2,
+            "P03": 2,
+            "P04": 2,
+            "P05": 2,
+            "P06": 2
+          },
+          "decisions": [
+            {
+              "id": "0d4c2da5-4256-47f5-9dbe-f44a87592b5d",
+              "etat": "active"
+            },
+            {
+              "id": "f269bd35-d94b-451f-bf59-9e6ef8adc7eb",
+              "etat": "active"
+            },
+            {
+              "id": "c0a6895f-58fa-4461-ac81-9face7157e94",
+              "etat": "active"
+            },
+            {
+              "id": "cf6c69fb-7fcc-48a1-bcc0-f5452f1d0c20",
+              "etat": "active"
+            },
+            {
+              "id": "8e6f84b2-3463-4437-9a35-b4ba7ca7d895",
+              "etat": "active"
+            },
+            {
+              "id": "0f8cac42-8976-407b-9a7a-6306b692332e",
+              "etat": "active"
+            }
+          ],
+          "affectations": []
+        },
+        "commande": {
+          "expected_revision": 13,
+          "acteur": "relecteur-test",
+          "motif": "Scénario corrigé explicite de recette",
+          "decision": {
+            "piece_id": "P06",
+            "revision": 2,
+            "inclusion": "incluse",
+            "doublon_de": null,
+            "motif": "Transcription et montants contrôlés",
+            "acteur": "relecteur-test"
+          }
+        },
+        "enregistrement_id": null
+      }
+    },
+    {
+      "id": "85129bda-c23d-481c-aac2-27e40d5c6140",
+      "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+      "revision": 15,
+      "action": "affecter",
+      "acteur": "relecteur-test",
+      "motif": "Scénario corrigé explicite de recette",
+      "date": "2026-12-10T07:05:01.596467+00:00",
+      "avant": {
+        "mission": {
+          "id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+          "titre": "Scénario corrigé de recette A2",
+          "date_situation": "2026-12-09",
+          "devise": "MAD",
+          "processing_mode": "donnees_structurees",
+          "revision": 14
+        },
+        "references": {
+          "B01": 1,
+          "B02": 1,
+          "B03": 1,
+          "P01": 2,
+          "P02": 2,
+          "P03": 2,
+          "P04": 2,
+          "P05": 2,
+          "P06": 2
+        },
+        "decisions": [
+          {
+            "id": "0d4c2da5-4256-47f5-9dbe-f44a87592b5d",
+            "etat": "active"
+          },
+          {
+            "id": "f269bd35-d94b-451f-bf59-9e6ef8adc7eb",
+            "etat": "active"
+          },
+          {
+            "id": "c0a6895f-58fa-4461-ac81-9face7157e94",
+            "etat": "active"
+          },
+          {
+            "id": "cf6c69fb-7fcc-48a1-bcc0-f5452f1d0c20",
+            "etat": "active"
+          },
+          {
+            "id": "8e6f84b2-3463-4437-9a35-b4ba7ca7d895",
+            "etat": "active"
+          },
+          {
+            "id": "0f8cac42-8976-407b-9a7a-6306b692332e",
+            "etat": "active"
+          }
+        ],
+        "affectations": []
+      },
+      "apres": {
+        "etat": {
+          "mission": {
+            "id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+            "titre": "Scénario corrigé de recette A2",
+            "date_situation": "2026-12-09",
+            "devise": "MAD",
+            "processing_mode": "donnees_structurees",
+            "revision": 15
+          },
+          "references": {
+            "B01": 1,
+            "B02": 1,
+            "B03": 1,
+            "P01": 2,
+            "P02": 2,
+            "P03": 2,
+            "P04": 2,
+            "P05": 2,
+            "P06": 2
+          },
+          "decisions": [
+            {
+              "id": "0d4c2da5-4256-47f5-9dbe-f44a87592b5d",
+              "etat": "active"
+            },
+            {
+              "id": "f269bd35-d94b-451f-bf59-9e6ef8adc7eb",
+              "etat": "active"
+            },
+            {
+              "id": "c0a6895f-58fa-4461-ac81-9face7157e94",
+              "etat": "active"
+            },
+            {
+              "id": "cf6c69fb-7fcc-48a1-bcc0-f5452f1d0c20",
+              "etat": "active"
+            },
+            {
+              "id": "8e6f84b2-3463-4437-9a35-b4ba7ca7d895",
+              "etat": "active"
+            },
+            {
+              "id": "0f8cac42-8976-407b-9a7a-6306b692332e",
+              "etat": "active"
+            }
+          ],
+          "affectations": [
+            {
+              "id": "87238653-605a-479c-a93b-1a56d193d619",
+              "etat": "active"
+            }
+          ]
+        },
+        "commande": {
+          "expected_revision": 14,
+          "acteur": "relecteur-test",
+          "motif": "Scénario corrigé explicite de recette",
+          "idempotency_key": "preuve-aff-0",
+          "action": "ajouter",
+          "affectation": {
+            "mouvement_id": "B01",
+            "paiement_revision": 1,
+            "piece_id": "P01",
+            "facture_revision": 2,
+            "montant_minor": 144000,
+            "justification": "Référence F-101 et bénéficiaire concordants",
+            "acteur": "relecteur-test"
+          },
+          "affectation_id": null
+        },
+        "enregistrement_id": null
+      }
+    },
+    {
+      "id": "cf5fd348-3dcd-4bc6-ac0b-4be3e699e921",
+      "dossier_id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+      "revision": 16,
+      "action": "affecter",
+      "acteur": "relecteur-test",
+      "motif": "Scénario corrigé explicite de recette",
+      "date": "2026-12-10T07:05:01.672446+00:00",
+      "avant": {
+        "mission": {
+          "id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+          "titre": "Scénario corrigé de recette A2",
+          "date_situation": "2026-12-09",
+          "devise": "MAD",
+          "processing_mode": "donnees_structurees",
+          "revision": 15
+        },
+        "references": {
+          "B01": 1,
+          "B02": 1,
+          "B03": 1,
+          "P01": 2,
+          "P02": 2,
+          "P03": 2,
+          "P04": 2,
+          "P05": 2,
+          "P06": 2
+        },
+        "decisions": [
+          {
+            "id": "0d4c2da5-4256-47f5-9dbe-f44a87592b5d",
+            "etat": "active"
+          },
+          {
+            "id": "f269bd35-d94b-451f-bf59-9e6ef8adc7eb",
+            "etat": "active"
+          },
+          {
+            "id": "c0a6895f-58fa-4461-ac81-9face7157e94",
+            "etat": "active"
+          },
+          {
+            "id": "cf6c69fb-7fcc-48a1-bcc0-f5452f1d0c20",
+            "etat": "active"
+          },
+          {
+            "id": "8e6f84b2-3463-4437-9a35-b4ba7ca7d895",
+            "etat": "active"
+          },
+          {
+            "id": "0f8cac42-8976-407b-9a7a-6306b692332e",
+            "etat": "active"
+          }
+        ],
+        "affectations": [
+          {
+            "id": "87238653-605a-479c-a93b-1a56d193d619",
+            "etat": "active"
+          }
+        ]
+      },
+      "apres": {
+        "etat": {
+          "mission": {
+            "id": "7a1ec0a3-82ef-4c5b-90f8-f546fc525f8e",
+            "titre": "Scénario corrigé de recette A2",
+            "date_situation": "2026-12-09",
+            "devise": "MAD",
+            "processing_mode": "donnees_structurees",
+            "revision": 16
+          },
+          "references": {
+            "B01": 1,
+            "B02": 1,
+            "B03": 1,
+            "P01": 2,
+            "P02": 2,
+            "P03": 2,
+            "P04": 2,
+            "P05": 2,
+            "P06": 2
+          },
+          "decisions": [
+            {
+              "id": "0d4c2da5-4256-47f5-9dbe-f44a87592b5d",
+              "etat": "active"
+            },
+            {
+              "id": "f269bd35-d94b-451f-bf59-9e6ef8adc7eb",
+              "etat": "active"
+            },
+            {
+              "id": "c0a6895f-58fa-4461-ac81-9face7157e94",
+              "etat": "active"
+            },
+            {
+              "id": "cf6c69fb-7fcc-48a1-bcc0-f5452f1d0c20",
+              "etat": "active"
+            },
+            {
+              "id": "8e6f84b2-3463-4437-9a35-b4ba7ca7d895",
+              "etat": "active"
+            },
+            {
+              "id": "0f8cac42-8976-407b-9a7a-6306b692332e",
+              "etat": "active"
+            }
+          ],
+          "affectations": [
+            {
+              "id": "87238653-605a-479c-a93b-1a56d193d619",
+              "etat": "active"
+            },
+            {
+              "id": "6d644dba-dcf3-4292-ab8a-cf476577be24",
+              "etat": "active"
+            }
+          ]
+        },
+        "commande": {
+          "expected_revision": 15,
+          "acteur": "relecteur-test",
+          "motif": "Scénario corrigé explicite de recette",
+          "idempotency_key": "preuve-aff-1",
+          "action": "ajouter",
+          "affectation": {
+            "mouvement_id": "B02",
+            "paiement_revision": 1,
+            "piece_id": "P02",
+            "facture_revision": 2,
+            "montant_minor": 200000,
+            "justification": "Référence F-102 et bénéficiaire concordants",
+            "acteur": "relecteur-test"
+          },
+          "affectation_id": null
+        },
+        "enregistrement_id": null
+      }
+    }
+  ],
+  "request_id": "0bb21c66-ee28-4c37-954b-dab344e58cc0"
+}

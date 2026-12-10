@@ -1,0 +1,56 @@
+[
+  {
+    "element": "P01",
+    "repere": "S, section 03, tableaux A et B, pièce P01",
+    "sha256": "6b0642bab32e033a8b0938103295f1c353f5951528ca860c99e061eaa6f92ccf",
+    "type": "Facture"
+  },
+  {
+    "element": "P02",
+    "repere": "S, section 03, tableaux A et B, pièce P02",
+    "sha256": "6b0642bab32e033a8b0938103295f1c353f5951528ca860c99e061eaa6f92ccf",
+    "type": "Facture"
+  },
+  {
+    "element": "P03",
+    "repere": "S, section 03, tableaux A et B, pièce P03",
+    "sha256": "6b0642bab32e033a8b0938103295f1c353f5951528ca860c99e061eaa6f92ccf",
+    "type": "Facture"
+  },
+  {
+    "element": "P04",
+    "repere": "S, section 03, tableaux A et B, pièce P04",
+    "sha256": "6b0642bab32e033a8b0938103295f1c353f5951528ca860c99e061eaa6f92ccf",
+    "type": "Facture"
+  },
+  {
+    "element": "P05",
+    "repere": "S, section 03, tableaux A et B, pièce P05",
+    "sha256": "6b0642bab32e033a8b0938103295f1c353f5951528ca860c99e061eaa6f92ccf",
+    "type": "Facture"
+  },
+  {
+    "element": "P06",
+    "repere": "S, section 03, tableaux A et B, pièce P06",
+    "sha256": "6b0642bab32e033a8b0938103295f1c353f5951528ca860c99e061eaa6f92ccf",
+    "type": "Facture"
+  },
+  {
+    "element": "B01",
+    "repere": "S, section 04, tableau C, mouvement B01",
+    "sha256": "6b0642bab32e033a8b0938103295f1c353f5951528ca860c99e061eaa6f92ccf",
+    "type": "Paiement"
+  },
+  {
+    "element": "B02",
+    "repere": "S, section 04, tableau C, mouvement B02",
+    "sha256": "6b0642bab32e033a8b0938103295f1c353f5951528ca860c99e061eaa6f92ccf",
+    "type": "Paiement"
+  },
+  {
+    "element": "B03",
+    "repere": "S, section 04, tableau C, mouvement B03",
+    "sha256": "6b0642bab32e033a8b0938103295f1c353f5951528ca860c99e061eaa6f92ccf",
+    "type": "Paiement"
+  }
+]

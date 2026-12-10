@@ -1,0 +1,9 @@
+{
+  "node": "v24.12.0",
+  "npm": "npm/11.6.2 node/v24.12.0 win32 x64 workspaces/false",
+  "dependances": {
+    "vite": "7.3.8",
+    "typescript": "5.9.3",
+    "@playwright/test": "1.65.2"
+  }
+}

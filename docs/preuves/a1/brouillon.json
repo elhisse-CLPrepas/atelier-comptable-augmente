@@ -1,0 +1,75 @@
+{
+  "rules_version": "1.0",
+  "date_situation": "2026-12-09",
+  "etat": "brouillon",
+  "controles": [
+    {
+      "piece_id": "P01",
+      "ttc_calcule_minor": 144000,
+      "ecart_minor": 0,
+      "doublon_possible_de": null,
+      "anomalies": []
+    },
+    {
+      "piece_id": "P02",
+      "ttc_calcule_minor": 300000,
+      "ecart_minor": 0,
+      "doublon_possible_de": null,
+      "anomalies": []
+    },
+    {
+      "piece_id": "P03",
+      "ttc_calcule_minor": 300000,
+      "ecart_minor": 0,
+      "doublon_possible_de": "P02",
+      "anomalies": [
+        "doublon_possible"
+      ]
+    },
+    {
+      "piece_id": "P04",
+      "ttc_calcule_minor": 96000,
+      "ecart_minor": 1000,
+      "doublon_possible_de": null,
+      "anomalies": [
+        "ecart_ttc"
+      ]
+    },
+    {
+      "piece_id": "P05",
+      "ttc_calcule_minor": 180000,
+      "ecart_minor": 0,
+      "doublon_possible_de": null,
+      "anomalies": [
+        "echeance_non_fournie"
+      ]
+    },
+    {
+      "piece_id": "P06",
+      "ttc_calcule_minor": 72000,
+      "ecart_minor": 0,
+      "doublon_possible_de": null,
+      "anomalies": []
+    }
+  ],
+  "suivi": [],
+  "ventilation": {
+    "en_retard": 0,
+    "echeance_du_jour": 0,
+    "a_echoir": 0,
+    "echeance_inconnue": 0
+  },
+  "totaux": {
+    "ht_minor": 0,
+    "tax_minor": 0,
+    "ttc_minor": 0,
+    "paiement_minor": 0,
+    "reste_minor": 0,
+    "banque_minor": 384000,
+    "non_affecte_minor": 384000
+  },
+  "inventaire": {
+    "factures": 6,
+    "paiements": 3
+  }
+}

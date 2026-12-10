@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-10T06:48:31.845083+00:00",
+  "date_session": "2026-12-10",
+  "commande": ".venv\\Scripts\\python.exe scripts/recette_a1.py",
+  "statut": "réussi",
+  "python": "3.14.3 (main, Feb 12 2026, 00:39:15) [MSC v.1944 64 bit (AMD64)]",
+  "dependances": {
+    "annotated-types": "0.8.0",
+    "colorama": "0.4.6",
+    "iniconfig": "2.3.1",
+    "packaging": "26.4",
+    "pluggy": "1.7.0",
+    "pydantic": "2.14.4",
+    "pydantic_core": "2.50.5",
+    "Pygments": "2.21.0",
+    "pytest": "9.2.0",
+    "typing_extensions": "4.16.0",
+    "typing-inspection": "0.4.5"
+  },
+  "empreinte_travail": "9b691d2c251e42c88b0f66421f83b3eeadc5a6bc06a8948aab4d07b6094439ac",
+  "fichiers_sha256": {
+    ".python-version": "5ab05f548328863dd73c057cc6bde305fc62a87522b3f28eadb9bbdd3b1409be",
+    "backend/app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "backend/app/domain/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "backend/app/domain/money.py": "27a59f2b6c572b352e8466cb66b70932ac660bc3c6d80ffb226615102c6da06e",
+    "backend/app/domain/rules.py": "0f9040927fb9e1192d806869bbd65a60e701bd08360c556e6baf6fe46cf698e3",
+    "backend/app/schemas/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "backend/app/schemas/case.py": "9df13da7becda085550a203d8846c34c19955dada6df3e7934095ee9f6b9c397",
+    "fixtures/nova-atelier.json": "396f1e3d01f7aab53f58b378b28fc5674325c580900a25f4748b468c97c79e3c",
+    "fixtures/resultats-attendus.json": "be750feac064fbd8cb41b96536adcdc9434c8b4e67dbb495c8bd98263658aa70",
+    "guide-comptable-ln-in.docx": "73ff20a7cbd5e7c7c72159765e643620a0773bbcc3317197c04e8a45bcceb2cb",
+    "guide-technique-comptable-ln-ia.docx": "5779583c3846ab1c333d4bf9faf3fa0b8fe13ea8cc531f9a0b49cd447b11efc2",
+    "PROMPT-MAITRE-SUIVI-ATELIER-COMPTABLE-LN-IA.md": "dddb5a6c1acccfc865168977c9dfea1f1b6bc0f3e021f40aa8bb9b808ab2821b",
+    "pyproject.toml": "208afb283ed2025bbe2c41dfdcbb3271e7125b40e6fa2864809645476cee95f8",
+    "scripts/preparer_sources.py": "a50d73f4f2687b78022f6d67fe32075f856046c62f330d8a811b508bf006c19e",
+    "scripts/recette_a1.py": "5e721d8b26fee2327bfda0e1475c23b38afb7fed8923abea28f8de6121cb0a75",
+    "tests/test_a1.py": "9a3a53bed6be6cd62d2225d6b9a5e3ca9c1db642ae4250a3c564fce5bc773037",
+    "uv.lock": "cc45e2d4ba2a90b9075945f007f29fa3b39d891d4074a4cf52a1273a6ebffee1"
+  },
+  "code_retour": 0
+}

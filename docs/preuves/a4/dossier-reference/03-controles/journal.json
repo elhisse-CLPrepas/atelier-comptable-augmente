@@ -1,0 +1,1480 @@
+[
+  {
+    "acteur": "relecteur-test",
+    "action": "creer_dossier",
+    "apres": {
+      "acteur": "relecteur-test",
+      "date_situation": "2026-12-09",
+      "devise": "MAD",
+      "processing_mode": "donnees_structurees",
+      "titre": "Copie pédagogique NOVA"
+    },
+    "avant": null,
+    "date": "2026-12-10T08:31:35.630446+00:00",
+    "dossier_id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+    "id": "a06eca08-5ccf-425a-bcbb-bf6719cd9455",
+    "motif": "Création de la mission",
+    "revision": 1
+  },
+  {
+    "acteur": "relecteur-test",
+    "action": "importer",
+    "apres": {
+      "commande": {
+        "acteur": "relecteur-test",
+        "expected_revision": 1,
+        "idempotency_key": "import-NOVA",
+        "lot": {
+          "date_situation": "2026-12-09",
+          "devise": "MAD",
+          "dossier_id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+          "factures": [
+            {
+              "date_facture": "2026-11-20",
+              "echeance": "2026-12-07",
+              "facture_ref": "F-101",
+              "fournisseur": "ALPHA PAPETERIE",
+              "ht_minor": 120000,
+              "lecture": "proposee",
+              "piece_id": "P01",
+              "revision": 1,
+              "source_repere": "S, section 03, tableaux A et B, pièce P01",
+              "tax_minor": 24000,
+              "ttc_source_minor": 144000,
+              "valeurs_sources": {
+                "date_facture": "20/11/2026",
+                "echeance": "07/12/2026",
+                "ht_lu": "1 200,00",
+                "ttc_lu": "1 440,00",
+                "tva_lue": "240,00"
+              }
+            },
+            {
+              "date_facture": "2026-11-25",
+              "echeance": "2026-12-05",
+              "facture_ref": "F-102",
+              "fournisseur": "BETA SERVICES",
+              "ht_minor": 250000,
+              "lecture": "proposee",
+              "piece_id": "P02",
+              "revision": 1,
+              "source_repere": "S, section 03, tableaux A et B, pièce P02",
+              "tax_minor": 50000,
+              "ttc_source_minor": 300000,
+              "valeurs_sources": {
+                "date_facture": "25/11/2026",
+                "echeance": "05/12/2026",
+                "ht_lu": "2 500,00",
+                "ttc_lu": "3 000,00",
+                "tva_lue": "500,00"
+              }
+            },
+            {
+              "date_facture": "2026-11-25",
+              "echeance": "2026-12-05",
+              "facture_ref": "F-102",
+              "fournisseur": "BETA SERVICES",
+              "ht_minor": 250000,
+              "lecture": "proposee",
+              "piece_id": "P03",
+              "revision": 1,
+              "source_repere": "S, section 03, tableaux A et B, pièce P03",
+              "tax_minor": 50000,
+              "ttc_source_minor": 300000,
+              "valeurs_sources": {
+                "date_facture": "25/11/2026",
+                "echeance": "05/12/2026",
+                "ht_lu": "2 500,00",
+                "ttc_lu": "3 000,00",
+                "tva_lue": "500,00"
+              }
+            },
+            {
+              "date_facture": "2026-12-01",
+              "echeance": "2026-12-20",
+              "facture_ref": "F-103",
+              "fournisseur": "GAMMA ATELIER",
+              "ht_minor": 80000,
+              "lecture": "proposee",
+              "piece_id": "P04",
+              "revision": 1,
+              "source_repere": "S, section 03, tableaux A et B, pièce P04",
+              "tax_minor": 16000,
+              "ttc_source_minor": 97000,
+              "valeurs_sources": {
+                "date_facture": "01/12/2026",
+                "echeance": "20/12/2026",
+                "ht_lu": "800,00",
+                "ttc_lu": "970,00",
+                "tva_lue": "160,00"
+              }
+            },
+            {
+              "date_facture": "2026-12-02",
+              "echeance": null,
+              "facture_ref": "F-104",
+              "fournisseur": "DELTA FOURNITURES",
+              "ht_minor": 150000,
+              "lecture": "proposee",
+              "piece_id": "P05",
+              "revision": 1,
+              "source_repere": "S, section 03, tableaux A et B, pièce P05",
+              "tax_minor": 30000,
+              "ttc_source_minor": 180000,
+              "valeurs_sources": {
+                "date_facture": "02/12/2026",
+                "echeance": "Non fournie",
+                "ht_lu": "1 500,00",
+                "ttc_lu": "1 800,00",
+                "tva_lue": "300,00"
+              }
+            },
+            {
+              "date_facture": "2026-12-05",
+              "echeance": "2026-12-15",
+              "facture_ref": "F-105",
+              "fournisseur": "EPSILON ENTRETIEN",
+              "ht_minor": 60000,
+              "lecture": "proposee",
+              "piece_id": "P06",
+              "revision": 1,
+              "source_repere": "S, section 03, tableaux A et B, pièce P06",
+              "tax_minor": 12000,
+              "ttc_source_minor": 72000,
+              "valeurs_sources": {
+                "date_facture": "05/12/2026",
+                "echeance": "15/12/2026",
+                "ht_lu": "600,00",
+                "ttc_lu": "720,00",
+                "tva_lue": "120,00"
+              }
+            }
+          ],
+          "paiements": [
+            {
+              "beneficiaire": "ALPHA PAPETERIE",
+              "date": "2026-12-04",
+              "montant_minor": 144000,
+              "montant_source": "1 440,00",
+              "mouvement_id": "B01",
+              "reference": "Règlement F-101",
+              "revision": 1,
+              "source_repere": "S, section 04, tableau C, mouvement B01"
+            },
+            {
+              "beneficiaire": "BETA SERVICES",
+              "date": "2026-12-08",
+              "montant_minor": 200000,
+              "montant_source": "2 000,00",
+              "mouvement_id": "B02",
+              "reference": "Acompte F-102",
+              "revision": 1,
+              "source_repere": "S, section 04, tableau C, mouvement B02"
+            },
+            {
+              "beneficiaire": "Non identifié",
+              "date": "2026-12-08",
+              "montant_minor": 40000,
+              "montant_source": "400,00",
+              "mouvement_id": "B03",
+              "reference": "VIR-XXX",
+              "revision": 1,
+              "source_repere": "S, section 04, tableau C, mouvement B03"
+            }
+          ],
+          "processing_mode": "donnees_structurees",
+          "schema_version": "1.0"
+        },
+        "motif": "Contrôle pédagogique documenté"
+      },
+      "enregistrement_id": null,
+      "etat": {
+        "affectations": [],
+        "decisions": [],
+        "mission": {
+          "date_situation": "2026-12-09",
+          "devise": "MAD",
+          "id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+          "processing_mode": "donnees_structurees",
+          "revision": 2,
+          "titre": "Copie pédagogique NOVA"
+        },
+        "references": {
+          "B01": 1,
+          "B02": 1,
+          "B03": 1,
+          "P01": 1,
+          "P02": 1,
+          "P03": 1,
+          "P04": 1,
+          "P05": 1,
+          "P06": 1
+        }
+      }
+    },
+    "avant": {
+      "affectations": [],
+      "decisions": [],
+      "mission": {
+        "date_situation": "2026-12-09",
+        "devise": "MAD",
+        "id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+        "processing_mode": "donnees_structurees",
+        "revision": 1,
+        "titre": "Copie pédagogique NOVA"
+      },
+      "references": {}
+    },
+    "date": "2026-12-10T08:31:35.672120+00:00",
+    "dossier_id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+    "id": "e628d5e0-7c3b-465e-8464-5e3cd4b8169e",
+    "motif": "Contrôle pédagogique documenté",
+    "revision": 2
+  },
+  {
+    "acteur": "relecteur-test",
+    "action": "corriger",
+    "apres": {
+      "commande": {
+        "acteur": "relecteur-test",
+        "expected_revision": 2,
+        "modifications": {
+          "lecture": "relue"
+        },
+        "motif": "Contrôle pédagogique documenté"
+      },
+      "enregistrement_id": "P01",
+      "etat": {
+        "affectations": [],
+        "decisions": [],
+        "mission": {
+          "date_situation": "2026-12-09",
+          "devise": "MAD",
+          "id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+          "processing_mode": "donnees_structurees",
+          "revision": 3,
+          "titre": "Copie pédagogique NOVA"
+        },
+        "references": {
+          "B01": 1,
+          "B02": 1,
+          "B03": 1,
+          "P01": 2,
+          "P02": 1,
+          "P03": 1,
+          "P04": 1,
+          "P05": 1,
+          "P06": 1
+        }
+      }
+    },
+    "avant": {
+      "affectations": [],
+      "decisions": [],
+      "mission": {
+        "date_situation": "2026-12-09",
+        "devise": "MAD",
+        "id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+        "processing_mode": "donnees_structurees",
+        "revision": 2,
+        "titre": "Copie pédagogique NOVA"
+      },
+      "references": {
+        "B01": 1,
+        "B02": 1,
+        "B03": 1,
+        "P01": 1,
+        "P02": 1,
+        "P03": 1,
+        "P04": 1,
+        "P05": 1,
+        "P06": 1
+      }
+    },
+    "date": "2026-12-10T08:31:35.710230+00:00",
+    "dossier_id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+    "id": "722247c1-d062-4267-a447-b62de5d910d5",
+    "motif": "Contrôle pédagogique documenté",
+    "revision": 3
+  },
+  {
+    "acteur": "relecteur-test",
+    "action": "corriger",
+    "apres": {
+      "commande": {
+        "acteur": "relecteur-test",
+        "expected_revision": 3,
+        "modifications": {
+          "lecture": "relue"
+        },
+        "motif": "Contrôle pédagogique documenté"
+      },
+      "enregistrement_id": "P02",
+      "etat": {
+        "affectations": [],
+        "decisions": [],
+        "mission": {
+          "date_situation": "2026-12-09",
+          "devise": "MAD",
+          "id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+          "processing_mode": "donnees_structurees",
+          "revision": 4,
+          "titre": "Copie pédagogique NOVA"
+        },
+        "references": {
+          "B01": 1,
+          "B02": 1,
+          "B03": 1,
+          "P01": 2,
+          "P02": 2,
+          "P03": 1,
+          "P04": 1,
+          "P05": 1,
+          "P06": 1
+        }
+      }
+    },
+    "avant": {
+      "affectations": [],
+      "decisions": [],
+      "mission": {
+        "date_situation": "2026-12-09",
+        "devise": "MAD",
+        "id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+        "processing_mode": "donnees_structurees",
+        "revision": 3,
+        "titre": "Copie pédagogique NOVA"
+      },
+      "references": {
+        "B01": 1,
+        "B02": 1,
+        "B03": 1,
+        "P01": 2,
+        "P02": 1,
+        "P03": 1,
+        "P04": 1,
+        "P05": 1,
+        "P06": 1
+      }
+    },
+    "date": "2026-12-10T08:31:35.745179+00:00",
+    "dossier_id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+    "id": "49107a13-6d7d-4732-aa46-f3e7477df6a2",
+    "motif": "Contrôle pédagogique documenté",
+    "revision": 4
+  },
+  {
+    "acteur": "relecteur-test",
+    "action": "corriger",
+    "apres": {
+      "commande": {
+        "acteur": "relecteur-test",
+        "expected_revision": 4,
+        "modifications": {
+          "lecture": "relue"
+        },
+        "motif": "Contrôle pédagogique documenté"
+      },
+      "enregistrement_id": "P03",
+      "etat": {
+        "affectations": [],
+        "decisions": [],
+        "mission": {
+          "date_situation": "2026-12-09",
+          "devise": "MAD",
+          "id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+          "processing_mode": "donnees_structurees",
+          "revision": 5,
+          "titre": "Copie pédagogique NOVA"
+        },
+        "references": {
+          "B01": 1,
+          "B02": 1,
+          "B03": 1,
+          "P01": 2,
+          "P02": 2,
+          "P03": 2,
+          "P04": 1,
+          "P05": 1,
+          "P06": 1
+        }
+      }
+    },
+    "avant": {
+      "affectations": [],
+      "decisions": [],
+      "mission": {
+        "date_situation": "2026-12-09",
+        "devise": "MAD",
+        "id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+        "processing_mode": "donnees_structurees",
+        "revision": 4,
+        "titre": "Copie pédagogique NOVA"
+      },
+      "references": {
+        "B01": 1,
+        "B02": 1,
+        "B03": 1,
+        "P01": 2,
+        "P02": 2,
+        "P03": 1,
+        "P04": 1,
+        "P05": 1,
+        "P06": 1
+      }
+    },
+    "date": "2026-12-10T08:31:35.778956+00:00",
+    "dossier_id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+    "id": "73c0b974-2019-4db2-82ba-6d13adfc5507",
+    "motif": "Contrôle pédagogique documenté",
+    "revision": 5
+  },
+  {
+    "acteur": "relecteur-test",
+    "action": "corriger",
+    "apres": {
+      "commande": {
+        "acteur": "relecteur-test",
+        "expected_revision": 5,
+        "modifications": {
+          "lecture": "relue"
+        },
+        "motif": "Contrôle pédagogique documenté"
+      },
+      "enregistrement_id": "P04",
+      "etat": {
+        "affectations": [],
+        "decisions": [],
+        "mission": {
+          "date_situation": "2026-12-09",
+          "devise": "MAD",
+          "id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+          "processing_mode": "donnees_structurees",
+          "revision": 6,
+          "titre": "Copie pédagogique NOVA"
+        },
+        "references": {
+          "B01": 1,
+          "B02": 1,
+          "B03": 1,
+          "P01": 2,
+          "P02": 2,
+          "P03": 2,
+          "P04": 2,
+          "P05": 1,
+          "P06": 1
+        }
+      }
+    },
+    "avant": {
+      "affectations": [],
+      "decisions": [],
+      "mission": {
+        "date_situation": "2026-12-09",
+        "devise": "MAD",
+        "id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+        "processing_mode": "donnees_structurees",
+        "revision": 5,
+        "titre": "Copie pédagogique NOVA"
+      },
+      "references": {
+        "B01": 1,
+        "B02": 1,
+        "B03": 1,
+        "P01": 2,
+        "P02": 2,
+        "P03": 2,
+        "P04": 1,
+        "P05": 1,
+        "P06": 1
+      }
+    },
+    "date": "2026-12-10T08:31:35.813345+00:00",
+    "dossier_id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+    "id": "62e70d20-eb19-4534-9500-93413181ecc5",
+    "motif": "Contrôle pédagogique documenté",
+    "revision": 6
+  },
+  {
+    "acteur": "relecteur-test",
+    "action": "corriger",
+    "apres": {
+      "commande": {
+        "acteur": "relecteur-test",
+        "expected_revision": 6,
+        "modifications": {
+          "lecture": "relue"
+        },
+        "motif": "Contrôle pédagogique documenté"
+      },
+      "enregistrement_id": "P05",
+      "etat": {
+        "affectations": [],
+        "decisions": [],
+        "mission": {
+          "date_situation": "2026-12-09",
+          "devise": "MAD",
+          "id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+          "processing_mode": "donnees_structurees",
+          "revision": 7,
+          "titre": "Copie pédagogique NOVA"
+        },
+        "references": {
+          "B01": 1,
+          "B02": 1,
+          "B03": 1,
+          "P01": 2,
+          "P02": 2,
+          "P03": 2,
+          "P04": 2,
+          "P05": 2,
+          "P06": 1
+        }
+      }
+    },
+    "avant": {
+      "affectations": [],
+      "decisions": [],
+      "mission": {
+        "date_situation": "2026-12-09",
+        "devise": "MAD",
+        "id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+        "processing_mode": "donnees_structurees",
+        "revision": 6,
+        "titre": "Copie pédagogique NOVA"
+      },
+      "references": {
+        "B01": 1,
+        "B02": 1,
+        "B03": 1,
+        "P01": 2,
+        "P02": 2,
+        "P03": 2,
+        "P04": 2,
+        "P05": 1,
+        "P06": 1
+      }
+    },
+    "date": "2026-12-10T08:31:35.849512+00:00",
+    "dossier_id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+    "id": "6a316788-d659-4359-a17e-9ff2a2518f86",
+    "motif": "Contrôle pédagogique documenté",
+    "revision": 7
+  },
+  {
+    "acteur": "relecteur-test",
+    "action": "corriger",
+    "apres": {
+      "commande": {
+        "acteur": "relecteur-test",
+        "expected_revision": 7,
+        "modifications": {
+          "lecture": "relue"
+        },
+        "motif": "Contrôle pédagogique documenté"
+      },
+      "enregistrement_id": "P06",
+      "etat": {
+        "affectations": [],
+        "decisions": [],
+        "mission": {
+          "date_situation": "2026-12-09",
+          "devise": "MAD",
+          "id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+          "processing_mode": "donnees_structurees",
+          "revision": 8,
+          "titre": "Copie pédagogique NOVA"
+        },
+        "references": {
+          "B01": 1,
+          "B02": 1,
+          "B03": 1,
+          "P01": 2,
+          "P02": 2,
+          "P03": 2,
+          "P04": 2,
+          "P05": 2,
+          "P06": 2
+        }
+      }
+    },
+    "avant": {
+      "affectations": [],
+      "decisions": [],
+      "mission": {
+        "date_situation": "2026-12-09",
+        "devise": "MAD",
+        "id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+        "processing_mode": "donnees_structurees",
+        "revision": 7,
+        "titre": "Copie pédagogique NOVA"
+      },
+      "references": {
+        "B01": 1,
+        "B02": 1,
+        "B03": 1,
+        "P01": 2,
+        "P02": 2,
+        "P03": 2,
+        "P04": 2,
+        "P05": 2,
+        "P06": 1
+      }
+    },
+    "date": "2026-12-10T08:31:35.885365+00:00",
+    "dossier_id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+    "id": "a70b3c2a-c9cc-4f2a-95bb-09b39324621a",
+    "motif": "Contrôle pédagogique documenté",
+    "revision": 8
+  },
+  {
+    "acteur": "relecteur-test",
+    "action": "decider",
+    "apres": {
+      "commande": {
+        "acteur": "relecteur-test",
+        "decision": {
+          "acteur": "relecteur-test",
+          "doublon_de": null,
+          "inclusion": "incluse",
+          "motif": "Transcription et montants contrôlés",
+          "piece_id": "P01",
+          "revision": 2
+        },
+        "expected_revision": 8,
+        "motif": "Contrôle pédagogique documenté"
+      },
+      "enregistrement_id": null,
+      "etat": {
+        "affectations": [],
+        "decisions": [
+          {
+            "etat": "active",
+            "id": "9d27f522-4444-4077-89cc-36844fa2bcba"
+          }
+        ],
+        "mission": {
+          "date_situation": "2026-12-09",
+          "devise": "MAD",
+          "id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+          "processing_mode": "donnees_structurees",
+          "revision": 9,
+          "titre": "Copie pédagogique NOVA"
+        },
+        "references": {
+          "B01": 1,
+          "B02": 1,
+          "B03": 1,
+          "P01": 2,
+          "P02": 2,
+          "P03": 2,
+          "P04": 2,
+          "P05": 2,
+          "P06": 2
+        }
+      }
+    },
+    "avant": {
+      "affectations": [],
+      "decisions": [],
+      "mission": {
+        "date_situation": "2026-12-09",
+        "devise": "MAD",
+        "id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+        "processing_mode": "donnees_structurees",
+        "revision": 8,
+        "titre": "Copie pédagogique NOVA"
+      },
+      "references": {
+        "B01": 1,
+        "B02": 1,
+        "B03": 1,
+        "P01": 2,
+        "P02": 2,
+        "P03": 2,
+        "P04": 2,
+        "P05": 2,
+        "P06": 2
+      }
+    },
+    "date": "2026-12-10T08:31:35.929478+00:00",
+    "dossier_id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+    "id": "b0f7ce15-fa09-4b7d-84b4-13ed5e9e7cb2",
+    "motif": "Contrôle pédagogique documenté",
+    "revision": 9
+  },
+  {
+    "acteur": "relecteur-test",
+    "action": "decider",
+    "apres": {
+      "commande": {
+        "acteur": "relecteur-test",
+        "decision": {
+          "acteur": "relecteur-test",
+          "doublon_de": null,
+          "inclusion": "incluse",
+          "motif": "Original contrôlé",
+          "piece_id": "P02",
+          "revision": 2
+        },
+        "expected_revision": 9,
+        "motif": "Contrôle pédagogique documenté"
+      },
+      "enregistrement_id": null,
+      "etat": {
+        "affectations": [],
+        "decisions": [
+          {
+            "etat": "active",
+            "id": "9d27f522-4444-4077-89cc-36844fa2bcba"
+          },
+          {
+            "etat": "active",
+            "id": "8aa152cb-6f25-4b10-b704-e91a98491468"
+          }
+        ],
+        "mission": {
+          "date_situation": "2026-12-09",
+          "devise": "MAD",
+          "id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+          "processing_mode": "donnees_structurees",
+          "revision": 10,
+          "titre": "Copie pédagogique NOVA"
+        },
+        "references": {
+          "B01": 1,
+          "B02": 1,
+          "B03": 1,
+          "P01": 2,
+          "P02": 2,
+          "P03": 2,
+          "P04": 2,
+          "P05": 2,
+          "P06": 2
+        }
+      }
+    },
+    "avant": {
+      "affectations": [],
+      "decisions": [
+        {
+          "etat": "active",
+          "id": "9d27f522-4444-4077-89cc-36844fa2bcba"
+        }
+      ],
+      "mission": {
+        "date_situation": "2026-12-09",
+        "devise": "MAD",
+        "id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+        "processing_mode": "donnees_structurees",
+        "revision": 9,
+        "titre": "Copie pédagogique NOVA"
+      },
+      "references": {
+        "B01": 1,
+        "B02": 1,
+        "B03": 1,
+        "P01": 2,
+        "P02": 2,
+        "P03": 2,
+        "P04": 2,
+        "P05": 2,
+        "P06": 2
+      }
+    },
+    "date": "2026-12-10T08:31:35.969662+00:00",
+    "dossier_id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+    "id": "33257548-3d53-4905-a8d5-d795ea312b76",
+    "motif": "Contrôle pédagogique documenté",
+    "revision": 10
+  },
+  {
+    "acteur": "relecteur-test",
+    "action": "decider",
+    "apres": {
+      "commande": {
+        "acteur": "relecteur-test",
+        "decision": {
+          "acteur": "relecteur-test",
+          "doublon_de": "P02",
+          "inclusion": "exclue",
+          "motif": "Copie confirmée de P02",
+          "piece_id": "P03",
+          "revision": 2
+        },
+        "expected_revision": 10,
+        "motif": "Contrôle pédagogique documenté"
+      },
+      "enregistrement_id": null,
+      "etat": {
+        "affectations": [],
+        "decisions": [
+          {
+            "etat": "active",
+            "id": "9d27f522-4444-4077-89cc-36844fa2bcba"
+          },
+          {
+            "etat": "active",
+            "id": "8aa152cb-6f25-4b10-b704-e91a98491468"
+          },
+          {
+            "etat": "active",
+            "id": "d4ab1087-2546-4ea7-80f7-ee672e167737"
+          }
+        ],
+        "mission": {
+          "date_situation": "2026-12-09",
+          "devise": "MAD",
+          "id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+          "processing_mode": "donnees_structurees",
+          "revision": 11,
+          "titre": "Copie pédagogique NOVA"
+        },
+        "references": {
+          "B01": 1,
+          "B02": 1,
+          "B03": 1,
+          "P01": 2,
+          "P02": 2,
+          "P03": 2,
+          "P04": 2,
+          "P05": 2,
+          "P06": 2
+        }
+      }
+    },
+    "avant": {
+      "affectations": [],
+      "decisions": [
+        {
+          "etat": "active",
+          "id": "9d27f522-4444-4077-89cc-36844fa2bcba"
+        },
+        {
+          "etat": "active",
+          "id": "8aa152cb-6f25-4b10-b704-e91a98491468"
+        }
+      ],
+      "mission": {
+        "date_situation": "2026-12-09",
+        "devise": "MAD",
+        "id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+        "processing_mode": "donnees_structurees",
+        "revision": 10,
+        "titre": "Copie pédagogique NOVA"
+      },
+      "references": {
+        "B01": 1,
+        "B02": 1,
+        "B03": 1,
+        "P01": 2,
+        "P02": 2,
+        "P03": 2,
+        "P04": 2,
+        "P05": 2,
+        "P06": 2
+      }
+    },
+    "date": "2026-12-10T08:31:36.009267+00:00",
+    "dossier_id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+    "id": "1e00d19f-32ea-4b24-b589-968e43654dd8",
+    "motif": "Contrôle pédagogique documenté",
+    "revision": 11
+  },
+  {
+    "acteur": "relecteur-test",
+    "action": "decider",
+    "apres": {
+      "commande": {
+        "acteur": "relecteur-test",
+        "decision": {
+          "acteur": "relecteur-test",
+          "doublon_de": null,
+          "inclusion": "suspendue",
+          "motif": "Écart de 10 MAD à clarifier",
+          "piece_id": "P04",
+          "revision": 2
+        },
+        "expected_revision": 11,
+        "motif": "Contrôle pédagogique documenté"
+      },
+      "enregistrement_id": null,
+      "etat": {
+        "affectations": [],
+        "decisions": [
+          {
+            "etat": "active",
+            "id": "9d27f522-4444-4077-89cc-36844fa2bcba"
+          },
+          {
+            "etat": "active",
+            "id": "8aa152cb-6f25-4b10-b704-e91a98491468"
+          },
+          {
+            "etat": "active",
+            "id": "d4ab1087-2546-4ea7-80f7-ee672e167737"
+          },
+          {
+            "etat": "active",
+            "id": "d1a98349-0581-4a8a-bf05-794d1ccd6cd5"
+          }
+        ],
+        "mission": {
+          "date_situation": "2026-12-09",
+          "devise": "MAD",
+          "id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+          "processing_mode": "donnees_structurees",
+          "revision": 12,
+          "titre": "Copie pédagogique NOVA"
+        },
+        "references": {
+          "B01": 1,
+          "B02": 1,
+          "B03": 1,
+          "P01": 2,
+          "P02": 2,
+          "P03": 2,
+          "P04": 2,
+          "P05": 2,
+          "P06": 2
+        }
+      }
+    },
+    "avant": {
+      "affectations": [],
+      "decisions": [
+        {
+          "etat": "active",
+          "id": "9d27f522-4444-4077-89cc-36844fa2bcba"
+        },
+        {
+          "etat": "active",
+          "id": "8aa152cb-6f25-4b10-b704-e91a98491468"
+        },
+        {
+          "etat": "active",
+          "id": "d4ab1087-2546-4ea7-80f7-ee672e167737"
+        }
+      ],
+      "mission": {
+        "date_situation": "2026-12-09",
+        "devise": "MAD",
+        "id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+        "processing_mode": "donnees_structurees",
+        "revision": 11,
+        "titre": "Copie pédagogique NOVA"
+      },
+      "references": {
+        "B01": 1,
+        "B02": 1,
+        "B03": 1,
+        "P01": 2,
+        "P02": 2,
+        "P03": 2,
+        "P04": 2,
+        "P05": 2,
+        "P06": 2
+      }
+    },
+    "date": "2026-12-10T08:31:36.049307+00:00",
+    "dossier_id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+    "id": "8c136e13-dbbe-45ea-bc0b-888b6ca72b8b",
+    "motif": "Contrôle pédagogique documenté",
+    "revision": 12
+  },
+  {
+    "acteur": "relecteur-test",
+    "action": "decider",
+    "apres": {
+      "commande": {
+        "acteur": "relecteur-test",
+        "decision": {
+          "acteur": "relecteur-test",
+          "doublon_de": null,
+          "inclusion": "incluse",
+          "motif": "Montants contrôlés ; échéance à obtenir",
+          "piece_id": "P05",
+          "revision": 2
+        },
+        "expected_revision": 12,
+        "motif": "Contrôle pédagogique documenté"
+      },
+      "enregistrement_id": null,
+      "etat": {
+        "affectations": [],
+        "decisions": [
+          {
+            "etat": "active",
+            "id": "9d27f522-4444-4077-89cc-36844fa2bcba"
+          },
+          {
+            "etat": "active",
+            "id": "8aa152cb-6f25-4b10-b704-e91a98491468"
+          },
+          {
+            "etat": "active",
+            "id": "d4ab1087-2546-4ea7-80f7-ee672e167737"
+          },
+          {
+            "etat": "active",
+            "id": "d1a98349-0581-4a8a-bf05-794d1ccd6cd5"
+          },
+          {
+            "etat": "active",
+            "id": "51f9572f-c015-4750-9c1c-8271b233f955"
+          }
+        ],
+        "mission": {
+          "date_situation": "2026-12-09",
+          "devise": "MAD",
+          "id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+          "processing_mode": "donnees_structurees",
+          "revision": 13,
+          "titre": "Copie pédagogique NOVA"
+        },
+        "references": {
+          "B01": 1,
+          "B02": 1,
+          "B03": 1,
+          "P01": 2,
+          "P02": 2,
+          "P03": 2,
+          "P04": 2,
+          "P05": 2,
+          "P06": 2
+        }
+      }
+    },
+    "avant": {
+      "affectations": [],
+      "decisions": [
+        {
+          "etat": "active",
+          "id": "9d27f522-4444-4077-89cc-36844fa2bcba"
+        },
+        {
+          "etat": "active",
+          "id": "8aa152cb-6f25-4b10-b704-e91a98491468"
+        },
+        {
+          "etat": "active",
+          "id": "d4ab1087-2546-4ea7-80f7-ee672e167737"
+        },
+        {
+          "etat": "active",
+          "id": "d1a98349-0581-4a8a-bf05-794d1ccd6cd5"
+        }
+      ],
+      "mission": {
+        "date_situation": "2026-12-09",
+        "devise": "MAD",
+        "id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+        "processing_mode": "donnees_structurees",
+        "revision": 12,
+        "titre": "Copie pédagogique NOVA"
+      },
+      "references": {
+        "B01": 1,
+        "B02": 1,
+        "B03": 1,
+        "P01": 2,
+        "P02": 2,
+        "P03": 2,
+        "P04": 2,
+        "P05": 2,
+        "P06": 2
+      }
+    },
+    "date": "2026-12-10T08:31:36.092726+00:00",
+    "dossier_id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+    "id": "11805336-cb1b-44b1-b88f-0b5d6f039f2f",
+    "motif": "Contrôle pédagogique documenté",
+    "revision": 13
+  },
+  {
+    "acteur": "relecteur-test",
+    "action": "decider",
+    "apres": {
+      "commande": {
+        "acteur": "relecteur-test",
+        "decision": {
+          "acteur": "relecteur-test",
+          "doublon_de": null,
+          "inclusion": "incluse",
+          "motif": "Transcription et montants contrôlés",
+          "piece_id": "P06",
+          "revision": 2
+        },
+        "expected_revision": 13,
+        "motif": "Contrôle pédagogique documenté"
+      },
+      "enregistrement_id": null,
+      "etat": {
+        "affectations": [],
+        "decisions": [
+          {
+            "etat": "active",
+            "id": "9d27f522-4444-4077-89cc-36844fa2bcba"
+          },
+          {
+            "etat": "active",
+            "id": "8aa152cb-6f25-4b10-b704-e91a98491468"
+          },
+          {
+            "etat": "active",
+            "id": "d4ab1087-2546-4ea7-80f7-ee672e167737"
+          },
+          {
+            "etat": "active",
+            "id": "d1a98349-0581-4a8a-bf05-794d1ccd6cd5"
+          },
+          {
+            "etat": "active",
+            "id": "51f9572f-c015-4750-9c1c-8271b233f955"
+          },
+          {
+            "etat": "active",
+            "id": "afa66860-6b3d-4fce-9e35-5a31768e2427"
+          }
+        ],
+        "mission": {
+          "date_situation": "2026-12-09",
+          "devise": "MAD",
+          "id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+          "processing_mode": "donnees_structurees",
+          "revision": 14,
+          "titre": "Copie pédagogique NOVA"
+        },
+        "references": {
+          "B01": 1,
+          "B02": 1,
+          "B03": 1,
+          "P01": 2,
+          "P02": 2,
+          "P03": 2,
+          "P04": 2,
+          "P05": 2,
+          "P06": 2
+        }
+      }
+    },
+    "avant": {
+      "affectations": [],
+      "decisions": [
+        {
+          "etat": "active",
+          "id": "9d27f522-4444-4077-89cc-36844fa2bcba"
+        },
+        {
+          "etat": "active",
+          "id": "8aa152cb-6f25-4b10-b704-e91a98491468"
+        },
+        {
+          "etat": "active",
+          "id": "d4ab1087-2546-4ea7-80f7-ee672e167737"
+        },
+        {
+          "etat": "active",
+          "id": "d1a98349-0581-4a8a-bf05-794d1ccd6cd5"
+        },
+        {
+          "etat": "active",
+          "id": "51f9572f-c015-4750-9c1c-8271b233f955"
+        }
+      ],
+      "mission": {
+        "date_situation": "2026-12-09",
+        "devise": "MAD",
+        "id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+        "processing_mode": "donnees_structurees",
+        "revision": 13,
+        "titre": "Copie pédagogique NOVA"
+      },
+      "references": {
+        "B01": 1,
+        "B02": 1,
+        "B03": 1,
+        "P01": 2,
+        "P02": 2,
+        "P03": 2,
+        "P04": 2,
+        "P05": 2,
+        "P06": 2
+      }
+    },
+    "date": "2026-12-10T08:31:36.135444+00:00",
+    "dossier_id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+    "id": "327e8ab1-f305-430b-833d-29632cf332e2",
+    "motif": "Contrôle pédagogique documenté",
+    "revision": 14
+  },
+  {
+    "acteur": "relecteur-test",
+    "action": "affecter",
+    "apres": {
+      "commande": {
+        "acteur": "relecteur-test",
+        "action": "ajouter",
+        "affectation": {
+          "acteur": "relecteur-test",
+          "facture_revision": 2,
+          "justification": "Référence F-101 et bénéficiaire concordants",
+          "montant_minor": 144000,
+          "mouvement_id": "B01",
+          "paiement_revision": 1,
+          "piece_id": "P01"
+        },
+        "affectation_id": null,
+        "expected_revision": 14,
+        "idempotency_key": "aff-0",
+        "motif": "Contrôle pédagogique documenté"
+      },
+      "enregistrement_id": null,
+      "etat": {
+        "affectations": [
+          {
+            "etat": "active",
+            "id": "480f5931-aa10-4dd9-b6c1-2cdbe45bc2c6"
+          }
+        ],
+        "decisions": [
+          {
+            "etat": "active",
+            "id": "9d27f522-4444-4077-89cc-36844fa2bcba"
+          },
+          {
+            "etat": "active",
+            "id": "8aa152cb-6f25-4b10-b704-e91a98491468"
+          },
+          {
+            "etat": "active",
+            "id": "d4ab1087-2546-4ea7-80f7-ee672e167737"
+          },
+          {
+            "etat": "active",
+            "id": "d1a98349-0581-4a8a-bf05-794d1ccd6cd5"
+          },
+          {
+            "etat": "active",
+            "id": "51f9572f-c015-4750-9c1c-8271b233f955"
+          },
+          {
+            "etat": "active",
+            "id": "afa66860-6b3d-4fce-9e35-5a31768e2427"
+          }
+        ],
+        "mission": {
+          "date_situation": "2026-12-09",
+          "devise": "MAD",
+          "id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+          "processing_mode": "donnees_structurees",
+          "revision": 15,
+          "titre": "Copie pédagogique NOVA"
+        },
+        "references": {
+          "B01": 1,
+          "B02": 1,
+          "B03": 1,
+          "P01": 2,
+          "P02": 2,
+          "P03": 2,
+          "P04": 2,
+          "P05": 2,
+          "P06": 2
+        }
+      }
+    },
+    "avant": {
+      "affectations": [],
+      "decisions": [
+        {
+          "etat": "active",
+          "id": "9d27f522-4444-4077-89cc-36844fa2bcba"
+        },
+        {
+          "etat": "active",
+          "id": "8aa152cb-6f25-4b10-b704-e91a98491468"
+        },
+        {
+          "etat": "active",
+          "id": "d4ab1087-2546-4ea7-80f7-ee672e167737"
+        },
+        {
+          "etat": "active",
+          "id": "d1a98349-0581-4a8a-bf05-794d1ccd6cd5"
+        },
+        {
+          "etat": "active",
+          "id": "51f9572f-c015-4750-9c1c-8271b233f955"
+        },
+        {
+          "etat": "active",
+          "id": "afa66860-6b3d-4fce-9e35-5a31768e2427"
+        }
+      ],
+      "mission": {
+        "date_situation": "2026-12-09",
+        "devise": "MAD",
+        "id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+        "processing_mode": "donnees_structurees",
+        "revision": 14,
+        "titre": "Copie pédagogique NOVA"
+      },
+      "references": {
+        "B01": 1,
+        "B02": 1,
+        "B03": 1,
+        "P01": 2,
+        "P02": 2,
+        "P03": 2,
+        "P04": 2,
+        "P05": 2,
+        "P06": 2
+      }
+    },
+    "date": "2026-12-10T08:31:36.177626+00:00",
+    "dossier_id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+    "id": "0097927f-6cf1-4e23-add4-24a1b6912250",
+    "motif": "Contrôle pédagogique documenté",
+    "revision": 15
+  },
+  {
+    "acteur": "relecteur-test",
+    "action": "affecter",
+    "apres": {
+      "commande": {
+        "acteur": "relecteur-test",
+        "action": "ajouter",
+        "affectation": {
+          "acteur": "relecteur-test",
+          "facture_revision": 2,
+          "justification": "Référence F-102 et bénéficiaire concordants",
+          "montant_minor": 200000,
+          "mouvement_id": "B02",
+          "paiement_revision": 1,
+          "piece_id": "P02"
+        },
+        "affectation_id": null,
+        "expected_revision": 15,
+        "idempotency_key": "aff-1",
+        "motif": "Contrôle pédagogique documenté"
+      },
+      "enregistrement_id": null,
+      "etat": {
+        "affectations": [
+          {
+            "etat": "active",
+            "id": "480f5931-aa10-4dd9-b6c1-2cdbe45bc2c6"
+          },
+          {
+            "etat": "active",
+            "id": "57c3af26-895e-43f1-9cdf-664235b37229"
+          }
+        ],
+        "decisions": [
+          {
+            "etat": "active",
+            "id": "9d27f522-4444-4077-89cc-36844fa2bcba"
+          },
+          {
+            "etat": "active",
+            "id": "8aa152cb-6f25-4b10-b704-e91a98491468"
+          },
+          {
+            "etat": "active",
+            "id": "d4ab1087-2546-4ea7-80f7-ee672e167737"
+          },
+          {
+            "etat": "active",
+            "id": "d1a98349-0581-4a8a-bf05-794d1ccd6cd5"
+          },
+          {
+            "etat": "active",
+            "id": "51f9572f-c015-4750-9c1c-8271b233f955"
+          },
+          {
+            "etat": "active",
+            "id": "afa66860-6b3d-4fce-9e35-5a31768e2427"
+          }
+        ],
+        "mission": {
+          "date_situation": "2026-12-09",
+          "devise": "MAD",
+          "id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+          "processing_mode": "donnees_structurees",
+          "revision": 16,
+          "titre": "Copie pédagogique NOVA"
+        },
+        "references": {
+          "B01": 1,
+          "B02": 1,
+          "B03": 1,
+          "P01": 2,
+          "P02": 2,
+          "P03": 2,
+          "P04": 2,
+          "P05": 2,
+          "P06": 2
+        }
+      }
+    },
+    "avant": {
+      "affectations": [
+        {
+          "etat": "active",
+          "id": "480f5931-aa10-4dd9-b6c1-2cdbe45bc2c6"
+        }
+      ],
+      "decisions": [
+        {
+          "etat": "active",
+          "id": "9d27f522-4444-4077-89cc-36844fa2bcba"
+        },
+        {
+          "etat": "active",
+          "id": "8aa152cb-6f25-4b10-b704-e91a98491468"
+        },
+        {
+          "etat": "active",
+          "id": "d4ab1087-2546-4ea7-80f7-ee672e167737"
+        },
+        {
+          "etat": "active",
+          "id": "d1a98349-0581-4a8a-bf05-794d1ccd6cd5"
+        },
+        {
+          "etat": "active",
+          "id": "51f9572f-c015-4750-9c1c-8271b233f955"
+        },
+        {
+          "etat": "active",
+          "id": "afa66860-6b3d-4fce-9e35-5a31768e2427"
+        }
+      ],
+      "mission": {
+        "date_situation": "2026-12-09",
+        "devise": "MAD",
+        "id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+        "processing_mode": "donnees_structurees",
+        "revision": 15,
+        "titre": "Copie pédagogique NOVA"
+      },
+      "references": {
+        "B01": 1,
+        "B02": 1,
+        "B03": 1,
+        "P01": 2,
+        "P02": 2,
+        "P03": 2,
+        "P04": 2,
+        "P05": 2,
+        "P06": 2
+      }
+    },
+    "date": "2026-12-10T08:31:36.221379+00:00",
+    "dossier_id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+    "id": "defc3de7-82ea-4876-8d9f-e2c5102192b4",
+    "motif": "Contrôle pédagogique documenté",
+    "revision": 16
+  }
+]

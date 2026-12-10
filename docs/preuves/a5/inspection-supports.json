@@ -1,0 +1,42 @@
+{
+  "controles": [
+    "Chaque page inspectee : tableaux, prompts complets, lisibilite et absence de debordement",
+    "Logo et portrait auteur conserves",
+    "Zone de signature de la grille avec espace de 0,6 pouce",
+    "Grille identique dans les deux lots",
+    "ZIP participant distinct du corrige formateur"
+  ],
+  "date": "2026-12-10T09:08:10.824410+00:00",
+  "pages": {
+    "formateur": 3,
+    "grille": 1,
+    "participant": 6
+  },
+  "pages_sha256": {
+    "rendu-final-formateur/page-1.png": "592e4b1502112ef3013f39607ce94393e4241e3813c12de69cd10a8d707190b5",
+    "rendu-final-formateur/page-2.png": "7a39bd216f484062eeb408197cd12a89be694bcbd2cc6059d3fe1a117118ec5c",
+    "rendu-final-formateur/page-3.png": "3c77328d6a154c0b3bcf6ed83c04237f48fdd4ded3a803b31f509def51bc4521",
+    "rendu-final-grille/page-1.png": "c7bc351938065bef392a16ad9bf876202a02ae18eab49eeab301c9b2ad21dab7",
+    "rendu-final-participant/page-1.png": "15fe55db67baebf0cb67579babf6a5fb789aa4ae0d543958adacf2c160e64527",
+    "rendu-final-participant/page-2.png": "e55b61716227b4af71a794c373b4f8fadd1e2813a527613bb6772d565ced6d1f",
+    "rendu-final-participant/page-3.png": "5b437936924da14b6816b25f75ee1ccb626048ad828a033372100ad4632dcf1d",
+    "rendu-final-participant/page-4.png": "e0ee53201f28e832ff487f5064d79772b496b8ff2dcfb7854eeb4bb16266f039",
+    "rendu-final-participant/page-5.png": "7f34f6352b16a5316fcdb216ce8bd4454c5b5cb0739306c0917010020cc74609",
+    "rendu-final-participant/page-6.png": "e4bddfe4d9d31d88df6072faa7309f7824b410d9b9baea916107f85bbc85242f"
+  },
+  "statut": "reussi",
+  "supports_sha256": {
+    "supports/M1/M1-formateur.zip": "331dfa5a2c13cb4915191c0a1c02daa00e7d725b48229f1c8c2a9b9ada124c4c",
+    "supports/M1/M1-participant.zip": "c47c6f8542a501071ff5348b54ceb21f7d6f80b3910418b5016bd8baf7b89750",
+    "supports/M1/formateur/M1-formateur.docx": "44d77030335990988dfca1bc04ff0481d0d4b6ae95da02253addb569f72b7a5a",
+    "supports/M1/formateur/M1-grille-validation.docx": "ef25ed8c5241014d5ab2f0b7f87ec33c1657b2219b873d9789715d3450ca9b6f",
+    "supports/M1/formateur/prompts-P1-P5.md": "9ec03545de9da9f04840e32f5994677ab327c3d12d50a10e419532f3e93a8a98",
+    "supports/M1/formateur/provenance.json": "f26888e3c4d6bf92b5b90fbe4811be3e885c3b4c46c95a2ca403eacc4a25ab2a",
+    "supports/M1/formateur/sources-nova-atelier.json": "396f1e3d01f7aab53f58b378b28fc5674325c580900a25f4748b468c97c79e3c",
+    "supports/M1/participant/M1-grille-validation.docx": "553b189723b5046f7319af475b59fc8260ab88870769777a8fe4624518d227fc",
+    "supports/M1/participant/M1-participant.docx": "b82f3bb9edde9c070d0db13389bb7dee357cbb52e880a0242c7a6e6507a491d3",
+    "supports/M1/participant/prompts-P1-P5.md": "9ec03545de9da9f04840e32f5994677ab327c3d12d50a10e419532f3e93a8a98",
+    "supports/M1/participant/provenance.json": "f26888e3c4d6bf92b5b90fbe4811be3e885c3b4c46c95a2ca403eacc4a25ab2a",
+    "supports/M1/participant/sources-nova-atelier.json": "396f1e3d01f7aab53f58b378b28fc5674325c580900a25f4748b468c97c79e3c"
+  }
+}

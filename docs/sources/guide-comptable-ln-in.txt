@@ -1,0 +1,317 @@
+Guide comptable LN-IA
+De la note de cadrage au dossier de production
+Atelier de gestion comptable assistée par l’intelligence artificielle
+Abderrahman EL HISSELaboratoire Numérique IAVersion 1.0 du 9 décembre 2026
+Votre première production
+Transformez un lot de factures en tableau de suivi, en registre de contrôle et en synthèse d’une page. Vous préparez les données, formulez la consigne, vérifiez la réponse de l’IA et remettez un dossier qu’une autre personne peut reprendre.
+Le guide s’adresse aux comptables et aux étudiants. Il développe les besoins de rapidité, de fiabilité, de conformité et d’analyse exprimés dans la note source. La durée de trois heures, le cas fictif, les outils possibles et les critères d’évaluation sont des propositions pédagogiques à adapter.
+Le résultat à remettre
+Un tableau de suivi relié aux pièces sources et aux paiements justifiés.
+Un registre qui explique les anomalies et les décisions de traitement.
+Une synthèse qui présente les chiffres retenus et les actions à mener.
+Les consignes utilisées, les réponses initiales et les corrections réalisées.
+Repères dans le guide
+Pour… | Consultez…
+Choisir le besoin et préparer la séance | Sections 01 et 02
+Reprendre les données du cas fictif | Sections 03 et 04
+Produire et vérifier les livrables | Sections 05 à 09
+Assembler et évaluer le dossier | Sections 10 et 11
+Créer un nouvel atelier ou une démonstration | Sections 12 et 13
+Dupliquer les fiches de travail | Section 14
+
+Source de cadrage : Note de cadrage courte, fichier fourni par l’utilisateur. Références : Sujet, Public concerné, Problème ou besoin, Objectif du document, Résultat attendu et Première action. Les exercices et modèles ci-après prolongent cette source.
+
+01. Choisir une mission de production
+Commencez par un besoin observable. Décrivez la tâche actuelle, le résultat attendu et la manière de le contrôler. Retenez un seul processus pour la première séance.
+Du besoin au livrable
+Usage possible | Entrée | Livrable à vérifier
+Extraire des factures | Pièces lisibles ou texte source | Tableau avec références, dates et montants
+Contrôler un lot | Pièces et tableau extrait | Registre des écarts et des données absentes
+Suivre les règlements | Factures et mouvements documentés | Restes à régler et situations d’échéance
+Préparer une analyse | Tableau contrôlé et registre | Synthèse de suivi avec actions proposées
+
+Décider du premier usage
+Pour chaque usage, attribuez un point si le besoin est réel, si les données sont disponibles, si le résultat est contrôlable et si le travail tient dans la séance. Choisissez le meilleur score. En cas d’égalité, prenez le lot le plus simple à relire.
+Le parcours de ce guide retient un seul processus : le suivi documentaire des factures fournisseurs et de leurs règlements. L’extraction, le contrôle et la synthèse constituent les étapes de ce même processus.
+Mission proposée pour le cas fictif
+À partir de six pièces de facturation et de trois mouvements de paiement, produire une situation de suivi au 9 décembre 2026. Identifier les doublons et les incohérences. Présenter les montants retenus, les paiements affectés et les restes à régler. Expliquer chaque exclusion et chaque information manquante.
+Les compétences à rendre visibles
+Définir un livrable et les critères qui permettront de l’accepter.
+Écrire une consigne précise à partir de données identifiées.
+Distinguer une valeur lue, un calcul et une décision de traitement.
+Relier les chiffres de la synthèse aux lignes du tableau final.
+Le livrable du socle est un dossier de suivi documentaire. La comptabilisation, les déclarations, la validation fiscale et l’émission de factures réelles relèvent d’un autre périmètre à cadrer avec le professionnel responsable.
+
+02. Préparer et conduire la séance
+Le format proposé dure 180 minutes, pause comprise. Il fonctionne en individuel ou en binôme. En binôme, alternez les rôles de producteur et de relecteur après l’extraction.
+Séquence | Minutes | Production attendue
+Cadrer la mission | 15 | Fiche mission et usage retenu
+Préparer les données | 20 | Inventaire des pièces et espace de travail
+Extraire avec l’IA | 30 | Tableau V1 et réponse initiale conservée
+Pause | 10 | Reprise au contrôle
+Contrôler et corriger | 35 | Tableau V2 et registre des anomalies
+Construire le suivi | 25 | Paiements affectés et soldes calculés
+Rédiger la synthèse | 25 | Une page avec chiffres et actions
+Remettre et présenter | 20 | Dossier final et fiche de validation
+Total | 180 | Une production contrôlée et explicable
+
+Avant l’arrivée des participants
+Choisissez l’outil IA déjà disponible et autorisé pour la séance. Préparez un tableur et un traitement de texte.
+Reprenez les données fictives des sections 03 et 04. Préparez une copie pour les participants et gardez le corrigé de la section 09 pour la relecture.
+Créez le dossier de travail décrit en section 10. Vérifiez que les participants savent ouvrir, enregistrer et retrouver leurs fichiers.
+Si l’outil IA est indisponible, poursuivez manuellement avec les mêmes tableaux. Vous comparerez ensuite la méthode et la réponse produite.
+Qui fait quoi ?
+Le participant conduit la production et vérifie chaque résultat. L’IA propose une extraction, une organisation ou un texte. Le relecteur confronte les données aux sources. Le formateur apprécie la méthode et valide le livrable pédagogique.
+Pour un exercice avec des pièces réelles, le responsable du dossier détermine les données utilisables, les personnes habilitées et l’environnement de traitement. Le cas fourni permet de démarrer avec des données entièrement fictives.
+
+03. Cas source : les factures fictives
+Cas NOVA-ATELIER. Date de situation : 09/12/2026. Devise unique : MAD. Les noms, références, dates et montants sont créés pour cet exercice. Les deux tableaux ci-dessous constituent les pièces sources du socle. Aucun scan externe n’est nécessaire.
+Tableau A. Identification des pièces
+Pièce | Facture | Fournisseur fictif | Date facture | Échéance
+P01 | F-101 | ALPHA PAPETERIE | 20/11/2026 | 07/12/2026
+P02 | F-102 | BETA SERVICES | 25/11/2026 | 05/12/2026
+P03 | F-102 | BETA SERVICES | 25/11/2026 | 05/12/2026
+P04 | F-103 | GAMMA ATELIER | 01/12/2026 | 20/12/2026
+P05 | F-104 | DELTA FOURNITURES | 02/12/2026 | Non fournie
+P06 | F-105 | EPSILON ENTRETIEN | 05/12/2026 | 15/12/2026
+
+Tableau B. Montants affichés sur les pièces
+Pièce | HT lu (MAD) | TVA lue (MAD) | TTC lu (MAD)
+P01 | 1 200,00 | 240,00 | 1 440,00
+P02 | 2 500,00 | 500,00 | 3 000,00
+P03 | 2 500,00 | 500,00 | 3 000,00
+P04 | 800,00 | 160,00 | 970,00
+P05 | 1 500,00 | 300,00 | 1 800,00
+P06 | 600,00 | 120,00 | 720,00
+
+Consignes de lecture
+Une pièce est la combinaison de sa ligne dans A et de sa ligne dans B. Utilisez le repère « section 03, tableau A ou B, pièce Pxx » pour retrouver la source d’une donnée. Conservez les six pièces dans l’inventaire, même si certaines sont exclues des totaux.
+Les montants de TVA sont fournis comme données du cas. Le contrôle demandé porte sur l’addition HT + TVA et sur sa concordance avec le TTC affiché. Aucun taux ni régime fiscal n’est à déterminer.
+Pour entraîner ensuite la lecture d’images, le formateur peut mettre chaque pièce en page et l’exporter en PDF. La reconnaissance optique de caractères, appelée OCR, devient alors une étape supplémentaire dont la transcription doit être relue.
+
+04. Cas source : paiements et données
+Tableau C. Extrait fictif des sorties bancaires
+Les trois mouvements suivants sont des décaissements. B01 et B02 portent une référence de facture et un bénéficiaire concordants. Pour B03, les données fournies ne permettent pas d’identifier la facture payée.
+Mvt | Date | Montant(MAD) | Référence | Bénéficiaire
+B01 | 04/12/2026 | 1 440,00 | Règlement F-101 | ALPHA PAPETERIE
+B02 | 08/12/2026 | 2 000,00 | Acompte F-102 | BETA SERVICES
+B03 | 08/12/2026 | 400,00 | VIR-XXX | Non identifié
+
+Dictionnaire des champs à conserver
+Groupe | Colonnes à créer
+Traçabilité | piece_id, source_repere, facture_ref, fournisseur
+Dates | date_facture, echeance, date_situation
+Valeurs lues | devise, ht_lu, tva_lue, ttc_lu
+Contrôles | ttc_calcule, ecart, doublon_de, anomalie
+Décisions | inclus_total, motif_decision, relecteur, date_controle
+Suivi | paiement_affecte, reste, situation
+Table des paiements | mouvement_id, date, montant, reference, beneficiaire, piece_affectee, justification
+
+Conventions communes
+Saisissez les montants comme des nombres avec deux décimales. Affichez MAD dans l’en-tête. Gardez les dates dans un format unique.
+Dans un tableau de lecture, écrivez « non fournie » pour une échéance absente. Dans une application, gardez une date vide et un statut explicite.
+Séparez les valeurs sources, les calculs et les décisions. Le TTC lu reste conservé même lorsqu’un écart apparaît.
+Conservez chaque mouvement bancaire une seule fois. Une table d’affectation relie les paiements aux pièces retenues.
+Au démarrage, « inclus_total » reste « à décider ». Après relecture, il prend la valeur « oui » ou « non » avec un motif. Cette décision porte sur le périmètre de l’exercice. Elle ne remplace pas une validation comptable ou fiscale.
+
+05. Produire 1 : extraire et structurer
+Objectif : obtenir une première transcription qui reste comparable aux sources. Entrées : tableaux A, B et C. Sorties : tableau de factures V1, tableau de paiements V1 et réponse initiale de l’IA.
+Travail à réaliser
+Ouvrez une fiche mission. Indiquez la date de situation, la devise et le résultat attendu.
+Copiez les tableaux sources dans l’outil choisi ou joignez leur copie. Indiquez leurs repères dans la consigne.
+Demandez une extraction séparée des factures et des paiements. Enregistrez la consigne et la réponse avant toute correction.
+Comparez chaque ligne de la réponse aux tableaux sources. Marquez les champs à revoir et les informations absentes.
+Prompt P1. Extraction
+Vous assistez un atelier LN-IA de suivi des factures fournisseurs. Utilisez uniquement les tableaux A, B et C joints. Date de situation : 09/12/2026. Devise : MAD.
+Produisez un tableau de six pièces avec les colonnes piece_id, source_repere, facture_ref, fournisseur, date_facture, echeance, ht_lu, tva_lue et ttc_lu. Conservez une ligne par pièce, y compris lorsqu’une référence apparaît plusieurs fois.
+Produisez séparément le tableau des trois mouvements bancaires avec leur identifiant, date, montant, référence et bénéficiaire. Laissez leur affectation à déterminer.
+Recopiez les valeurs présentes. Indiquez « non fournie » pour une information absente et « à vérifier » si la lecture est incertaine. Conservez les montants affichés sans les remplacer par un calcul. Reliez chaque ligne au tableau source et à son identifiant.
+Terminez par la liste des données qui nécessitent une relecture. Fournissez des tableaux directement copiables dans un tableur.
+Contrôle de sortie
+La V1 contient six pièces et trois mouvements. P05 conserve une échéance absente. P04 conserve un TTC lu de 970,00 MAD. Les références P02 et P03 restent deux lignes distinctes à ce stade. Chaque ligne possède un repère de source.
+Si l’IA a modifié une valeur, corrigez la transcription après comparaison avec la source. Gardez la réponse initiale et notez la correction. Une extraction correcte ne suffit pas à conclure que la pièce est cohérente.
+
+06. Produire 2 : contrôler et décider
+Objectif : distinguer les erreurs de transcription, les incohérences des pièces et les informations manquantes. Sorties : tableau V2 et registre de contrôle.
+Les contrôles à effectuer
+Transcription : comparer les dates, références et montants avec les sources.
+Addition : TTC calculé = HT lu + TVA lue. Écart = TTC lu − TTC calculé. Calculer à deux décimales.
+Doublon : comparer le fournisseur, la référence, la date et les montants. Documenter la correspondance avant d’exclure une copie des totaux.
+Échéance : identifier les dates absentes. Une échéance absente empêche de classer la facture en retard ou à échoir.
+Prompt P2. Registre de contrôle
+Comparez la V1 aux tableaux sources. Présentez les erreurs de transcription séparément des incohérences présentes sur les pièces. Calculez HT + TVA et l’écart avec le TTC lu.
+Repérez les doublons et les échéances absentes. Conservez toutes les valeurs sources. Proposez un statut « inclus », « exclu comme doublon » ou « suspendu pour clarification ». Pour une échéance manquante, distinguez le suivi du montant et la classification de l’échéance.
+Produisez un registre avec identifiant de contrôle, pièce, constat, preuve source, action proposée et statut. Les décisions d’inclusion seront confirmées par le relecteur. Ne remplacez pas un montant incohérent par le montant recalculé.
+Exemples de décisions à justifier
+Pièce | Constat | Décision de suivi
+P03 | Même fournisseur, référence, date et montants que P02 | Relier à P02. Conserver la copie et exclure sa contribution aux totaux.
+P04 | 970,00 − (800,00 + 160,00) = +10,00 | Conserver 970,00 comme valeur lue. Suspendre l’inclusion jusqu’à clarification.
+P05 | Échéance non fournie | Retenir les montants contrôlés. Classer le reste dans « échéance inconnue ».
+
+Le relecteur confirme « inclus_total » et le motif. Les six sources restent dans le dossier. Une exclusion du total ne signifie ni suppression de la pièce ni annulation d’une dette.
+
+07. Produire 3 : suivre les règlements
+Objectif : relier les paiements documentés aux factures retenues et produire une situation au 09/12/2026. Entrées : tableau V2, registre et tableau C.
+Règles de calcul de l’exercice
+Retenez les mouvements datés au plus tard le 09/12/2026. Reliez un paiement à une facture à partir de sa référence et du bénéficiaire concordant.
+Reste à régler = TTC de la facture retenue − somme de ses paiements affectés. Le cas ne comporte ni avoir ni autre ajustement.
+Reste nul : « réglée ». Reste positif avec échéance passée : « en retard ». Échéance future : « à échoir ». Échéance du jour : « échéance du jour ». Date absente : « échéance inconnue ».
+Un paiement sans correspondance reste dans « paiements à rapprocher ». Il ne réduit aucun solde. Un solde négatif serait un écart à examiner.
+Prompt P3. Tableau de suivi
+À partir de la V2 et des décisions confirmées, construisez le suivi au 09/12/2026. Utilisez les pièces P01, P02, P05 et P06 pour les agrégats. Conservez P03 et P04 dans une liste séparée avec leur motif d’exclusion.
+Affectez B01 et B02 lorsque la référence et le bénéficiaire concordent. Conservez B03 sans affectation. Chaque mouvement ne peut contribuer qu’une fois au total affecté.
+Pour chaque facture retenue, présentez le TTC, le paiement affecté, le reste et la situation d’échéance. Calculez le total TTC retenu, les paiements affectés et le reste total. Ventilez le reste entre retard, échéance du jour, à échoir et échéance inconnue.
+Présentez séparément le total bancaire, le total affecté et le montant non affecté. Montrez les égalités de contrôle et les identifiants de lignes utilisés. Ne déduisez aucun mouvement non identifié des restes à régler.
+Vérification dans le tableur
+Recalculez les sommes directement dans les cellules. Vérifiez que le TTC retenu moins les paiements affectés donne le reste total. Vérifiez aussi que les catégories d’échéance reconstituent ce reste et que les paiements affectés plus les paiements à rapprocher reconstituent l’extrait bancaire.
+Le total retenu couvre les pièces dont la transcription et l’addition ont été contrôlées pour l’exercice. P04 reste visible hors de ce périmètre. La synthèse devra indiquer cette limite de calcul.
+
+08. Produire 4 : rédiger la synthèse
+Objectif : expliquer les résultats à une personne qui n’a pas participé à la production. Entrées : tableau final et registre. Sortie : une page de suivi avec une date, un périmètre, des constats et des actions.
+Structure de la synthèse
+Rubrique | Contenu attendu
+Périmètre et date | Date de situation, nombre de pièces et identifiants retenus. Pièces hors total et motifs.
+Résultats | TTC retenu, paiements affectés et reste à régler. Ventilation des échéances.
+Points ouverts | Incohérences des pièces, informations absentes et paiements à rapprocher.
+Actions | Demande à effectuer, donnée à obtenir et personne chargée du suivi.
+Traçabilité | Référence au tableau final et au registre. Nom du relecteur et date du contrôle.
+
+Prompt P4. Synthèse de suivi
+Rédigez une synthèse de 150 à 200 mots à partir du tableau final et du registre joints. Destinataire : responsable du dossier. Présentez la situation au 09/12/2026 en MAD.
+Indiquez le périmètre de calcul, les montants retenus, les règlements affectés, le reste et sa ventilation. Pour chaque groupe de chiffres, citez les identifiants de pièces ou de mouvements qui le justifient.
+Expliquez le traitement de P03 et de P04. Signalez l’échéance absente de P05 et le paiement B03 non identifié. Proposez une action concrète pour chaque point ouvert. Si le responsable ou la date d’action n’est pas fourni, écrivez « à désigner » ou « à fixer ».
+Utilisez des phrases courtes. Présentez les constats vérifiés séparément des éléments à clarifier. Ne qualifiez pas le tableau de bilan comptable ni de validation fiscale.
+Relire avant de remettre
+Chaque chiffre correspond au tableau final et utilise le même périmètre.
+Le montant de P04 apparaît comme une pièce à clarifier hors total.
+Les actions portent sur un problème identifié et une information à obtenir.
+Le texte reste compréhensible sans consulter la conversation avec l’IA.
+Pour une prolongation, vous pouvez préparer un brouillon de demande de pièce ou de précision. Le livrable de cet exercice reste le brouillon relu avec ses données sources.
+
+09. Corrigé du cas et résultats attendus
+Utilisez ce corrigé après la première production. Tous les montants sont en MAD. Les valeurs sources de P03 et de P04 restent respectivement 3 000,00 et 970,00 dans l’inventaire.
+Pièce | TTC retenu | Paiementaffecté | Reste | Situation
+P01 | 1 440,00 | 1 440,00 | 0,00 | Réglée
+P02 | 3 000,00 | 2 000,00 | 1 000,00 | En retard de 4 jours
+P05 | 1 800,00 | 0,00 | 1 800,00 | Échéance inconnue
+P06 | 720,00 | 0,00 | 720,00 | À échoir le 15/12
+Total | 6 960,00 | 3 440,00 | 3 520,00 | Quatre pièces retenues
+
+Égalité de contrôle | Résultat (MAD)
+HT retenu + TVA lue retenue = TTC retenu | 5 800,00 + 1 160,00 = 6 960,00
+TTC retenu − paiements affectés = reste | 6 960,00 − 3 440,00 = 3 520,00
+Retard + à échoir + échéance inconnue | 1 000,00 + 720,00 + 1 800,00 = 3 520,00
+Paiements affectés + paiement à rapprocher | 3 440,00 + 400,00 = 3 840,00
+
+Traitement des quatre situations particulières
+P03 : copie de P02, reliée à son original et exclue des totaux. P04 : TTC calculé de 960,00 contre 970,00 affichés, soit un écart de +10,00. Son montant reste à clarifier hors total. P05 : montant retenu, échéance à obtenir. B03 : décaissement de 400,00 conservé sans affectation.
+Exemple de synthèse remise
+Au 9 décembre 2026, le dossier comprend six pièces et trois mouvements bancaires. Le suivi retient P01, P02, P05 et P06 pour un TTC de 6 960,00 MAD. Les paiements B01 et B02 affectés à P01 et P02 totalisent 3 440,00 MAD. Le reste à régler atteint 3 520,00 MAD : 1 000,00 sur P02 en retard, 720,00 sur P06 à échoir et 1 800,00 sur P05 sans échéance connue.
+P03 est une copie de P02 et ne contribue pas aux totaux. P04 reste hors du périmètre calculé : ses 970,00 MAD affichés présentent un écart de 10,00 avec HT + TVA. Ce montant reste à clarifier et ne correspond pas à une dette annulée. B03 représente un paiement de 400,00 MAD non identifié, conservé dans le registre des paiements à rapprocher.
+Trois actions restent ouvertes : obtenir une clarification de P04, compléter l’échéance de P05 et identifier B03. Responsable de chaque action : à désigner. Date de traitement : à fixer. Les décisions sont retracées dans le registre de contrôle.
+
+10. Assembler le dossier de production
+Créez un dossier racine nommé « dossier-comptable-ln-ia ». Conservez les sources reçues, la première réponse et la version corrigée. Les fichiers ci-dessous sont les livrables à produire pendant la séance.
+Emplacement ou fichier | Contenu à remettre
+00-cadrage/mission.md | Besoin, public, usage, périmètre, date de situation et critères.
+01-sources/ | Copie des tableaux A, B et C et inventaire des neuf éléments P01 à P06 et B01 à B03.
+02-production/prompts.md | Consignes exactes, contexte joint et date de chaque essai.
+02-production/reponses-v1.md | Réponses initiales de l’IA conservées avant correction.
+02-production/extraction-v1.xlsx | Factures et paiements transcrits avant les contrôles.
+03-controles/registre.xlsx | Contrôles, anomalies, décisions, preuves et relecteur.
+04-livrables/suivi-final.xlsx | Données contrôlées, affectations, calculs et périmètre retenu.
+04-livrables/synthese.docx | Synthèse d’une page avec les actions restantes.
+05-validation/fiche-validation.docx | Résultat de la relecture et corrections éventuelles.
+README.md | Ordre de lecture, date de situation et éléments encore ouverts.
+
+Adapter les formats
+Un fichier .md est un texte que vous pouvez ouvrir dans un éditeur. Pour un groupe débutant, il peut être remplacé par un document Word. Les tableaux peuvent rester dans un seul classeur avec des onglets Sources, Extraction, Paiements, Contrôles et Suivi. Conservez une copie identifiable de la V1 avant de la corriger.
+Journal minimal de production
+Pour chaque essai, consignez : identifiant, date, objectif, outil utilisé, consigne, sources jointes, réponse obtenue, correction et personne qui a relu. Cette trace permet de comprendre comment la version finale a été obtenue.
+Présentation de trois minutes
+Montrez le besoin et le livrable produit.
+Expliquez une anomalie et votre décision à partir de sa source.
+Montrez un total que vous avez recalculé et l’action encore nécessaire.
+Exportez ensuite le dossier complet dans le format de remise convenu, par exemple une archive ZIP. Vérifiez qu’il peut être rouvert et que les fichiers attendus sont présents.
+
+11. Évaluer et améliorer la production
+La grille suivante évalue le travail remis. Le barème sur 20 points et le seuil de 16 points sont proposés pour l’atelier. Le formateur peut les adapter avant la séance.
+Critère | Points | Preuve attendue
+Mission et périmètre explicites | 2 | Fiche mission et date de situation
+Sources et transcription fidèles | 4 | Six pièces, trois mouvements et repères sources
+Anomalies correctement traitées | 4 | P03, P04 et P05 identifiés et documentés
+Affectations et totaux vérifiés | 4 | B01 et B02 affectés, B03 isolé, égalités exactes
+Synthèse cohérente et utile | 3 | Périmètre, chiffres, points ouverts et actions
+Traçabilité et reprise du dossier | 3 | Prompts, V1, corrections et fichiers accessibles
+Total | 20 | Une décision motivée dans la fiche de validation
+
+Conditions de validation
+Proposez « validé » si le score atteint 16/20 et si les contrôles essentiels sont satisfaits : aucune valeur inventée, aucun doublon dans les totaux, aucune correction silencieuse de P04, aucune affectation de B03 et concordance entre le tableau et la synthèse. Sinon, indiquez « à reprendre » et nommez la correction attendue.
+Une production peut être validée alors que P04, P05 et B03 restent à clarifier dans le scénario. Le participant doit avoir correctement conservé ces points ouverts et expliqué leur effet sur le suivi.
+Prompt P5. Relecture par une autre personne
+Lisez la mission, les sources, le tableau final, le registre et la synthèse. Vérifiez si les décisions et les calculs sont reproductibles. Listez les écarts observés et les informations qui manquent pour reprendre le dossier. Pour chaque écart, indiquez le fichier, la ligne concernée, la preuve et la correction attendue. Appuyez-vous sur les critères de validation fournis.
+Adapter au public
+Avec les étudiants, fournissez les tableaux et le dictionnaire. Demandez d’expliquer les différences entre lecture, calcul et décision. Avec les comptables, partez d’une étape de leur processus habituel et comparez le résultat au contrôle déjà pratiqué.
+Mesurez le temps de production et le temps de relecture séparément. Pour comparer deux méthodes, utilisez le même lot et les mêmes critères. Annoncez uniquement les gains réellement observés.
+
+12. Prompt maître pour créer un atelier
+Utilisez ce prompt avec le présent guide joint. Il permet de préparer les supports d’une nouvelle séance. Renseignez les paramètres avant le lancement. Les champs entre crochets sont destinés à être complétés.
+Paramètres à renseigner
+Public : [comptables ou étudiants]. Niveau : [débutant ou intermédiaire]. Durée : [180 minutes ou durée choisie]. Usage prioritaire : [usage]. Outils disponibles : [outils autorisés]. Données : [cas fictif fourni ou autre lot préparé]. Formateur : [nom]. Format de remise : [dossier et formats].
+Prompt P6. Production des supports
+Vous concevez un atelier LN-IA de gestion comptable assistée par l’IA à partir du guide joint et des paramètres ci-dessus. L’objectif est de faire produire un dossier vérifiable par les participants. Commencez par rappeler la mission, le public, les entrées et les livrables.
+Préparez les supports suivants : une fiche mission, un déroulé minuté, une fiche participant par étape, le jeu de données, le dictionnaire des champs, les prompts à copier, les tableaux de travail, le corrigé du formateur et la grille de validation.
+Organisez la progression en six actions : cadrer, préparer, produire, vérifier, corriger et livrer. Pour chaque étape, précisez ce que fait le participant, ce qu’il fournit à l’IA, ce qu’il doit contrôler et la preuve à enregistrer. Faites correspondre la somme des durées à la durée annoncée.
+Si vous reprenez le cas du guide, conservez ses identifiants et ses montants. Gardez séparés le TTC lu et le TTC calculé. Conservez le doublon P03, l’écart de P04, l’échéance absente de P05 et le paiement B03 non affecté. Le corrigé doit retrouver 6 960,00 MAD de TTC retenu, 3 440,00 MAD de paiements affectés et 3 520,00 MAD de reste.
+Si vous créez un autre cas, annoncez son caractère fictif, fournissez toutes les données nécessaires et contrôlez les calculs. Séparez les données sources, les hypothèses de l’exercice et les résultats attendus. N’ajoutez aucun taux ni règle fiscale supposés.
+Conservez les consignes, les premières réponses et les corrections dans le dossier. Préparez une version participant sans corrigé et une version formateur avec les réponses. Adaptez le degré d’aide au public.
+Terminez par la liste des fichiers à produire, les critères de validation et les questions de reprise. Si une information de cadrage manque, indiquez le choix pédagogique proposé et poursuivez les parties qui restent réalisables.
+Utiliser le résultat
+Relisez le jeu de données et le corrigé avant diffusion. Vérifiez la cohérence entre la mission, les exercices, la durée et l’évaluation. Personnalisez ensuite les noms des fichiers, les consignes de remise et le niveau d’autonomie attendu.
+
+13. Prolonger dans VS Code et Codex
+Cette extension est facultative. Elle transforme le processus testé en cahier des charges d’une application de démonstration. Le socle de l’atelier reste réalisable avec une IA, un tableur et un traitement de texte.
+Fonctions de la démonstration
+Fonction | Comportement attendu
+Charger le cas | Afficher les six pièces et les trois mouvements fictifs avec leurs identifiants.
+Consulter et corriger | Séparer valeurs sources, transcription, calculs et journal des corrections.
+Contrôler le lot | Signaler doublon, écart de montant, échéance absente et paiement non affecté.
+Valider le périmètre | Faire confirmer les inclusions et exclusions par le participant.
+Afficher le suivi | Calculer les totaux uniquement sur les lignes retenues et afficher la date de situation.
+Exporter | Exporter le tableau, le registre et la synthèse avec leur périmètre et leur version.
+
+Prompt P7. Préparer le prototype
+Vous intervenez dans l’atelier VS Code et Codex. Utilisez ce guide comme spécification fonctionnelle. Préparez un prototype de suivi documentaire des factures et règlements avec les seules données fictives du cas.
+Commencez par présenter les écrans, le modèle de données et les étapes de réalisation. Produisez ensuite une première version qui charge le cas, conserve les valeurs sources, calcule les écarts, demande une décision sur les exclusions et exporte les résultats.
+La première version utilise les données structurées fournies. Identifiez clairement toute extraction simulée. Si une étape OCR ou un service IA est ajouté, décrivez les données transmises et les fonctions effectivement réalisées.
+Prévoyez les contrôles d’acceptation du guide. Livrez le code, un mode d’emploi, les données fictives et la liste des fonctions réalisées ou restant à développer. La démonstration ne déclenche ni paiement, ni comptabilisation, ni émission de facture réelle.
+Recette fonctionnelle
+Après traitement du cas, le prototype doit retrouver 6 960,00 MAD, 3 440,00 MAD et 3 520,00 MAD. P03 reste exclue, P04 reste à clarifier avec son TTC source de 970,00, P05 conserve une échéance inconnue et B03 reste non affecté. Un export doit permettre de retrouver ces décisions et leurs sources.
+L’extension suivante peut porter sur la lecture de scans. Elle doit conserver le même circuit de relecture et de décision avant tout usage sur un dossier réel.
+
+14. Fiches à dupliquer et à renseigner
+Fiche mission
+Champ | À compléter avant la production
+Participant ou binôme | Nom, rôle et relecteur
+Besoin observé | Tâche actuelle et résultat utile attendu
+Usage retenu | Un processus et ses limites
+Périmètre | Date de situation, devise et liste des pièces
+Données et outils | Sources autorisées et outils disponibles
+Livrables | Tableaux, registre, synthèse et traces attendues
+Critères | Conditions d’acceptation et calculs à retrouver
+Remise | Format, emplacement et date prévue
+
+Fiche de validation
+Champ | À compléter après relecture
+Version examinée | Nom du dossier, version et date de situation
+Résultat de la grille | Score sur 20 et contrôles essentiels satisfaits ou non
+Décision | Validé ou à reprendre, avec motif
+Corrections à effectuer | Écart, action, responsable et date à fixer
+Points du scénario encore ouverts | Pièces ou mouvements à clarifier et effet sur le périmètre
+Relecture | Nom du relecteur et date du contrôle
+
+Mesurer l’essai
+Temps de préparation : ____ min. Temps de production : ____ min. Temps de relecture et de correction : ____ min. Nombre de corrections d’extraction : ____. Nombre de points du dossier restant ouverts : ____.
+Question de reprise : une autre personne peut-elle expliquer chaque montant et chaque décision à partir des fichiers remis ? Si la réponse est non, complétez la source, le calcul ou le motif qui manque.
+Périmètre de la source et des ajouts
+La note fournie fixe le sujet, les publics, les besoins et la première action de cadrage. Elle ne fixe pas de durée, de logiciel, de taille de groupe ni de référentiel réglementaire. Le parcours, le cas NOVA-ATELIER, les prompts, les tableaux et le barème sont les ajouts pédagogiques de cette version.

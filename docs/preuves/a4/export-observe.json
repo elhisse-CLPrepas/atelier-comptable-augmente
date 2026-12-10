@@ -1,0 +1,185 @@
+{
+  "export_id": "6bd7669f-77c5-4a92-b2aa-c766e6fe001d",
+  "dossier_revision": 16,
+  "processing_mode": "donnees_structurees",
+  "sha256": "ce2b0218af70e57dceeed092d660e00560091c79cd22fcccadae62a62014aea9",
+  "manifest": {
+    "export_id": "6bd7669f-77c5-4a92-b2aa-c766e6fe001d",
+    "dossier_id": "4c30e7e0-9b92-43db-b7ec-f8eecf132838",
+    "dossier_revision": 16,
+    "date_situation": "2026-12-09",
+    "devise": "MAD",
+    "date_export": "2026-12-10T08:31:36.269001+00:00",
+    "processing_mode": "donnees_structurees",
+    "methode_synthese": "gabarit déterministe",
+    "mots_synthese": 175,
+    "version_regles": "1.0",
+    "schema_cas": "1.0",
+    "schema_base": "0002",
+    "version_prompts": "P maître 1.0 ; S 1.0",
+    "version_cas": "NOVA-ATELIER 1.0 ou lot utilisateur identifié par ses sources",
+    "python": "3.14.3",
+    "dependances": {
+      "openpyxl": "3.1.5",
+      "python-docx": "1.2.0",
+      "fastapi": "0.166.0",
+      "sqlalchemy": "2.1.10",
+      "pydantic": "2.14.4"
+    },
+    "code_sha256": {
+      "backend/app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "backend/app/domain/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "backend/app/domain/money.py": "27a59f2b6c572b352e8466cb66b70932ac660bc3c6d80ffb226615102c6da06e",
+      "backend/app/domain/rules.py": "0f9040927fb9e1192d806869bbd65a60e701bd08360c556e6baf6fe46cf698e3",
+      "backend/app/export_files.py": "215c4e1a6f623be7fae28815d9076ddba8a51fdc17c63ab9f63dc4d14974b2c7",
+      "backend/app/export_service.py": "f6c1b2d99771d081c8e32de93714b34ec17e699a213a2474cb6d2d350642ecb7",
+      "backend/app/main.py": "6bbdc1d0bbc5a1bb1af2426f15867bf5ec975b0f8c5e1e27096e19c5dd3e6552",
+      "backend/app/schemas/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "backend/app/schemas/case.py": "72b90e89e74eb6e7b57e49d79d12bcb2fb924ba4267261c9cf4bef78d2c12746",
+      "backend/app/schemas/commands.py": "98636422c5f3599136418307c4c8e3bde8773168e7b913821eb92d1815fcdc00",
+      "backend/app/schemas/exports.py": "ae54a3e55441508671bf715994bb6ec205087084c7ce3622b53481788f795af8",
+      "backend/app/service.py": "4d0535034575bf81d36b469d8fe95f9ed2d010c9f26975dc4f6e4ac60e7d5ed8",
+      "backend/app/storage.py": "ed44191c4e0324db5fe5552e6642ab6e6e4fd806cd91bf4e7b7cff1c2bd25f28"
+    },
+    "sources_sha256": {
+      "62cfb1a7-4e5d-433b-9278-d4e4495e7a7c": "6b0642bab32e033a8b0938103295f1c353f5951528ca860c99e061eaa6f92ccf"
+    },
+    "incluses": [
+      "P01",
+      "P02",
+      "P05",
+      "P06"
+    ],
+    "hors_total": [
+      {
+        "piece_id": "P03",
+        "revision": 2,
+        "inclusion": "exclue",
+        "doublon_de": "P02",
+        "motif": "Copie confirmée de P02",
+        "acteur": "relecteur-test",
+        "ttc_source_minor": 300000
+      },
+      {
+        "piece_id": "P04",
+        "revision": 2,
+        "inclusion": "suspendue",
+        "doublon_de": null,
+        "motif": "Écart de 10 MAD à clarifier",
+        "acteur": "relecteur-test",
+        "ttc_source_minor": 97000
+      }
+    ],
+    "totaux": {
+      "ht_minor": 580000,
+      "tax_minor": 116000,
+      "ttc_minor": 696000,
+      "paiement_minor": 344000,
+      "reste_minor": 352000,
+      "banque_minor": 384000,
+      "non_affecte_minor": 40000
+    },
+    "ventilation": {
+      "en_retard": 100000,
+      "echeance_du_jour": 0,
+      "a_echoir": 72000,
+      "echeance_inconnue": 180000
+    },
+    "relecture": {
+      "mission": 0,
+      "sources": 0,
+      "anomalies": 0,
+      "affectations": 0,
+      "synthese": 0,
+      "tracabilite": 0,
+      "fidelite": false,
+      "sans_double_compte": false,
+      "ecarts_conserves": false,
+      "paiements_justifies": false,
+      "concordance": false,
+      "commentaire": null,
+      "score": 0,
+      "maximum": 20,
+      "relecteur": "relecteur-test",
+      "decision": "à reprendre",
+      "decisions_completes": true
+    },
+    "snapshot_sha256": "5904ab916985e6d33ed64410cea80735622c79eed55ef8d7f29f957022cd56b0",
+    "format_classeur": "Instantané de valeurs calculées côté serveur, montants MAD numériques, textes explicites",
+    "qualification_frontend": {
+      "node": "v24.12.0",
+      "npm": "npm/11.6.2 node/v24.12.0 win32 x64 workspaces/false",
+      "dependances": {
+        "vite": "7.3.8",
+        "typescript": "5.9.3",
+        "@playwright/test": "1.65.2"
+      }
+    },
+    "identite_sha256": {
+      "logo-LN-IA.png": "c5deb19a2d80b8c53939844fbdcd3ed80ff5adcdd2f865e77f22ffa176e4c963",
+      "prof-el-hisse.png": "f8aaa5f2f8d87f9c05830b3f45437c5f733101585a383d4a3bb460739573f49e"
+    },
+    "references_production_sha256": {
+      "pyproject.toml": "0d38f6cf50f73a9cf3bcd9278e61d141d72b92fcf70c22bf1a39497c08b6b3d4",
+      "uv.lock": "911c827db41669ab0b63f968d5a2489271946b46cb30c8780aa01101294dc365",
+      "frontend/package-lock.json": "e329f107040a359342d4b648cb62fdc40d7b410229d8e2933fd90b1b7a025e2c",
+      "PROMPT-MAITRE-SUIVI-ATELIER-COMPTABLE-LN-IA.md": "dddb5a6c1acccfc865168977c9dfea1f1b6bc0f3e021f40aa8bb9b808ab2821b"
+    },
+    "fichiers": {
+      "02-production/extraction-v1.xlsx": {
+        "sha256": "07b7f90e70c8c3a8688248769338cbe2f3f3799876f4ae8ab75913e7721fa2b5",
+        "octets": 7482
+      },
+      "03-controles/registre.xlsx": {
+        "sha256": "8f852f43ee5d4142d2934988d6680c1f43645d834c63564e8e8c0a3e6a265e80",
+        "octets": 7676
+      },
+      "04-livrables/suivi-final.xlsx": {
+        "sha256": "49ad5d54b318623af427efbb6405b59e1d6b647b5672b95309f6b9879bae363e",
+        "octets": 14390
+      },
+      "04-livrables/synthese.docx": {
+        "sha256": "d8fab626d37f7854dfa458e2fbb09631cd244bc21a9934d26ec739595e280d0d",
+        "octets": 1689089
+      },
+      "05-validation/fiche-validation.docx": {
+        "sha256": "ebbf3b3a2910c71d75105c971b6a26b9b969e3989045d6b1dc908a0301619e66",
+        "octets": 1689150
+      },
+      "04-livrables/dossier.json": {
+        "sha256": "5904ab916985e6d33ed64410cea80735622c79eed55ef8d7f29f957022cd56b0",
+        "octets": 90059
+      },
+      "01-sources/lot-source.json": {
+        "sha256": "d83264f8bbd3d01a03ca6182d3571288e22e115563e5c1167b62f535388be61f",
+        "octets": 4870
+      },
+      "01-sources/inventaire.json": {
+        "sha256": "c6a419fee6206e027610d04442337d80ce82f667d94357df8950d9272e38f7fb",
+        "octets": 1752
+      },
+      "03-controles/journal.json": {
+        "sha256": "58144fcbd30cdf3c1dc9ec59321ed1bf6a98ce2d95a25b52647ea0d3b19effdb",
+        "octets": 39859
+      },
+      "00-cadrage/mission.md": {
+        "sha256": "e30105c1bafcf928defab0da7b98c6ac6dc18b5cf027fba08178730d2598beb4",
+        "octets": 259
+      },
+      "02-production/prompts.md": {
+        "sha256": "cd3448ebeb667883f93eadf2b59065cf206dd501e5761e9619e3bc5fa5d74cc8",
+        "octets": 184
+      },
+      "02-production/reponses-v1.md": {
+        "sha256": "abac8cfdf7b754e21b8517a50637d5de6bd2c171447c60286b8d2cb939d59ede",
+        "octets": 5579
+      },
+      "README.md": {
+        "sha256": "1590f9f31e5e9812ad70e9a8c7ef3a35f21858d6fb636683941237780dbef569",
+        "octets": 602
+      }
+    }
+  },
+  "url": "/api/v1/dossiers/4c30e7e0-9b92-43db-b7ec-f8eecf132838/exports/6bd7669f-77c5-4a92-b2aa-c766e6fe001d",
+  "request_id": "b45fbfee-fcae-4c8b-885d-2480411abc66"
+}

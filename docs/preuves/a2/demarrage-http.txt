@@ -1,0 +1,1 @@
+{"statut": "réussi", "serveur": "Uvicorn réel", "port": 50194, "schema": "0001", "inventaire": {"factures": 6, "paiements": 3}, "dossier_revision": 2, "redemarrage_et_persistance": "réussi", "routes": 9}

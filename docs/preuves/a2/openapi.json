@@ -1,0 +1,1234 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Atelier comptable LN-IA",
+    "version": "0.1.0a2"
+  },
+  "paths": {
+    "/api/v1/sante": {
+      "get": {
+        "summary": "Health",
+        "operationId": "health_api_v1_sante_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/dossiers": {
+      "post": {
+        "summary": "Create",
+        "operationId": "create_api_v1_dossiers_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CreateDossier"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/dossiers/{did}": {
+      "get": {
+        "summary": "Read",
+        "operationId": "read_api_v1_dossiers__did__get",
+        "parameters": [
+          {
+            "name": "did",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Did"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      },
+      "patch": {
+        "summary": "Mission",
+        "operationId": "mission_api_v1_dossiers__did__patch",
+        "parameters": [
+          {
+            "name": "did",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Did"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Mission"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/dossiers/{did}/sources": {
+      "post": {
+        "summary": "Sources",
+        "operationId": "sources_api_v1_dossiers__did__sources_post",
+        "parameters": [
+          {
+            "name": "did",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Did"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Import"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/dossiers/{did}/enregistrements/{rid}": {
+      "patch": {
+        "summary": "Correct",
+        "operationId": "correct_api_v1_dossiers__did__enregistrements__rid__patch",
+        "parameters": [
+          {
+            "name": "did",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Did"
+            }
+          },
+          {
+            "name": "rid",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Rid"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Correct"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/dossiers/{did}/decisions": {
+      "post": {
+        "summary": "Decide",
+        "operationId": "decide_api_v1_dossiers__did__decisions_post",
+        "parameters": [
+          {
+            "name": "did",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Did"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Decide"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/dossiers/{did}/affectations": {
+      "post": {
+        "summary": "Affect",
+        "operationId": "affect_api_v1_dossiers__did__affectations_post",
+        "parameters": [
+          {
+            "name": "did",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Did"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Affect"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/dossiers/{did}/extractions": {
+      "post": {
+        "summary": "Extraction",
+        "operationId": "extraction_api_v1_dossiers__did__extractions_post",
+        "parameters": [
+          {
+            "name": "did",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Did"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Extraction"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/dossiers/{did}/controles": {
+      "post": {
+        "summary": "Check",
+        "operationId": "check_api_v1_dossiers__did__controles_post",
+        "parameters": [
+          {
+            "name": "did",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Did"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Command"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Affect": {
+        "properties": {
+          "expected_revision": {
+            "type": "integer",
+            "minimum": 1.0,
+            "title": "Expected Revision"
+          },
+          "acteur": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Acteur"
+          },
+          "motif": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Motif"
+          },
+          "idempotency_key": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Idempotency Key"
+          },
+          "action": {
+            "type": "string",
+            "enum": [
+              "ajouter",
+              "revoquer",
+              "confirmer"
+            ],
+            "title": "Action"
+          },
+          "affectation": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Allocation"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "affectation_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 1000,
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Affectation Id"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "expected_revision",
+          "acteur",
+          "motif",
+          "idempotency_key",
+          "action"
+        ],
+        "title": "Affect"
+      },
+      "Allocation": {
+        "properties": {
+          "mouvement_id": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Mouvement Id"
+          },
+          "paiement_revision": {
+            "type": "integer",
+            "minimum": 1.0,
+            "title": "Paiement Revision"
+          },
+          "piece_id": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Piece Id"
+          },
+          "facture_revision": {
+            "type": "integer",
+            "minimum": 1.0,
+            "title": "Facture Revision"
+          },
+          "montant_minor": {
+            "type": "integer",
+            "maximum": 9007199254740991.0,
+            "exclusiveMinimum": 0.0,
+            "title": "Montant Minor"
+          },
+          "justification": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Justification"
+          },
+          "acteur": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Acteur"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "mouvement_id",
+          "paiement_revision",
+          "piece_id",
+          "facture_revision",
+          "montant_minor",
+          "justification",
+          "acteur"
+        ],
+        "title": "Allocation"
+      },
+      "Case": {
+        "properties": {
+          "schema_version": {
+            "type": "string",
+            "const": "1.0",
+            "title": "Schema Version"
+          },
+          "dossier_id": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Dossier Id"
+          },
+          "devise": {
+            "type": "string",
+            "const": "MAD",
+            "title": "Devise"
+          },
+          "date_situation": {
+            "type": "string",
+            "title": "Date Situation"
+          },
+          "processing_mode": {
+            "type": "string",
+            "const": "donnees_structurees",
+            "title": "Processing Mode"
+          },
+          "factures": {
+            "items": {
+              "$ref": "#/components/schemas/Invoice"
+            },
+            "type": "array",
+            "maxItems": 1000,
+            "title": "Factures"
+          },
+          "paiements": {
+            "items": {
+              "$ref": "#/components/schemas/Payment"
+            },
+            "type": "array",
+            "maxItems": 1000,
+            "title": "Paiements"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "schema_version",
+          "dossier_id",
+          "devise",
+          "date_situation",
+          "processing_mode",
+          "factures",
+          "paiements"
+        ],
+        "title": "Case"
+      },
+      "Command": {
+        "properties": {
+          "expected_revision": {
+            "type": "integer",
+            "minimum": 1.0,
+            "title": "Expected Revision"
+          },
+          "acteur": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Acteur"
+          },
+          "motif": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Motif"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "expected_revision",
+          "acteur",
+          "motif"
+        ],
+        "title": "Command"
+      },
+      "Correct": {
+        "properties": {
+          "expected_revision": {
+            "type": "integer",
+            "minimum": 1.0,
+            "title": "Expected Revision"
+          },
+          "acteur": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Acteur"
+          },
+          "motif": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Motif"
+          },
+          "modifications": {
+            "additionalProperties": true,
+            "type": "object",
+            "maxProperties": 20,
+            "minProperties": 1,
+            "title": "Modifications"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "expected_revision",
+          "acteur",
+          "motif",
+          "modifications"
+        ],
+        "title": "Correct"
+      },
+      "CreateDossier": {
+        "properties": {
+          "titre": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Titre"
+          },
+          "date_situation": {
+            "type": "string",
+            "title": "Date Situation"
+          },
+          "devise": {
+            "type": "string",
+            "const": "MAD",
+            "title": "Devise",
+            "default": "MAD"
+          },
+          "processing_mode": {
+            "type": "string",
+            "const": "donnees_structurees",
+            "title": "Processing Mode",
+            "default": "donnees_structurees"
+          },
+          "acteur": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Acteur"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "titre",
+          "date_situation",
+          "acteur"
+        ],
+        "title": "CreateDossier"
+      },
+      "Decide": {
+        "properties": {
+          "expected_revision": {
+            "type": "integer",
+            "minimum": 1.0,
+            "title": "Expected Revision"
+          },
+          "acteur": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Acteur"
+          },
+          "motif": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Motif"
+          },
+          "decision": {
+            "$ref": "#/components/schemas/Decision"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "expected_revision",
+          "acteur",
+          "motif",
+          "decision"
+        ],
+        "title": "Decide"
+      },
+      "Decision": {
+        "properties": {
+          "piece_id": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Piece Id"
+          },
+          "revision": {
+            "type": "integer",
+            "minimum": 1.0,
+            "title": "Revision"
+          },
+          "inclusion": {
+            "type": "string",
+            "enum": [
+              "incluse",
+              "exclue",
+              "suspendue"
+            ],
+            "title": "Inclusion"
+          },
+          "doublon_de": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Doublon De"
+          },
+          "motif": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Motif"
+          },
+          "acteur": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Acteur"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "piece_id",
+          "revision",
+          "inclusion",
+          "motif",
+          "acteur"
+        ],
+        "title": "Decision"
+      },
+      "Extraction": {
+        "properties": {
+          "expected_revision": {
+            "type": "integer",
+            "minimum": 1.0,
+            "title": "Expected Revision"
+          },
+          "acteur": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Acteur"
+          },
+          "motif": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Motif"
+          },
+          "trace": {
+            "$ref": "#/components/schemas/Trace"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "expected_revision",
+          "acteur",
+          "motif",
+          "trace"
+        ],
+        "title": "Extraction"
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "type": "array",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "title": "HTTPValidationError"
+      },
+      "Import": {
+        "properties": {
+          "expected_revision": {
+            "type": "integer",
+            "minimum": 1.0,
+            "title": "Expected Revision"
+          },
+          "acteur": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Acteur"
+          },
+          "motif": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Motif"
+          },
+          "idempotency_key": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Idempotency Key"
+          },
+          "lot": {
+            "$ref": "#/components/schemas/Case"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "expected_revision",
+          "acteur",
+          "motif",
+          "idempotency_key",
+          "lot"
+        ],
+        "title": "Import"
+      },
+      "Invoice": {
+        "properties": {
+          "piece_id": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Piece Id"
+          },
+          "revision": {
+            "type": "integer",
+            "minimum": 1.0,
+            "title": "Revision",
+            "default": 1
+          },
+          "facture_ref": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Facture Ref"
+          },
+          "fournisseur": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Fournisseur"
+          },
+          "date_facture": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Date Facture"
+          },
+          "echeance": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Echeance"
+          },
+          "ht_minor": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 9007199254740991.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Ht Minor"
+          },
+          "tax_minor": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 9007199254740991.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Tax Minor"
+          },
+          "ttc_source_minor": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 9007199254740991.0,
+                "exclusiveMinimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Ttc Source Minor"
+          },
+          "source_repere": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Source Repere"
+          },
+          "valeurs_sources": {
+            "additionalProperties": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": "object",
+            "title": "Valeurs Sources"
+          },
+          "lecture": {
+            "type": "string",
+            "enum": [
+              "proposee",
+              "relue"
+            ],
+            "title": "Lecture",
+            "default": "proposee"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "piece_id",
+          "facture_ref",
+          "fournisseur",
+          "date_facture",
+          "echeance",
+          "ht_minor",
+          "tax_minor",
+          "ttc_source_minor",
+          "source_repere",
+          "valeurs_sources"
+        ],
+        "title": "Invoice"
+      },
+      "Mission": {
+        "properties": {
+          "expected_revision": {
+            "type": "integer",
+            "minimum": 1.0,
+            "title": "Expected Revision"
+          },
+          "acteur": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Acteur"
+          },
+          "motif": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Motif"
+          },
+          "titre": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 1000,
+                "minLength": 1
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Titre"
+          },
+          "date_situation": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Date Situation"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "expected_revision",
+          "acteur",
+          "motif"
+        ],
+        "title": "Mission"
+      },
+      "Payment": {
+        "properties": {
+          "mouvement_id": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Mouvement Id"
+          },
+          "revision": {
+            "type": "integer",
+            "minimum": 1.0,
+            "title": "Revision",
+            "default": 1
+          },
+          "date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Date"
+          },
+          "montant_minor": {
+            "type": "integer",
+            "maximum": 9007199254740991.0,
+            "exclusiveMinimum": 0.0,
+            "title": "Montant Minor"
+          },
+          "reference": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Reference"
+          },
+          "beneficiaire": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Beneficiaire"
+          },
+          "source_repere": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Source Repere"
+          },
+          "montant_source": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Montant Source"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "mouvement_id",
+          "date",
+          "montant_minor",
+          "reference",
+          "beneficiaire",
+          "source_repere",
+          "montant_source"
+        ],
+        "title": "Payment"
+      },
+      "Trace": {
+        "properties": {
+          "consigne": {
+            "type": "string",
+            "maxLength": 1000,
+            "minLength": 1,
+            "title": "Consigne"
+          },
+          "contexte": {
+            "additionalProperties": true,
+            "type": "object",
+            "title": "Contexte"
+          },
+          "outil": {
+            "type": "string",
+            "enum": [
+              "import_structure",
+              "saisie_manuelle"
+            ],
+            "title": "Outil"
+          },
+          "reponse_initiale": {
+            "additionalProperties": true,
+            "type": "object",
+            "title": "Reponse Initiale"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "consigne",
+          "contexte",
+          "outil",
+          "reponse_initiale"
+        ],
+        "title": "Trace"
+      },
+      "ValidationError": {
+        "properties": {
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "type": "array",
+            "title": "Location"
+          },
+          "msg": {
+            "type": "string",
+            "title": "Message"
+          },
+          "type": {
+            "type": "string",
+            "title": "Error Type"
+          },
+          "input": {
+            "title": "Input"
+          },
+          "ctx": {
+            "type": "object",
+            "title": "Context"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError"
+      }
+    }
+  }
+}

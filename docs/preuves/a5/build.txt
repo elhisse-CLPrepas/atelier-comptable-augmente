@@ -1,0 +1,17 @@
+
+> atelier-comptable-ln-ia@0.1.0-a3 build
+> vite build
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 6 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                  0.41 kB │ gzip:  0.30 kB
+dist/assets/index-BCiOG_Wj.css   6.98 kB │ gzip:  2.21 kB
+dist/assets/index-B34g0Soo.js   31.78 kB │ gzip: 10.99 kB
+✓ built in 581ms
+
+> atelier-comptable-ln-ia@0.1.0-a3 postbuild
+> node scripts/build-info.mjs
+

@@ -1,0 +1,4 @@
+
+> atelier-comptable-ln-ia@0.1.0-a3 typecheck
+> tsc --noEmit
+

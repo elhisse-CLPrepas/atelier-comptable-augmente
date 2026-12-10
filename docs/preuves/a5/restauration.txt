@@ -1,0 +1,77 @@
+{
+  "etat": {
+    "dossiers": [
+      {
+        "affectations": 2,
+        "decisions": 6,
+        "elements_sources": 9,
+        "exports": [
+          {
+            "courant": false,
+            "date": "2026-12-10T09:01:10.112957+00:00",
+            "id": "cf405def-cb1e-4a40-9381-efcdd1bd5fc6",
+            "revision": 16,
+            "sha256": "00e96552e4cc911524c6a58a65aba77ad14a57d6e33f67f2951b56e0027bccbc"
+          }
+        ],
+        "id": "77eecda3-cd72-4b01-8853-3bc520111f8b",
+        "lots_sources": 1,
+        "revision": 17,
+        "totaux": {
+          "banque_minor": 384000,
+          "ht_minor": 580000,
+          "non_affecte_minor": 40000,
+          "paiement_minor": 344000,
+          "reste_minor": 352000,
+          "tax_minor": 116000,
+          "ttc_minor": 696000
+        }
+      }
+    ],
+    "schema": "0002",
+    "tables": {
+      "affectations": {
+        "nombre": 2,
+        "sha256": "c79d49f84e833c7a2a9b776dadcfe7c5ad6188d770007a137254f9ebb5353523"
+      },
+      "alembic_version": {
+        "nombre": 1,
+        "sha256": "d8678c27853732b437df54e3e783844ad0cbaf4d4775cb8b044aeb42cadbdd7a"
+      },
+      "commandes": {
+        "nombre": 4,
+        "sha256": "d29b3ec2b3e99a5ba10015a37c182e9209f0d3afd3ca1810f28b3737b6e12039"
+      },
+      "decisions": {
+        "nombre": 6,
+        "sha256": "036a4d12b99026ee9ad8dbadfc30c60070394fe3410a5714e6b5a78db0bf0be0"
+      },
+      "dossiers": {
+        "nombre": 1,
+        "sha256": "33b2f735867fe0fa2e812a28c22a02b0bac0a3ed388b6c630c5ffc9add628542"
+      },
+      "enregistrements": {
+        "nombre": 15,
+        "sha256": "c0ae13dce93c728e8acc62cb80d9558b96ca391c06f77db6cabdff728f637963"
+      },
+      "evenements_audit": {
+        "nombre": 18,
+        "sha256": "b90c5e94ac234b6cc00abdf6c3331cf58814b3aae3633a91f567316866cb3376"
+      },
+      "exports": {
+        "nombre": 1,
+        "sha256": "ccf7b3d0aeae2360002df320c0e81b08826c2e5c912bcef07d5f7424fbfb2571"
+      },
+      "sources": {
+        "nombre": 1,
+        "sha256": "e10408a6fd285582195178af65e5a1e94946a4da6b43644f8284ccb530c63938"
+      },
+      "traces_pedagogiques": {
+        "nombre": 1,
+        "sha256": "aed8f0a360a4280e192b83020894f223f9212daabe5a73f62e47613665cfbc06"
+      }
+    }
+  },
+  "restauration": "D:\\DEVELOPPEMENT-LN-IA\\FORMATION-IA-COMPTABLE\\atelier-comptable-augmenté\\docs\\preuves\\a5\\execution-6a426d76-159f-4d09-bbf0-2dac905ce016\\reprise-seance"
+}
+Restauration vérifiée dans un nouvel emplacement. Démarrer avec -Reprise et ce chemin.

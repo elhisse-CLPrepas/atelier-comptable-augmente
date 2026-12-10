@@ -1,0 +1,6 @@
+Échec du kit : Port 54817 occupé : fermer votre ancienne instance ou choisir -Port avec un autre numéro. Aucun processus arrêté.
+D:\DEVELOPPEMENT-LN-IA\FORMATION-IA-COMPTABLE\atelier-comptable-augmenté\scripts\demarrer-atelier.ps1 : Opération 
+arrêtée (code 1). Voir le message précédent.
+    + CategoryInfo          : NotSpecified: (:) [Write-Error], WriteErrorException
+    + FullyQualifiedErrorId : Microsoft.PowerShell.Commands.WriteErrorException,demarrer-atelier.ps1
+ 

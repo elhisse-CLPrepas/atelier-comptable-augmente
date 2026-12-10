@@ -1,0 +1,11 @@
+{
+  "guide": "S, guide-comptable-ln-in.docx",
+  "guide_sha256": "73ff20a7cbd5e7c7c72159765e643620a0773bbcc3317197c04e8a45bcceb2cb",
+  "extraction_sha256": "6790044261c0519c15f6c8a53f761a42aabf71cbec7367d974ec5d5392fdf258",
+  "prompts": "P1-P5 intégraux, sans reformulation",
+  "cas": "NOVA-ATELIER 1.0",
+  "support": "M1 1.0",
+  "duree_minutes": 180,
+  "date_situation": "2026-12-09",
+  "mode": "donnees_structurees"
+}
